@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="choice-notch-master" data-pptx-master-name="선택의 표식" data-pptx-layout="06_card_grid" data-pptx-layout-name="대안 개요">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FAF8FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<line x1="72" y1="93" x2="468" y2="93" stroke="#592594" stroke-width="4" id="heading-line" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 111 1120 70"><text x="72" y="163" font-family="Pretendard" font-size="52" font-weight="800" fill="#23193B" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 186 1120 42"><text x="72" y="210" font-family="Pretendard" font-size="24" font-weight="500" fill="#443954" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<rect x="72" y="291" width="360" height="292" rx="0" fill="#FFFFFF" stroke="#D9CFE9"/>
+<text x="100" y="342" font-family="Pretendard" font-size="24" font-weight="800" fill="#592594" text-anchor="start">A안</text>
+<text x="100" y="400" font-family="Pretendard" font-size="38" font-weight="800" fill="#23193B" text-anchor="start">현행 유지</text>
+<text x="100" y="449" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">수기 접수를 유지하고</text>
+<text x="100" y="485" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">담당자가 일정을 확인</text>
+<line x1="100" y1="514" x2="404" y2="514" stroke="#D9CFE9" stroke-width="1"/>
+<text x="100" y="555" font-family="Pretendard" font-size="26" font-weight="800" fill="#23193B" text-anchor="start">180만 원 · 2주</text>
+<rect x="460" y="291" width="360" height="292" rx="0" fill="#EEE2FF" stroke="#D9CFE9"/>
+<path d="M686 270 h104 v38 h-40 l-12 12 l-12 -12 h-40Z" fill="#592594"/>
+<text x="738" y="296" font-family="Pretendard" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">권고안</text>
+<text x="488" y="342" font-family="Pretendard" font-size="24" font-weight="800" fill="#592594" text-anchor="start">B안</text>
+<text x="488" y="400" font-family="Pretendard" font-size="38" font-weight="800" fill="#23193B" text-anchor="start">부분 자동화</text>
+<text x="488" y="449" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">온라인 예약을 열고</text>
+<text x="488" y="485" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">예외는 담당자가 처리</text>
+<line x1="488" y1="514" x2="792" y2="514" stroke="#D9CFE9" stroke-width="1"/>
+<text x="488" y="555" font-family="Pretendard" font-size="26" font-weight="800" fill="#23193B" text-anchor="start">480만 원 · 5주</text>
+<rect x="848" y="291" width="360" height="292" rx="0" fill="#FFFFFF" stroke="#D9CFE9"/>
+<text x="876" y="342" font-family="Pretendard" font-size="24" font-weight="800" fill="#592594" text-anchor="start">C안</text>
+<text x="876" y="400" font-family="Pretendard" font-size="38" font-weight="800" fill="#23193B" text-anchor="start">전면 자동화</text>
+<text x="876" y="449" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">접수부터 승인까지</text>
+<text x="876" y="485" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">시스템에 위임</text>
+<line x1="876" y1="514" x2="1180" y2="514" stroke="#D9CFE9" stroke-width="1"/>
+<text x="876" y="555" font-family="Pretendard" font-size="26" font-weight="800" fill="#23193B" text-anchor="start">690만 원 · 6주</text>
+</svg>

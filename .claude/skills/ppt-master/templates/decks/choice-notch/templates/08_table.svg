@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="choice-notch-master" data-pptx-master-name="선택의 표식" data-pptx-layout="08_table" data-pptx-layout-name="기준 충족도 행렬">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FAF8FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<line x1="72" y1="93" x2="671" y2="93" stroke="#592594" stroke-width="4" id="heading-line" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect x="72" y="245" width="1136" height="331" rx="0" fill="#FFFFFF" id="matrix-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 111 1120 70"><text x="72" y="163" font-family="Pretendard" font-size="52" font-weight="800" fill="#23193B" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 186 1120 42"><text x="72" y="210" font-family="Pretendard" font-size="24" font-weight="500" fill="#443954" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<rect x="757" y="245" width="188" height="331" rx="0" fill="#EEE2FF"/>
+<path d="M799 232 h104 v38 h-40 l-12 12 l-12 -12 h-40Z" fill="#592594"/>
+<text x="851" y="258" font-family="Pretendard" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">권고안</text>
+<text x="657" y="309" font-family="Pretendard" font-size="25" font-weight="800" fill="#23193B" text-anchor="middle">A안</text>
+<text x="851" y="309" font-family="Pretendard" font-size="25" font-weight="800" fill="#23193B" text-anchor="middle">B안</text>
+<text x="1045" y="309" font-family="Pretendard" font-size="25" font-weight="800" fill="#23193B" text-anchor="middle">C안</text>
+<line x1="101" y1="331" x2="1180" y2="331" stroke="#D9CFE9" stroke-width="1"/>
+<text x="108" y="367" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">비용 · 500만 원 이하</text>
+<circle cx="657" cy="359" r="15" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<circle cx="851" cy="359" r="15" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<circle cx="1045" cy="359" r="15" fill="none" stroke="#592594" stroke-width="2.5"/>
+<line x1="101" y1="393" x2="1180" y2="393" stroke="#D9CFE9" stroke-width="1"/>
+<text x="108" y="429" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">기간 · 5주 이내</text>
+<circle cx="657" cy="421" r="15" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<circle cx="851" cy="421" r="15" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<circle cx="1045" cy="421" r="15" fill="none" stroke="#592594" stroke-width="2.5"/>
+<line x1="101" y1="455" x2="1180" y2="455" stroke="#D9CFE9" stroke-width="1"/>
+<text x="108" y="491" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">중복 예약 차단</text>
+<circle cx="657" cy="483" r="15" fill="none" stroke="#592594" stroke-width="2.5"/>
+<circle cx="851" cy="483" r="15" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<circle cx="1045" cy="483" r="15" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<line x1="101" y1="517" x2="1180" y2="517" stroke="#D9CFE9" stroke-width="1"/>
+<text x="108" y="553" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">무인 승인</text>
+<circle cx="657" cy="545" r="15" fill="none" stroke="#592594" stroke-width="2.5"/>
+<circle cx="851" cy="545" r="15" fill="none" stroke="#592594" stroke-width="2.5"/>
+<path d="M851 530 A15 15 0 0 0 851 560Z" fill="#592594"/>
+<circle cx="1045" cy="545" r="15" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<circle cx="111" cy="618" r="11" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<text x="134" y="625" font-family="Pretendard" font-size="21" font-weight="500" fill="#625675" text-anchor="start">충족</text>
+<circle cx="331" cy="618" r="11" fill="none" stroke="#592594" stroke-width="2.5"/>
+<path d="M331 607 A11 11 0 0 0 331 629Z" fill="#592594"/>
+<text x="354" y="625" font-family="Pretendard" font-size="21" font-weight="500" fill="#625675" text-anchor="start">일부 충족</text>
+<circle cx="551" cy="618" r="11" fill="none" stroke="#592594" stroke-width="2.5"/>
+<text x="574" y="625" font-family="Pretendard" font-size="21" font-weight="500" fill="#625675" text-anchor="start">미충족</text>
+<text x="1182" y="625" font-family="Pretendard" font-size="21" font-weight="500" fill="#625675" text-anchor="end">무인 승인 일부 · 표준 건만 자동</text>
+</svg>

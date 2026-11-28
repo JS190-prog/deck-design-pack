@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="seed-pocket-master" data-pptx-master-name="씨앗 주머니" data-pptx-layout="04_statement" data-pptx-layout-name="정답">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFF9EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="128" width="1136" height="450" rx="70" fill="#CFEDDD" id="pocket" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect x="112" y="166" width="116" height="48" rx="24" fill="#FFFFFF"/>
+<text x="170" y="199" font-family="Pretendard" font-size="24" font-weight="800" fill="#693A72" text-anchor="middle">정답</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 275 800 78"><text x="112" y="335" font-family="Pretendard" font-size="60" font-weight="800" fill="#302338" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 384 780 45"><text x="112" y="411" font-family="Pretendard" font-size="27" font-weight="500" fill="#47394D" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<path d="M950 458 C902 369 998 277 1107 266 C1112 375 1056 451 950 458Z" fill="#FFFFFF"/>
+<line x1="952" y1="456" x2="1047" y2="347" stroke="#693A72" stroke-width="8"/>
+</svg>

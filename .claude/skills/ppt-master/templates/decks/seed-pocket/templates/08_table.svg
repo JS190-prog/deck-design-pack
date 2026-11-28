@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="seed-pocket-master" data-pptx-master-name="씨앗 주머니" data-pptx-layout="08_table" data-pptx-layout-name="관찰 기록표">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFF9EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="245" width="1136" height="342" rx="39" fill="#FFFFFF" id="record-panel" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 101 1120 70"><text x="72" y="153" font-family="Pretendard" font-size="52" font-weight="800" fill="#302338" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 175 1120 42"><text x="72" y="199" font-family="Pretendard" font-size="24" font-weight="500" fill="#47394D" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<rect x="98" y="273" width="1084" height="64" rx="23" fill="#E8DAFF"/>
+<text x="135" y="315" font-family="Pretendard" font-size="25" font-weight="800" fill="#302338" text-anchor="start">조건</text>
+<text x="470" y="315" font-family="Pretendard" font-size="25" font-weight="800" fill="#302338" text-anchor="middle">첫째 날</text>
+<text x="660" y="315" font-family="Pretendard" font-size="25" font-weight="800" fill="#302338" text-anchor="middle">둘째 날</text>
+<text x="850" y="315" font-family="Pretendard" font-size="25" font-weight="800" fill="#302338" text-anchor="middle">셋째 날</text>
+<text x="1040" y="315" font-family="Pretendard" font-size="25" font-weight="800" fill="#302338" text-anchor="middle">넷째 날</text>
+<text x="135" y="397" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">촉촉한 종이</text>
+<text x="470" y="397" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="middle">0</text>
+<text x="660" y="397" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="middle">2</text>
+<text x="850" y="397" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="middle">5</text>
+<text x="1040" y="397" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="middle">8</text>
+<text x="135" y="479" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">마른 종이</text>
+<text x="470" y="479" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="middle">0</text>
+<text x="660" y="479" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="middle">0</text>
+<text x="850" y="479" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="middle">0</text>
+<text x="1040" y="479" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="middle">0</text>
+<line x1="118" y1="422" x2="1162" y2="422" stroke="#DFCBD9" stroke-width="1"/>
+<text x="131" y="550" font-family="Pretendard" font-size="21" font-weight="500" fill="#67536A" text-anchor="start">단위 · 알</text>
+</svg>

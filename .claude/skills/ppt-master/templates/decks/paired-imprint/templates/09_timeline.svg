@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="paired-imprint-master" data-pptx-master-name="맞접이" data-pptx-layout="paired-imprint-body" data-pptx-layout-name="맞접이 · 일반 본문">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8F2E7" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text x="80" y="86" font-family="Pretendard" font-size="18" font-weight="700" fill="#843E31" text-anchor="start">실행 일정</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 105 1120 60">
+  <text x="80" y="153" font-family="Pretendard" font-size="48" font-weight="700" fill="#2B2925" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="80 175 1120 35">
+  <text x="80" y="198" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <line x1="110" y1="370" x2="818" y2="370" stroke="#D9CAB9" stroke-width="2"/>
+  <circle cx="110" cy="370" r="7" fill="#843E31"/>
+  <text x="110" y="345" font-family="Pretendard" font-size="21" font-weight="700" fill="#843E31" text-anchor="start">첫째 주</text>
+  <text x="110" y="435" font-family="Pretendard" font-size="29" font-weight="700" fill="#2B2925" text-anchor="start">개입 전 관찰</text>
+  <text x="110" y="474" font-family="Pretendard" font-size="22" font-weight="500" fill="#49413A" text-anchor="start">평일 5일 동안 기록</text>
+  <circle cx="464" cy="370" r="7" fill="#843E31"/>
+  <text x="464" y="345" font-family="Pretendard" font-size="21" font-weight="700" fill="#843E31" text-anchor="start">주말</text>
+  <text x="464" y="435" font-family="Pretendard" font-size="29" font-weight="700" fill="#2B2925" text-anchor="start">표시 교체</text>
+  <text x="464" y="474" font-family="Pretendard" font-size="22" font-weight="500" fill="#49413A" text-anchor="start">번호를 도구 윤곽으로 변경</text>
+  <circle cx="818" cy="370" r="7" fill="#843E31"/>
+  <text x="818" y="345" font-family="Pretendard" font-size="21" font-weight="700" fill="#843E31" text-anchor="start">둘째 주</text>
+  <text x="818" y="435" font-family="Pretendard" font-size="29" font-weight="700" fill="#2B2925" text-anchor="start">개입 후 관찰</text>
+  <text x="818" y="474" font-family="Pretendard" font-size="22" font-weight="500" fill="#49413A" text-anchor="start">같은 방법으로 5일 기록</text>
+  <text x="1200" y="671" font-family="Pretendard" font-size="16" font-weight="500" fill="#63594D" text-anchor="end">09</text>
+</svg>

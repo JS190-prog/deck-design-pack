@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="choice-notch-master" data-pptx-master-name="선택의 표식" data-pptx-layout="05_two_column" data-pptx-layout-name="위험과 대응">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FAF8FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<line x1="72" y1="93" x2="367" y2="93" stroke="#592594" stroke-width="4" id="heading-line" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect x="72" y="253" width="1136" height="325" rx="0" fill="#FFFFFF" id="risk-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 111 1120 70"><text x="72" y="163" font-family="Pretendard" font-size="52" font-weight="800" fill="#23193B" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 186 1120 42"><text x="72" y="210" font-family="Pretendard" font-size="24" font-weight="500" fill="#443954" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<rect x="72" y="253" width="384" height="325" rx="0" fill="#EAE5F1"/>
+<text x="103" y="302" font-family="Pretendard" font-size="21" font-weight="800" fill="#625675" text-anchor="start">위험</text>
+<text x="497" y="302" font-family="Pretendard" font-size="21" font-weight="800" fill="#625675" text-anchor="start">대응과 확인</text>
+<text x="103" y="374" font-family="Pretendard" font-size="30" font-weight="800" fill="#23193B" text-anchor="start">이중 예약</text>
+<text x="497" y="367" font-family="Pretendard" font-size="27" font-weight="500" fill="#443954" text-anchor="start">승인 시각 기록을 한 곳에서 관리</text>
+<text x="497" y="409" font-family="Pretendard" font-size="21" font-weight="500" fill="#625675" text-anchor="start">매주 중복 여부 확인</text>
+<line x1="103" y1="439" x2="1176" y2="439" stroke="#D9CFE9" stroke-width="1"/>
+<text x="103" y="496" font-family="Pretendard" font-size="30" font-weight="800" fill="#23193B" text-anchor="start">디지털 이용 어려움</text>
+<text x="497" y="489" font-family="Pretendard" font-size="27" font-weight="500" fill="#443954" text-anchor="start">전화 접수를 함께 운영</text>
+<text x="497" y="531" font-family="Pretendard" font-size="21" font-weight="500" fill="#625675" text-anchor="start">매주 전화 접수 비율 확인</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="seed-pocket-master" data-pptx-master-name="씨앗 주머니" data-pptx-layout="10_closing" data-pptx-layout-name="칭찬 스티커">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFF9EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="108" width="1136" height="504" rx="94" fill="#FFE7AE" id="praise-panel" data-pptx-layer="layout" data-pptx-editable="false"/>
+<path d="M1014 226 L1048 254 L1092 248 L1107 290 L1146 312 L1136 355 L1154 397 L1119 423 L1110 466 L1066 465 L1028 491 L991 465 L946 470 L931 427 L893 406 L903 361 L891 319 L927 294 L937 250 L981 252Z" fill="#FFFFFF"/>
+<circle cx="1024" cy="362" r="87" fill="#CFEDDD"/>
+<path d="M983 359 L1011 388 L1065 331" fill="none" stroke="#693A72" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="124" y="231" font-family="Pretendard" font-size="25" font-weight="800" fill="#693A72" text-anchor="start">관찰 스티커</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="124 307 710 88"><text x="124" y="377" font-family="Pretendard" font-size="70" font-weight="800" fill="#302338" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="124 431 720 44"><text x="124" y="457" font-family="Pretendard" font-size="26" font-weight="500" fill="#47394D" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+</svg>

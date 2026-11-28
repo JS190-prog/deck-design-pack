@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="paired-imprint-master" data-pptx-master-name="맞접이" data-pptx-layout="paired-imprint-body" data-pptx-layout-name="맞접이 · 일반 본문">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8F2E7" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text x="80" y="86" font-family="Pretendard" font-size="18" font-weight="700" fill="#843E31" text-anchor="start">교훈</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 105 1120 60">
+  <text x="80" y="153" font-family="Pretendard" font-size="48" font-weight="700" fill="#2B2925" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="80 175 1120 35">
+  <text x="80" y="198" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <rect x="80" y="284" width="346" height="238" fill="#F1E3D5"/>
+  <line x1="80" y1="284" x2="426" y2="284" stroke="#843E31" stroke-width="2"/>
+  <text x="104" y="338" font-family="Pretendard" font-size="27" font-weight="700" fill="#2B2925" text-anchor="start">자리에서 안내</text>
+  <text x="104" y="392" font-family="Pretendard" font-size="22" font-weight="500" fill="#49413A" text-anchor="start">정답을 확인할 위치에</text>
+  <text x="104" y="427" font-family="Pretendard" font-size="22" font-weight="500" fill="#49413A" text-anchor="start">표시를 붙입니다.</text>
+  <rect x="454" y="284" width="346" height="238" fill="#F1E3D5"/>
+  <line x1="454" y1="284" x2="800" y2="284" stroke="#843E31" stroke-width="2"/>
+  <text x="478" y="338" font-family="Pretendard" font-size="27" font-weight="700" fill="#2B2925" text-anchor="start">기준 유지</text>
+  <text x="478" y="392" font-family="Pretendard" font-size="22" font-weight="500" fill="#49413A" text-anchor="start">반납 완료와 정위치의</text>
+  <text x="478" y="427" font-family="Pretendard" font-size="22" font-weight="500" fill="#49413A" text-anchor="start">정의를 기간마다 맞춥니다.</text>
+  <rect x="828" y="284" width="346" height="238" fill="#F1E3D5"/>
+  <line x1="828" y1="284" x2="1174" y2="284" stroke="#843E31" stroke-width="2"/>
+  <text x="852" y="338" font-family="Pretendard" font-size="27" font-weight="700" fill="#2B2925" text-anchor="start">혼잡 재확인</text>
+  <text x="852" y="392" font-family="Pretendard" font-size="22" font-weight="500" fill="#49413A" text-anchor="start">이용이 몰리는 시간도</text>
+  <text x="852" y="427" font-family="Pretendard" font-size="22" font-weight="500" fill="#49413A" text-anchor="start">별도로 기록합니다.</text>
+  <text x="1200" y="671" font-family="Pretendard" font-size="16" font-weight="500" fill="#63594D" text-anchor="end">06</text>
+</svg>

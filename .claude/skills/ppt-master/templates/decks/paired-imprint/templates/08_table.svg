@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="paired-imprint-master" data-pptx-master-name="맞접이" data-pptx-layout="paired-imprint-table" data-pptx-layout-name="맞접이 · 표">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8F2E7" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path d="M 466 239 H 738 L 786 287 V 531 H 466 Z" fill="#F1E3D5" id="fold-before" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path d="M 846 239 H 1200 V 531 H 798 V 287 Z" fill="#E4EBE0" id="fold-after" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="80" y="86" font-family="Pretendard" font-size="18" font-weight="700" fill="#843E31" text-anchor="start">전후 비교표</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 105 1120 60">
+  <text x="80" y="153" font-family="Pretendard" font-size="48" font-weight="700" fill="#2B2925" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="80 175 1120 35">
+  <text x="80" y="198" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <path d="M 738 239 V 287 H 786 Z" fill="#843E31"/>
+  <path d="M 846 239 V 287 H 798 Z" fill="#326052"/>
+  <text x="106" y="300" font-family="Pretendard" font-size="22" font-weight="700" fill="#49413A" text-anchor="start">비교 기준</text>
+  <text x="518" y="300" font-family="Pretendard" font-size="22" font-weight="700" fill="#843E31" text-anchor="start">개입 전</text>
+  <text x="868" y="300" font-family="Pretendard" font-size="22" font-weight="700" fill="#326052" text-anchor="start">개입 후</text>
+  <line x1="80" y1="342" x2="1200" y2="342" stroke="#D9CAB9" stroke-width="1"/>
+  <text x="106" y="370" font-family="Pretendard" font-size="25" font-weight="700" fill="#2B2925" text-anchor="start">정위치 반납</text>
+  <text x="518" y="370" font-family="Pretendard" font-size="25" font-weight="700" fill="#2B2925" text-anchor="start">70 / 100건</text>
+  <text x="868" y="370" font-family="Pretendard" font-size="25" font-weight="700" fill="#2B2925" text-anchor="start">90 / 100건</text>
+  <line x1="80" y1="401" x2="1200" y2="401" stroke="#D9CAB9" stroke-width="1"/>
+  <text x="106" y="429" font-family="Pretendard" font-size="25" font-weight="700" fill="#2B2925" text-anchor="start">정위치 반납률</text>
+  <text x="518" y="429" font-family="Pretendard" font-size="25" font-weight="700" fill="#2B2925" text-anchor="start">70%</text>
+  <text x="868" y="429" font-family="Pretendard" font-size="25" font-weight="700" fill="#2B2925" text-anchor="start">90%</text>
+  <line x1="80" y1="460" x2="1200" y2="460" stroke="#D9CAB9" stroke-width="1"/>
+  <text x="106" y="488" font-family="Pretendard" font-size="25" font-weight="700" fill="#2B2925" text-anchor="start">반납 위치 문의</text>
+  <text x="518" y="488" font-family="Pretendard" font-size="25" font-weight="700" fill="#2B2925" text-anchor="start">24건</text>
+  <text x="868" y="488" font-family="Pretendard" font-size="25" font-weight="700" fill="#2B2925" text-anchor="start">9건</text>
+  <text x="80" y="580" font-family="Pretendard" font-size="20" font-weight="500" fill="#63594D" text-anchor="start">출처 · 가상 공방 반납 기록 및 문의 기록</text>
+  <text x="1200" y="671" font-family="Pretendard" font-size="16" font-weight="500" fill="#63594D" text-anchor="end">08</text>
+</svg>

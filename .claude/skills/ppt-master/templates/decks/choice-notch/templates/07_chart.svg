@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="choice-notch-master" data-pptx-master-name="선택의 표식" data-pptx-layout="07_chart" data-pptx-layout-name="비용·일정 비교">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FAF8FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<line x1="72" y1="93" x2="571" y2="93" stroke="#592594" stroke-width="4" id="heading-line" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect x="72" y="249" width="1136" height="339" rx="0" fill="#FFFFFF" id="cost-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 111 1120 70"><text x="72" y="163" font-family="Pretendard" font-size="52" font-weight="800" fill="#23193B" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 186 1120 42"><text x="72" y="210" font-family="Pretendard" font-size="24" font-weight="500" fill="#443954" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<text x="242" y="292" font-family="Pretendard" font-size="22" font-weight="800" fill="#625675" text-anchor="start">초기비용 · 만 원</text>
+<text x="1070" y="292" font-family="Pretendard" font-size="22" font-weight="800" fill="#625675" text-anchor="middle">준비기간</text>
+<text x="113" y="358" font-family="Pretendard" font-size="26" font-weight="800" fill="#23193B" text-anchor="start">A안</text>
+<rect x="240" y="329" width="173" height="38" rx="0" fill="#EAE5F1"/>
+<text x="426" y="357" font-family="Pretendard" font-size="25" font-weight="800" fill="#23193B" text-anchor="start">180</text>
+<text x="1070" y="358" font-family="Pretendard" font-size="27" font-weight="800" fill="#23193B" text-anchor="middle">2주</text>
+<rect x="89" y="395" width="1101" height="68" rx="0" fill="#EEE2FF"/>
+<text x="113" y="436" font-family="Pretendard" font-size="26" font-weight="800" fill="#23193B" text-anchor="start">B안</text>
+<rect x="240" y="407" width="461" height="38" rx="0" fill="#592594"/>
+<text x="714" y="435" font-family="Pretendard" font-size="25" font-weight="800" fill="#592594" text-anchor="start">480</text>
+<text x="1070" y="436" font-family="Pretendard" font-size="27" font-weight="800" fill="#23193B" text-anchor="middle">5주</text>
+<text x="113" y="514" font-family="Pretendard" font-size="26" font-weight="800" fill="#23193B" text-anchor="start">C안</text>
+<rect x="240" y="485" width="662" height="38" rx="0" fill="#EAE5F1"/>
+<text x="915" y="513" font-family="Pretendard" font-size="25" font-weight="800" fill="#23193B" text-anchor="start">690</text>
+<text x="1070" y="514" font-family="Pretendard" font-size="27" font-weight="800" fill="#23193B" text-anchor="middle">6주</text>
+<text x="72" y="630" font-family="Pretendard" font-size="21" font-weight="500" fill="#625675" text-anchor="start">심의 상한 · 초기비용 700만 원 / 준비기간 6주</text>
+</svg>

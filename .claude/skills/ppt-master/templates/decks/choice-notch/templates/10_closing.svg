@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="choice-notch-master" data-pptx-master-name="선택의 표식" data-pptx-layout="10_closing" data-pptx-layout-name="오늘의 의결 요청">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FAF8FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="98" width="1136" height="520" rx="0" fill="#D6B9FF" id="approval-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+<path d="M108 98 h125 v38 h-50.5 l-12 12 l-12 -12 h-50.5Z" fill="#592594"/>
+<text x="170.5" y="124" font-family="Pretendard" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">오늘 의결</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="110 219 1040 84"><text x="110" y="285" font-family="Pretendard" font-size="66" font-weight="800" fill="#23193B" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<text x="110" y="365" font-family="Pretendard" font-size="66" font-weight="800" fill="#23193B" text-anchor="start">승인해 주십시오</text>
+<line x1="110" y1="422" x2="1170" y2="422" stroke="#592594" stroke-width="2"/>
+<text x="110" y="493" font-family="Pretendard" font-size="36" font-weight="800" fill="#23193B" text-anchor="start">480만 원</text>
+<text x="450" y="493" font-family="Pretendard" font-size="36" font-weight="800" fill="#23193B" text-anchor="start">두 공간</text>
+<text x="786" y="493" font-family="Pretendard" font-size="36" font-weight="800" fill="#23193B" text-anchor="start">10주차 재심의</text>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="110 533 1000 42"><text x="110" y="557" font-family="Pretendard" font-size="24" font-weight="500" fill="#443954" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+</svg>

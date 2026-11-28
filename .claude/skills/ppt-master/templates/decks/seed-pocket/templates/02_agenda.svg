@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="seed-pocket-master" data-pptx-master-name="씨앗 주머니" data-pptx-layout="02_agenda" data-pptx-layout-name="수업 순서">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFF9EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="260" width="1136" height="266" rx="40" fill="#FFFFFF" id="agenda-strip" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 101 1120 70"><text x="72" y="153" font-family="Pretendard" font-size="52" font-weight="800" fill="#302338" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 175 1120 42"><text x="72" y="199" font-family="Pretendard" font-size="24" font-weight="500" fill="#47394D" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<rect x="96" y="297" width="332" height="190" rx="34" fill="#F9D9EA"/>
+<text x="120" y="363" font-family="Pretendard" font-size="38" font-weight="800" fill="#302338" text-anchor="start">문제</text>
+<text x="120" y="429" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">먼저 예상해요</text>
+<rect x="474" y="297" width="332" height="190" rx="34" fill="#FFE7AE"/>
+<text x="498" y="363" font-family="Pretendard" font-size="38" font-weight="800" fill="#302338" text-anchor="start">힌트</text>
+<text x="498" y="429" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">단서를 찾아요</text>
+<rect x="852" y="297" width="332" height="190" rx="34" fill="#CFEDDD"/>
+<text x="876" y="363" font-family="Pretendard" font-size="38" font-weight="800" fill="#302338" text-anchor="start">정답</text>
+<text x="876" y="429" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">관찰과 비교해요</text>
+</svg>

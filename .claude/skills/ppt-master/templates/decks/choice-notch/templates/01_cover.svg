@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="choice-notch-master" data-pptx-master-name="선택의 표식" data-pptx-layout="01_cover" data-pptx-layout-name="표지">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FAF8FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="682" y="72" width="526" height="576" rx="0" fill="#EEE2FF" id="cover-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text x="72" y="147" font-family="Pretendard" font-size="24" font-weight="800" fill="#592594" text-anchor="start">위원회 심의 안건</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 229 590 96"><text x="72" y="307" font-family="Pretendard" font-size="78" font-weight="800" fill="#23193B" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<text x="72" y="394" font-family="Pretendard" font-size="78" font-weight="800" fill="#23193B" text-anchor="start">예약 개편</text>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 441 590 46"><text x="72" y="469" font-family="Pretendard" font-size="28" font-weight="500" fill="#443954" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<rect x="754" y="252" width="116" height="235" rx="0" fill="#FFFFFF"/>
+<text x="812" y="370" font-family="Pretendard" font-size="38" font-weight="800" fill="#23193B" text-anchor="middle">A</text>
+<circle cx="812" cy="426" r="12" fill="none" stroke="#592594" stroke-width="2.5"/>
+<rect x="884" y="252" width="116" height="235" rx="0" fill="#D6B9FF"/>
+<text x="942" y="370" font-family="Pretendard" font-size="38" font-weight="800" fill="#23193B" text-anchor="middle">B</text>
+<circle cx="942" cy="426" r="12" fill="none" stroke="#592594" stroke-width="2.5"/>
+<path d="M942 414 A12 12 0 0 0 942 438Z" fill="#592594"/>
+<rect x="1014" y="252" width="116" height="235" rx="0" fill="#FFFFFF"/>
+<text x="1072" y="370" font-family="Pretendard" font-size="38" font-weight="800" fill="#23193B" text-anchor="middle">C</text>
+<circle cx="1072" cy="426" r="12" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<path d="M890 222 h104 v38 h-40 l-12 12 l-12 -12 h-40Z" fill="#592594"/>
+<text x="942" y="248" font-family="Pretendard" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">권고안</text>
+<text x="945" y="549" font-family="Pretendard" font-size="22" font-weight="500" fill="#592594" text-anchor="middle">비용 · 일정 · 운영 기준</text>
+</svg>
