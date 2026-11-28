@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="quiet-grain-master" data-pptx-master-name="정원의 결" data-pptx-layout="quiet-grain-agenda" data-pptx-layout-name="목차">
+  <rect x="0" y="0" width="1280" height="720" fill="#FAF8F4" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="100" y="66" width="1080" height="1" fill="#B7AEB3" id="layout-top-rule" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="100 92 1080 76"><text x="100" y="134" font-family="Pretendard" font-size="42" fill="#251E26" font-weight="650" text-anchor="start" id="title-carrier" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <line x1="426" y1="209" x2="1180" y2="209" stroke="#B7AEB3" stroke-width="1"/>
+  <text x="426" y="269" font-family="Pretendard" font-size="26" fill="#52293E" font-weight="500" text-anchor="start">01</text>
+  <text x="503" y="271" font-family="Pretendard" font-size="30" fill="#251E26" font-weight="650" text-anchor="start">{{TOC_ITEM_1_TITLE}}</text>
+  <text x="809" y="271" font-family="Pretendard" font-size="21" fill="#544A52" font-weight="500" text-anchor="start">{{TOC_ITEM_1_DESC}}</text>
+  <line x1="426" y1="345" x2="1180" y2="345" stroke="#B7AEB3" stroke-width="1"/>
+  <text x="426" y="405" font-family="Pretendard" font-size="26" fill="#52293E" font-weight="500" text-anchor="start">02</text>
+  <text x="503" y="407" font-family="Pretendard" font-size="30" fill="#251E26" font-weight="650" text-anchor="start">{{TOC_ITEM_2_TITLE}}</text>
+  <text x="809" y="407" font-family="Pretendard" font-size="21" fill="#544A52" font-weight="500" text-anchor="start">{{TOC_ITEM_2_DESC}}</text>
+  <line x1="426" y1="481" x2="1180" y2="481" stroke="#B7AEB3" stroke-width="1"/>
+  <text x="426" y="541" font-family="Pretendard" font-size="26" fill="#52293E" font-weight="500" text-anchor="start">03</text>
+  <text x="503" y="543" font-family="Pretendard" font-size="30" fill="#251E26" font-weight="650" text-anchor="start">{{TOC_ITEM_3_TITLE}}</text>
+  <text x="809" y="543" font-family="Pretendard" font-size="21" fill="#544A52" font-weight="500" text-anchor="start">{{TOC_ITEM_3_DESC}}</text>
+</svg>

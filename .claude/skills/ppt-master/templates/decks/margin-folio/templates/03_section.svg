@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="margin-folio-master" data-pptx-master-name="여백의 주석" data-pptx-layout="folio-section" data-pptx-layout-name="여백의 주석 · 장 구분">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8EEE0" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="76" x2="1168" y2="76" stroke="#D4BFAA" stroke-width="1" id="top-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="650" x2="1168" y2="650" stroke="#D4BFAA" stroke-width="1" id="folio-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="867" y="197" width="301" height="335" fill="#EFE0CC" id="section-margin" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="112" y1="471" x2="800" y2="471" stroke="#D4BFAA" stroke-width="1" id="section-rule" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="112" y="201" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">01  /  관찰</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 259 697 89"><text x="112" y="325" font-family="Pretendard" font-size="62" font-weight="700" fill="#30251D" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 369 697 39"><text x="112" y="398" font-family="Pretendard" font-size="27" font-weight="500" fill="#4F3C2D" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="894" y="249" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">관찰 원칙</text>
+  <text x="894" y="334" font-family="Pretendard" font-size="33" font-weight="700" fill="#30251D">바닥 재질과</text>
+  <text x="894" y="379" font-family="Pretendard" font-size="33" font-weight="700" fill="#30251D">시간을 맞춘다</text>
+  <text x="894" y="438" font-family="Pretendard" font-size="20" font-weight="500" fill="#4F3C2D">두 지점 모두</text>
+  <text x="894" y="467" font-family="Pretendard" font-size="20" font-weight="500" fill="#4F3C2D">같은 보도블록 위에서 측정</text>
+  <text x="112" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545">도시의 그늘을 읽는 법</text>
+  <text x="1168" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545" text-anchor="end">01 · 관찰  /  03</text>
+</svg>

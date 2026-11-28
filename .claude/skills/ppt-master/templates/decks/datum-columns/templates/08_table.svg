@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="datum-columns-master" data-pptx-master-name="기준선" data-pptx-layout="datum-table" data-pptx-layout-name="기준선 · 계획 대비 표">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAF8" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="72" y1="650" x2="1208" y2="650" stroke="#CCD8D3" stroke-width="1" id="base-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="72" y="646" width="20" height="4" fill="#256254" id="datum-mark" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="72" y="324" width="1136" height="67" fill="#EAF0ED" id="first-row-highlight" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="72" y1="246" x2="1208" y2="246" stroke="#CCD8D3" stroke-width="1" id="table-top" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="72" y="85" font-family="Pretendard" font-size="18" font-weight="700" fill="#256254">9월 계획 대비</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 103 1136 63"><text x="72" y="150" font-family="Pretendard" font-size="44" font-weight="700" fill="#192B28" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 172 1136 35"><text x="72" y="198" font-family="Pretendard" font-size="24" font-weight="500" fill="#394E49" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="72" y="298" font-family="Pretendard" font-size="20" font-weight="700" fill="#516862">지표</text>
+  <text x="584" y="298" font-family="Pretendard" font-size="20" font-weight="700" fill="#516862" text-anchor="end">목표</text>
+  <text x="812" y="298" font-family="Pretendard" font-size="20" font-weight="700" fill="#516862" text-anchor="end">실적</text>
+  <text x="1038" y="298" font-family="Pretendard" font-size="20" font-weight="700" fill="#516862" text-anchor="end">차이</text>
+  <text x="1208" y="298" font-family="Pretendard" font-size="20" font-weight="700" fill="#516862" text-anchor="end">판정</text>
+  <text x="88" y="369" font-family="Pretendard" font-size="25" font-weight="700" fill="#192B28">정시 배송률</text>
+  <text x="584" y="369" font-family="Pretendard" font-size="25" font-weight="700" fill="#394E49" text-anchor="end">92%</text>
+  <text x="812" y="369" font-family="Pretendard" font-size="25" font-weight="700" fill="#256254" text-anchor="end">94%</text>
+  <text x="1038" y="369" font-family="Pretendard" font-size="23" font-weight="700" fill="#256254" text-anchor="end">+2%p</text>
+  <text x="1208" y="369" font-family="Pretendard" font-size="21" font-weight="600" fill="#394E49" text-anchor="end">충족</text>
+  <line x1="72" y1="391" x2="1208" y2="391" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="88" y="442" font-family="Pretendard" font-size="25" font-weight="700" fill="#192B28">반품률</text>
+  <text x="584" y="442" font-family="Pretendard" font-size="25" font-weight="700" fill="#394E49" text-anchor="end">2.0%</text>
+  <text x="812" y="442" font-family="Pretendard" font-size="25" font-weight="700" fill="#394E49" text-anchor="end">1.8%</text>
+  <text x="1038" y="442" font-family="Pretendard" font-size="23" font-weight="700" fill="#394E49" text-anchor="end">−0.2%p</text>
+  <text x="1208" y="442" font-family="Pretendard" font-size="21" font-weight="600" fill="#394E49" text-anchor="end">충족</text>
+  <line x1="72" y1="464" x2="1208" y2="464" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="88" y="515" font-family="Pretendard" font-size="25" font-weight="700" fill="#192B28">확정 주문</text>
+  <text x="584" y="515" font-family="Pretendard" font-size="25" font-weight="700" fill="#394E49" text-anchor="end">5,100건</text>
+  <text x="812" y="515" font-family="Pretendard" font-size="25" font-weight="700" fill="#394E49" text-anchor="end">5,000건</text>
+  <text x="1038" y="515" font-family="Pretendard" font-size="23" font-weight="700" fill="#394E49" text-anchor="end">−100건</text>
+  <text x="1208" y="515" font-family="Pretendard" font-size="21" font-weight="600" fill="#394E49" text-anchor="end">미달</text>
+  <line x1="72" y1="537" x2="1208" y2="537" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="72" y="585" font-family="Pretendard" font-size="19" font-weight="500" fill="#516862">반품률은 낮을수록 좋습니다.</text>
+  <text x="72" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#516862">가상 데이터 · 9월 확정 주문</text>
+  <text x="1208" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#516862" text-anchor="end">08</text>
+</svg>

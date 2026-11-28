@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="gentle-links-master" data-pptx-master-name="차근 잇기" data-pptx-layout="gentle-links-section" data-pptx-layout-name="장 구분">
+  <rect x="0" y="0" width="1280" height="720" fill="#F7FBF6" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="670" y="102" width="526" height="516" fill="#D9EEE3" id="layout-soft-panel" data-pptx-layer="layout" data-pptx-editable="false" rx="90"/>
+  <rect x="922" y="266" width="10" height="55" fill="#BDDACD" id="layout-link-1" data-pptx-layer="layout" data-pptx-editable="false" rx="5"/>
+  <rect x="922" y="400" width="10" height="55" fill="#BDDACD" id="layout-link-2" data-pptx-layer="layout" data-pptx-editable="false" rx="5"/>
+  <rect x="790" y="185" width="290" height="82" fill="#236C58" id="layout-step-1" data-pptx-layer="layout" data-pptx-editable="false" rx="41"/>
+  <rect x="735" y="319" width="388" height="82" fill="#FFFFFF" id="layout-step-2" data-pptx-layer="layout" data-pptx-editable="false" rx="41"/>
+  <rect x="838" y="453" width="234" height="82" fill="#FAE2CA" id="layout-step-3" data-pptx-layer="layout" data-pptx-editable="false" rx="41"/>
+  <text x="935.0" y="236" font-family="Pretendard" font-size="25" fill="#FFFFFF" font-weight="650" text-anchor="middle">{{STEP_1}}</text>
+  <text x="929.0" y="370" font-family="Pretendard" font-size="25" fill="#14382F" font-weight="650" text-anchor="middle">{{STEP_2}}</text>
+  <text x="955.0" y="504" font-family="Pretendard" font-size="25" fill="#14382F" font-weight="650" text-anchor="middle">{{STEP_3}}</text>
+  <text x="88" y="168" font-family="Pretendard" font-size="23" fill="#236C58" font-weight="700" text-anchor="start">{{KICKER}}</text>
+  <g id="chapter_title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="88 220 554 198"><text x="88" y="296" font-family="Pretendard" font-size="76" fill="#14382F" font-weight="800" text-anchor="start" id="chapter_title-carrier" data-pptx-placeholder-carrier="true">{{CHAPTER_TITLE}}</text></g>
+  <g id="chapter_desc-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-bounds="88 465 550 98"><text x="88" y="491" font-family="Pretendard" font-size="26" fill="#31594E" font-weight="500" text-anchor="start" id="chapter_desc-carrier" data-pptx-placeholder-carrier="true">{{CHAPTER_DESC}}</text></g>
+</svg>

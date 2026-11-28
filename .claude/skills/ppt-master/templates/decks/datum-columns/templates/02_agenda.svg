@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="datum-columns-master" data-pptx-master-name="기준선" data-pptx-layout="datum-agenda" data-pptx-layout-name="기준선 · 목차">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAF8" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="72" y1="650" x2="1208" y2="650" stroke="#CCD8D3" stroke-width="1" id="base-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="72" y="646" width="20" height="4" fill="#256254" id="datum-mark" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="72" y1="245" x2="1208" y2="245" stroke="#CCD8D3" stroke-width="1" id="agenda-rule" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="72" y="85" font-family="Pretendard" font-size="18" font-weight="700" fill="#256254">보고 순서</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 103 1136 63"><text x="72" y="150" font-family="Pretendard" font-size="44" font-weight="700" fill="#192B28" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 172 1136 35"><text x="72" y="198" font-family="Pretendard" font-size="24" font-weight="500" fill="#394E49" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="72" y="310" font-family="Pretendard" font-size="26" font-weight="700" fill="#256254">01</text>
+  <g id="item-1-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="214 276 440 46"><text x="214" y="310" font-family="Pretendard" font-size="32" font-weight="700" fill="#192B28" id="item-1-text" data-pptx-placeholder-carrier="true">{{ITEM_1}}</text></g>
+  <text x="700" y="310" font-family="Pretendard" font-size="22" font-weight="500" fill="#394E49">정시 배송률과 반품률</text>
+  <text x="1208" y="310" font-family="Pretendard" font-size="22" font-weight="700" fill="#516862" text-anchor="end">03</text>
+  <line x1="72" y1="341" x2="1208" y2="341" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="72" y="418" font-family="Pretendard" font-size="26" font-weight="700" fill="#256254">02</text>
+  <g id="item-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="214 384 440 46"><text x="214" y="418" font-family="Pretendard" font-size="32" font-weight="700" fill="#192B28" id="item-2-text" data-pptx-placeholder-carrier="true">{{ITEM_2}}</text></g>
+  <text x="700" y="418" font-family="Pretendard" font-size="22" font-weight="500" fill="#394E49">월별 추이와 계획 대비 실적</text>
+  <text x="1208" y="418" font-family="Pretendard" font-size="22" font-weight="700" fill="#516862" text-anchor="end">07</text>
+  <line x1="72" y1="449" x2="1208" y2="449" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="72" y="526" font-family="Pretendard" font-size="26" font-weight="700" fill="#256254">03</text>
+  <g id="item-3-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="214 492 440 46"><text x="214" y="526" font-family="Pretendard" font-size="32" font-weight="700" fill="#192B28" id="item-3-text" data-pptx-placeholder-carrier="true">{{ITEM_3}}</text></g>
+  <text x="700" y="526" font-family="Pretendard" font-size="22" font-weight="500" fill="#394E49">목표와 점검 일정</text>
+  <text x="1208" y="526" font-family="Pretendard" font-size="22" font-weight="700" fill="#516862" text-anchor="end">09</text>
+  <line x1="72" y1="557" x2="1208" y2="557" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="72" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#516862">정기배송 운영 성과</text>
+  <text x="1208" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#516862" text-anchor="end">02</text>
+</svg>

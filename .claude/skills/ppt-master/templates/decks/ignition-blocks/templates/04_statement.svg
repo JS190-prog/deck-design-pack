@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="ignition-blocks-master" data-pptx-master-name="점화 블록" data-pptx-layout="ignition-blocks-statement" data-pptx-layout-name="한 문장">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF9ED" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path d="M 0 0 L 390 0 L 374 15 L 0 15 Z" fill="#3225BA" id="layout-top-edge" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path d="M 390 0 L 550 0 L 534 15 L 374 15 Z" fill="#FF673C" id="layout-top-signal" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="80" y="151" width="1120" height="414" fill="#E6F85A" id="layout-statement-plate" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path d="M 1118 151 L 1200 151 L 1200 565 L 908 565 Z" fill="#FF673C" id="layout-corner" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="key_message-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="132 232 811 205"><text x="132" y="306" font-family="Pretendard" font-size="74" fill="#17163B" font-weight="800" text-anchor="start" id="key_message-carrier" data-pptx-placeholder-carrier="true">{{KEY_MESSAGE}}</text></g>
+</svg>

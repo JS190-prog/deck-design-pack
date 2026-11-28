@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="gentle-links-master" data-pptx-master-name="차근 잇기" data-pptx-layout="gentle-links-statement" data-pptx-layout-name="한 문장">
+  <rect x="0" y="0" width="1280" height="720" fill="#F7FBF6" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="88" y="56" width="64" height="8" fill="#236C58" id="layout-start-mark" data-pptx-layer="layout" data-pptx-editable="false" rx="4"/>
+  <rect x="160" y="56" width="30" height="8" fill="#BDDACD" id="layout-next-mark" data-pptx-layer="layout" data-pptx-editable="false" rx="4"/>
+  <rect x="88" y="162" width="1104" height="414" fill="#D9EEE3" id="layout-statement-plate" data-pptx-layer="layout" data-pptx-editable="false" rx="72"/>
+  <rect x="934" y="490" width="209" height="38" fill="#FAE2CA" id="layout-corner" data-pptx-layer="layout" data-pptx-editable="false" rx="19"/>
+  <g id="key_message-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="152 232 811 205"><text x="152" y="299" font-family="Pretendard" font-size="67" fill="#14382F" font-weight="550" text-anchor="start" id="key_message-carrier" data-pptx-placeholder-carrier="true">{{KEY_MESSAGE}}</text></g>
+</svg>

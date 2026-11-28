@@ -32,6 +32,17 @@
       "delivery_purpose": "text"
     }
   },
+  "datum-columns": {
+    "summary": "목표와 실적이 한눈에 비교되는 차분한 수치 보고",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#256254",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "swiss-minimal",
+      "delivery_purpose": "presentation"
+    }
+  },
   "depth-field": {
     "summary": "three.js로 직접 렌더한 3D 장면을 배경에 까는 다크 테크 키노트 덱 — 기술 비전·아키텍처 발표, AI·데이터 플랫폼 소개, 해커톤 데모, 미래 전략 키노트 (reveal.js-threejs 계열의 3D 배경 슬라이드에서 착안)",
     "canvas_format": "ppt169",
@@ -43,6 +54,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "gentle-links": {
+    "summary": "이어진 둥근 형태로 학습 흐름과 다음 행동을 보여 줍니다.",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#236C58",
+    "defaults": {
+      "mode": "instructional",
+      "visual_style": "soft-rounded",
+      "delivery_purpose": "text"
+    }
+  },
   "gradient-mesh": {
     "summary": "그라디언트 메시 핀테크 덱 — 파트너 제안서, 핀테크 IR, 제품 이코노믹스, SaaS 가격 설명 (Stripe 계열 인디고 + 메시 그라디언트에서 착안)",
     "canvas_format": "ppt169",
@@ -52,6 +74,18 @@
       "mode": "pyramid",
       "visual_style": "glassmorphism",
       "delivery_purpose": "balanced"
+    }
+  },
+  "ignition-blocks": {
+    "summary": "코발트와 주황의 큰 색면으로 발표의 전환점을 짚습니다.",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#3225BA",
+    "defaults": {
+      "mode": "showcase",
+      "visual_style": "custom",
+      "delivery_purpose": "text",
+      "visual_style_behavior": "사선으로 맞물린 큰 색면 위에 굵고 큰 글자를 배치하고 본문 배경에는 밝은 단색을 사용한다."
     }
   },
   "jangpm": {
@@ -74,6 +108,17 @@
       "mode": "briefing",
       "visual_style": "swiss-minimal",
       "delivery_purpose": "balanced"
+    }
+  },
+  "margin-folio": {
+    "summary": "넓은 여백에 인용과 그림 설명을 담는 편집형 테마",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#933F31",
+    "defaults": {
+      "mode": "instructional",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
     }
   },
   "mckinsey": {
@@ -150,6 +195,28 @@
     "defaults": {
       "mode": "showcase",
       "visual_style": "brutalist",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "quiet-grain": {
+    "summary": "건축 사진과 가는 선으로 제안의 핵심과 조건에 집중합니다.",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#52293E",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "swiss-minimal",
+      "delivery_purpose": "text"
+    }
+  },
+  "relay-trace": {
+    "summary": "주소와 연결선으로 시스템 흐름을 읽는 다크 테마",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#F0BE73",
+    "defaults": {
+      "mode": "briefing",
+      "visual_style": "dark-tech",
       "delivery_purpose": "presentation"
     }
   },

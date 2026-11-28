@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="quiet-grain-master" data-pptx-master-name="정원의 결" data-pptx-layout="quiet-grain-closing" data-pptx-layout-name="마무리">
+  <rect x="0" y="0" width="1280" height="720" fill="#FAF8F4" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <image id="layout-photo" x="0" y="0" width="1280" height="720" href="../images/pavilion-dusk.jpg" preserveAspectRatio="xMidYMid slice" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="78" y="92" width="532" height="536" fill="#52293E" id="layout-caption-panel" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="118" y="143" width="452" height="1" fill="#B7AEB3" id="layout-rule" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="118" y="184" font-family="Pretendard" font-size="22" fill="#FFFFFF" font-weight="650" text-anchor="start">{{KICKER}}</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="118 219 453 212"><text x="118" y="283" font-family="Pretendard" font-size="64" fill="#FFFFFF" font-weight="450" text-anchor="start" id="title-carrier" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-bounds="118 477 453 96"><text x="118" y="500" font-family="Pretendard" font-size="23" fill="#FFFFFF" font-weight="450" text-anchor="start" id="subtitle-carrier" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+</svg>

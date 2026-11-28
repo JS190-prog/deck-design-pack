@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="gentle-links-master" data-pptx-master-name="차근 잇기" data-pptx-layout="gentle-links-card-grid" data-pptx-layout-name="카드 배열">
+  <rect x="0" y="0" width="1280" height="720" fill="#F7FBF6" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="88" y="56" width="64" height="8" fill="#236C58" id="layout-start-mark" data-pptx-layer="layout" data-pptx-editable="false" rx="4"/>
+  <rect x="160" y="56" width="30" height="8" fill="#BDDACD" id="layout-next-mark" data-pptx-layer="layout" data-pptx-editable="false" rx="4"/>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="88 81 1104 76"><text x="88" y="130" font-family="Pretendard" font-size="49" fill="#14382F" font-weight="650" text-anchor="start" id="title-carrier" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <rect x="88" y="258" width="355" height="288" fill="#D9EEE3" rx="44"/>
+  <text x="116" y="324" font-family="Pretendard" font-size="30" fill="#236C58" font-weight="650" text-anchor="start">01</text>
+  <g id="card_1_title-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="116 351 300 61" data-pptx-placeholder-idx="1"><text x="116" y="382" font-family="Pretendard" font-size="31" fill="#14382F" font-weight="750" text-anchor="start" id="card_1_title-carrier" data-pptx-placeholder-carrier="true">{{CARD_1_TITLE}}</text></g>
+  <g id="card_1_body-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="116 436 302 95" data-pptx-placeholder-idx="2"><text x="116" y="460" font-family="Pretendard" font-size="24" fill="#14382F" font-weight="500" text-anchor="start" id="card_1_body-carrier" data-pptx-placeholder-carrier="true">{{CARD_1_BODY}}</text></g>
+  <rect x="463" y="258" width="355" height="288" fill="#FAE2CA" rx="44"/>
+  <text x="491" y="324" font-family="Pretendard" font-size="30" fill="#236C58" font-weight="650" text-anchor="start">02</text>
+  <g id="card_2_title-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="491 351 300 61" data-pptx-placeholder-idx="3"><text x="491" y="382" font-family="Pretendard" font-size="31" fill="#14382F" font-weight="750" text-anchor="start" id="card_2_title-carrier" data-pptx-placeholder-carrier="true">{{CARD_2_TITLE}}</text></g>
+  <g id="card_2_body-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="491 436 302 95" data-pptx-placeholder-idx="4"><text x="491" y="460" font-family="Pretendard" font-size="24" fill="#14382F" font-weight="500" text-anchor="start" id="card_2_body-carrier" data-pptx-placeholder-carrier="true">{{CARD_2_BODY}}</text></g>
+  <rect x="838" y="258" width="355" height="288" fill="#EAE3F2" rx="44"/>
+  <text x="866" y="324" font-family="Pretendard" font-size="30" fill="#236C58" font-weight="650" text-anchor="start">03</text>
+  <g id="card_3_title-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="866 351 300 61" data-pptx-placeholder-idx="5"><text x="866" y="382" font-family="Pretendard" font-size="31" fill="#14382F" font-weight="750" text-anchor="start" id="card_3_title-carrier" data-pptx-placeholder-carrier="true">{{CARD_3_TITLE}}</text></g>
+  <g id="card_3_body-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="866 436 302 95" data-pptx-placeholder-idx="6"><text x="866" y="460" font-family="Pretendard" font-size="24" fill="#14382F" font-weight="500" text-anchor="start" id="card_3_body-carrier" data-pptx-placeholder-carrier="true">{{CARD_3_BODY}}</text></g>
+</svg>

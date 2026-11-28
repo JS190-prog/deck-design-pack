@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="margin-folio-master" data-pptx-master-name="여백의 주석" data-pptx-layout="folio-columns" data-pptx-layout-name="여백의 주석 · 본문과 인용">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8EEE0" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="76" x2="1168" y2="76" stroke="#D4BFAA" stroke-width="1" id="top-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="650" x2="1168" y2="650" stroke="#D4BFAA" stroke-width="1" id="folio-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="832" y="297" width="336" height="248" fill="#71372C" id="quote-panel" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="860" y1="331" x2="1140" y2="331" stroke="#F8EEE0" stroke-width="1" id="quote-rule" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="112" y1="277" x2="770" y2="277" stroke="#D4BFAA" stroke-width="1" id="body-top" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="112" y="125" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">측정 방법</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 138 1056 66"><text x="112" y="187" font-family="Pretendard" font-size="46" font-weight="700" fill="#30251D" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 208 1056 35"><text x="112" y="234" font-family="Pretendard" font-size="24" font-weight="500" fill="#4F3C2D" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="112" y="330" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">측정 위치</text>
+  <g id="body-one-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="112 350 648 38"><text x="112" y="378" font-family="Pretendard" font-size="26" font-weight="500" fill="#4F3C2D" id="body-one-text" data-pptx-placeholder-carrier="true">{{BODY_ONE}}</text></g>
+  <text x="112" y="452" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">측정 순서</text>
+  <g id="body-two-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="112 473 650 38"><text x="112" y="501" font-family="Pretendard" font-size="26" font-weight="500" fill="#4F3C2D" id="body-two-text" data-pptx-placeholder-carrier="true">{{BODY_TWO}}</text></g>
+  <text x="112" y="559" font-family="Pretendard" font-size="19" font-weight="600" fill="#6B5545">같은 지점에서 잰 세 값의 평균을 기록했습니다.</text>
+  <text x="862" y="369" font-family="Pretendard" font-size="17" font-weight="600" fill="#F8EEE0">현장 기록</text>
+  <text x="862" y="433" font-family="Pretendard" font-size="30" font-weight="700" fill="#F8EEE0">“그늘 경계가</text>
+  <text x="862" y="475" font-family="Pretendard" font-size="30" font-weight="700" fill="#F8EEE0">동쪽으로 옮겨 갔다.”</text>
+  <text x="112" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545">도시의 그늘을 읽는 법</text>
+  <text x="1168" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545" text-anchor="end">01 · 관찰  /  05</text>
+</svg>

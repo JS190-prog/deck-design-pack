@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="margin-folio-master" data-pptx-master-name="여백의 주석" data-pptx-layout="folio-chart" data-pptx-layout-name="여백의 주석 · 그림과 선 차트">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8EEE0" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="76" x2="1168" y2="76" stroke="#D4BFAA" stroke-width="1" id="top-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="650" x2="1168" y2="650" stroke="#D4BFAA" stroke-width="1" id="folio-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="802" y1="266" x2="802" y2="599" stroke="#D4BFAA" stroke-width="1" id="figure-margin" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="112" y1="575" x2="752" y2="575" stroke="#D4BFAA" stroke-width="1" id="figure-caption-rule" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="112" y="125" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">02  /  비교</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 138 1056 66"><text x="112" y="187" font-family="Pretendard" font-size="46" font-weight="700" fill="#30251D" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 208 1056 35"><text x="112" y="234" font-family="Pretendard" font-size="24" font-weight="500" fill="#4F3C2D" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="112" y="288" font-family="Pretendard" font-size="17" font-weight="700" fill="#6B5545">°C</text>
+  <line x1="163" y1="524" x2="752" y2="524" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="144" y="529" font-family="Pretendard" font-size="17" font-weight="600" fill="#6B5545" text-anchor="end">20</text>
+  <line x1="163" y1="452" x2="752" y2="452" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="144" y="457" font-family="Pretendard" font-size="17" font-weight="600" fill="#6B5545" text-anchor="end">30</text>
+  <line x1="163" y1="380" x2="752" y2="380" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="144" y="385" font-family="Pretendard" font-size="17" font-weight="600" fill="#6B5545" text-anchor="end">40</text>
+  <line x1="163" y1="308" x2="752" y2="308" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="144" y="313" font-family="Pretendard" font-size="17" font-weight="600" fill="#6B5545" text-anchor="end">50</text>
+  <polyline points="215,430 448,361 681,393" stroke="#933F31" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="215,475 448,442 681,454" stroke="#6B5545" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="215" cy="430" r="5" fill="#933F31"/>
+  <circle cx="215" cy="475" r="5" fill="#F8EEE0" stroke="#6B5545" stroke-width="2"/>
+  <text x="215" y="553" font-family="Pretendard" font-size="19" font-weight="600" fill="#6B5545" text-anchor="middle">10시</text>
+  <circle cx="448" cy="361" r="5" fill="#933F31"/>
+  <circle cx="448" cy="442" r="5" fill="#F8EEE0" stroke="#6B5545" stroke-width="2"/>
+  <text x="448" y="553" font-family="Pretendard" font-size="19" font-weight="600" fill="#6B5545" text-anchor="middle">13시</text>
+  <circle cx="681" cy="393" r="5" fill="#933F31"/>
+  <circle cx="681" cy="454" r="5" fill="#F8EEE0" stroke="#6B5545" stroke-width="2"/>
+  <text x="681" y="553" font-family="Pretendard" font-size="19" font-weight="600" fill="#6B5545" text-anchor="middle">16시</text>
+  <circle cx="562" cy="285" r="5" fill="#933F31"/>
+  <text x="575" y="291" font-family="Pretendard" font-size="17" font-weight="600" fill="#933F31">햇볕</text>
+  <circle cx="659" cy="285" r="5" fill="#F8EEE0" stroke="#6B5545" stroke-width="2"/>
+  <text x="672" y="291" font-family="Pretendard" font-size="17" font-weight="600" fill="#6B5545">그늘</text>
+  <text x="112" y="610" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">그림 02</text>
+  <text x="213" y="610" font-family="Pretendard" font-size="18" font-weight="500" fill="#4F3C2D">보도블록 표면 온도의 시간대별 변화</text>
+  <text x="832" y="310" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">13시 관찰</text>
+  <text x="832" y="391" font-family="Pretendard" font-size="58" font-weight="700" fill="#933F31">11.2°C</text>
+  <text x="832" y="438" font-family="Pretendard" font-size="20" font-weight="500" fill="#4F3C2D">햇볕 42.6°C · 그늘 31.4°C</text>
+  <text x="832" y="467" font-family="Pretendard" font-size="20" font-weight="500" fill="#4F3C2D">세 시간대 중 가장 큰 격차</text>
+  <text x="112" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545">도시의 그늘을 읽는 법</text>
+  <text x="1168" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545" text-anchor="end">02 · 비교  /  07</text>
+</svg>

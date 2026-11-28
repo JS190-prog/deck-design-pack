@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="datum-columns-master" data-pptx-master-name="기준선" data-pptx-layout="datum-cover" data-pptx-layout-name="기준선 · 표지">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAF8" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="72" y1="650" x2="1208" y2="650" stroke="#CCD8D3" stroke-width="1" id="base-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="72" y="646" width="20" height="4" fill="#256254" id="datum-mark" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="782" y="0" width="498" height="650" fill="#EAF0ED" id="number-surface" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="782" y1="0" x2="782" y2="650" stroke="#CCD8D3" stroke-width="1" id="number-datum" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="72" y="104" font-family="Pretendard" font-size="20" font-weight="700" fill="#256254">2026년 3분기 성과 보고</text>
+  <line x1="72" y1="164" x2="710" y2="164" stroke="#CCD8D3" stroke-width="1"/>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 247 650 103"><text x="72" y="324" font-family="Pretendard" font-size="72" font-weight="700" fill="#192B28" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 359 638 39"><text x="72" y="388" font-family="Pretendard" font-size="27" font-weight="500" fill="#394E49" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="828" y="265" font-family="Pretendard" font-size="23" font-weight="600" fill="#394E49">9월 정시 배송률</text>
+  <text x="1208" y="430" font-family="Pretendard" font-size="134" font-weight="700" fill="#256254" text-anchor="end">94%</text>
+  <line x1="828" y1="479" x2="1208" y2="479" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="828" y="517" font-family="Pretendard" font-size="20" font-weight="600" fill="#516862">6월 대비</text>
+  <text x="1208" y="517" font-family="Pretendard" font-size="23" font-weight="700" fill="#192B28" text-anchor="end">+22%p</text>
+  <text x="72" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#516862">운영기획 · 2026.10</text>
+  <text x="1208" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#516862" text-anchor="end">01</text>
+</svg>

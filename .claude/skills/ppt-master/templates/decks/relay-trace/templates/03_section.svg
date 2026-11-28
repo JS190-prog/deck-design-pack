@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="relay-trace-master" data-pptx-master-name="신호 경로" data-pptx-layout="relay-section" data-pptx-layout-name="신호 경로 · 장 구분">
+  <rect x="0" y="0" width="1280" height="720" fill="#101A23" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="170" y1="0" x2="170" y2="650" stroke="#304955" stroke-width="1" id="address-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="49" y1="650" x2="1200" y2="650" stroke="#304955" stroke-width="1" id="footer-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="49" y="58" width="20" height="3" fill="#F0BE73" id="rail-signal" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="224" y1="473" x2="1200" y2="473" stroke="#304955" stroke-width="1" id="section-base" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="1051" y="196" width="149" height="149" fill="#162833" id="section-tile" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="49" y="108" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">03</text>
+  <text x="49" y="144" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4">장 구분</text>
+  <text x="224" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#A1BBC4">이벤트 처리 개선</text>
+  <text x="1200" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#A1BBC4" text-anchor="end">03</text>
+  <text x="224" y="197" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">01  /  수집 구조</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="224 258 809 93"><text x="224" y="327" font-family="Pretendard" font-size="65" font-weight="700" fill="#F0F6F5" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="224 361 809 36"><text x="224" y="388" font-family="Pretendard" font-size="25" font-weight="500" fill="#D0DFE3" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <path d="M 1075 270 H 1125 V 232 H 1177 M 1125 270 V 311 H 1177" fill="none" stroke="#F0BE73" stroke-width="2"/>
+  <circle cx="1075" cy="270" r="7" fill="#F0BE73" stroke="#F0BE73" stroke-width="2"/>
+  <circle cx="1177" cy="232" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+  <circle cx="1177" cy="311" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+  <text x="224" y="523" font-family="Pretendard" font-size="17" font-weight="700" fill="#A1BBC4" letter-spacing="2.1">수집</text>
+  <text x="520" y="523" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">대기열</text>
+  <text x="844" y="523" font-family="Pretendard" font-size="17" font-weight="700" fill="#A1BBC4" letter-spacing="2.1">처리</text>
+  <line x1="288" y1="516" x2="492" y2="516" stroke="#64818D" stroke-width="1"/>
+  <line x1="602" y1="516" x2="816" y2="516" stroke="#64818D" stroke-width="1"/>
+  <circle cx="492" cy="516" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+  <circle cx="816" cy="516" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+</svg>

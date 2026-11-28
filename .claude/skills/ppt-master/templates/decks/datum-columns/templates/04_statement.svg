@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="datum-columns-master" data-pptx-master-name="기준선" data-pptx-layout="datum-statement" data-pptx-layout-name="기준선 · 한 문장">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAF8" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="72" y1="650" x2="1208" y2="650" stroke="#CCD8D3" stroke-width="1" id="base-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="72" y="646" width="20" height="4" fill="#256254" id="datum-mark" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="498" y1="215" x2="498" y2="542" stroke="#CCD8D3" stroke-width="1" id="statement-datum" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="72" y="110" font-family="Pretendard" font-size="20" font-weight="700" fill="#256254">핵심 판단</text>
+  <text x="72" y="279" font-family="Pretendard" font-size="22" font-weight="600" fill="#394E49">6월 → 9월</text>
+  <text x="453" y="412" font-family="Pretendard" font-size="100" font-weight="700" fill="#256254" text-anchor="end">+22%p</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="553 307 655 68"><text x="553" y="357" font-family="Pretendard" font-size="47" font-weight="700" fill="#192B28" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="553 388 650 35"><text x="553" y="414" font-family="Pretendard" font-size="24" font-weight="500" fill="#394E49" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="553" y="468" font-family="Pretendard" font-size="21" font-weight="500" fill="#516862">정시 배송률 72% → 94%</text>
+  <text x="72" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#516862">정기배송 운영 성과</text>
+  <text x="1208" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#516862" text-anchor="end">04</text>
+</svg>

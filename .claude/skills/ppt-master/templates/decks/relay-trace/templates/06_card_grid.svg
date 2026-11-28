@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="relay-trace-master" data-pptx-master-name="신호 경로" data-pptx-layout="relay-cards" data-pptx-layout-name="신호 경로 · 단계 카드">
+  <rect x="0" y="0" width="1280" height="720" fill="#101A23" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="170" y1="0" x2="170" y2="650" stroke="#304955" stroke-width="1" id="address-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="49" y1="650" x2="1200" y2="650" stroke="#304955" stroke-width="1" id="footer-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="49" y="58" width="20" height="3" fill="#F0BE73" id="rail-signal" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="224" y="262" width="312" height="288" fill="#162833" id="stage-surface-0" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="556" y="262" width="312" height="288" fill="#162833" id="stage-surface-1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="888" y="262" width="312" height="288" fill="#162833" id="stage-surface-2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="49" y="108" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">06</text>
+  <text x="49" y="144" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4">단계</text>
+  <text x="224" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#A1BBC4">이벤트 처리 개선</text>
+  <text x="1200" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#A1BBC4" text-anchor="end">06</text>
+  <text x="224" y="81" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">처리 단계</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="224 97 976 63"><text x="224" y="144" font-family="Pretendard" font-size="44" font-weight="700" fill="#F0F6F5" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="224 166 976 33"><text x="224" y="191" font-family="Pretendard" font-size="23" font-weight="500" fill="#D0DFE3" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="246" y="313" font-family="Pretendard" font-size="17" font-weight="700" fill="#A1BBC4" letter-spacing="2.1">01</text>
+  <line x1="246" y1="341" x2="514" y2="341" stroke="#304955" stroke-width="1"/>
+  <g id="stage-1-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="246 374 260 53"><text x="246" y="414" font-family="Pretendard" font-size="37" font-weight="700" fill="#F0F6F5" id="stage-1-text" data-pptx-placeholder-carrier="true">{{STAGE_1}}</text></g>
+  <text x="246" y="479" font-family="Pretendard" font-size="20" font-weight="500" fill="#D0DFE3">이벤트를 받아 순서를 기록</text>
+  <circle cx="505" cy="307" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+  <text x="578" y="313" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">02</text>
+  <line x1="578" y1="341" x2="846" y2="341" stroke="#304955" stroke-width="1"/>
+  <g id="stage-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="578 374 260 53"><text x="578" y="414" font-family="Pretendard" font-size="37" font-weight="700" fill="#F0F6F5" id="stage-2-text" data-pptx-placeholder-carrier="true">{{STAGE_2}}</text></g>
+  <text x="578" y="479" font-family="Pretendard" font-size="20" font-weight="500" fill="#D0DFE3">순간 부하를 흡수</text>
+  <circle cx="837" cy="307" r="7" fill="#F0BE73" stroke="#F0BE73" stroke-width="2"/>
+  <text x="910" y="313" font-family="Pretendard" font-size="17" font-weight="700" fill="#A1BBC4" letter-spacing="2.1">03</text>
+  <line x1="910" y1="341" x2="1178" y2="341" stroke="#304955" stroke-width="1"/>
+  <g id="stage-3-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="910 374 260 53"><text x="910" y="414" font-family="Pretendard" font-size="37" font-weight="700" fill="#F0F6F5" id="stage-3-text" data-pptx-placeholder-carrier="true">{{STAGE_3}}</text></g>
+  <text x="910" y="479" font-family="Pretendard" font-size="20" font-weight="500" fill="#D0DFE3">배치 단위로 이벤트 처리</text>
+  <circle cx="1169" cy="307" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+</svg>
