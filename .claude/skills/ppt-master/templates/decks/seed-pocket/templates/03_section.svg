@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="seed-pocket-master" data-pptx-master-name="씨앗 주머니" data-pptx-layout="03_section" data-pptx-layout-name="문제">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFF9EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="128" width="1136" height="450" rx="70" fill="#F9D9EA" id="pocket" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect x="112" y="166" width="116" height="48" rx="24" fill="#FFFFFF"/>
+<text x="170" y="199" font-family="Pretendard" font-size="24" font-weight="800" fill="#693A72" text-anchor="middle">문제</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 259 780 81"><text x="112" y="322" font-family="Pretendard" font-size="63" font-weight="800" fill="#302338" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<text x="112" y="400" font-family="Pretendard" font-size="63" font-weight="800" fill="#302338" text-anchor="start">싹이 날까요?</text>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 474 770 44"><text x="112" y="500" font-family="Pretendard" font-size="26" font-weight="500" fill="#47394D" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<circle cx="1020" cy="358" r="112" fill="#FFFFFF"/>
+<text x="1020" y="401" font-family="Pretendard" font-size="124" font-weight="800" fill="#693A72" text-anchor="middle">?</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="choice-notch-master" data-pptx-master-name="선택의 표식" data-pptx-layout="09_timeline" data-pptx-layout-name="시범 운영 로드맵">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FAF8FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<line x1="72" y1="93" x2="768" y2="93" stroke="#592594" stroke-width="4" id="heading-line" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect x="72" y="307" width="1136" height="219" rx="0" fill="#EEE2FF" id="roadmap-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 111 1120 70"><text x="72" y="163" font-family="Pretendard" font-size="52" font-weight="800" fill="#23193B" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 186 1120 42"><text x="72" y="210" font-family="Pretendard" font-size="24" font-weight="500" fill="#443954" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<line x1="135" y1="355" x2="1154" y2="355" stroke="#592594" stroke-width="3"/>
+<circle cx="135" cy="355" r="12" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<text x="135" y="423" font-family="Pretendard" font-size="25" font-weight="800" fill="#592594" text-anchor="start">1–2주차</text>
+<text x="135" y="468" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">업무 기준 협의</text>
+<circle cx="410" cy="355" r="12" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<text x="410" y="423" font-family="Pretendard" font-size="25" font-weight="800" fill="#592594" text-anchor="start">3–5주차</text>
+<text x="410" y="468" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">예약 기능 검증</text>
+<circle cx="685" cy="355" r="12" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<text x="685" y="423" font-family="Pretendard" font-size="25" font-weight="800" fill="#592594" text-anchor="start">6–9주차</text>
+<text x="685" y="468" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">두 공간 시범</text>
+<circle cx="960" cy="355" r="12" fill="#592594" stroke="#592594" stroke-width="2.5"/>
+<text x="960" y="423" font-family="Pretendard" font-size="25" font-weight="800" fill="#592594" text-anchor="start">10주차</text>
+<text x="960" y="468" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">확대 여부 심의</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="choice-notch-master" data-pptx-master-name="선택의 표식" data-pptx-layout="04_statement" data-pptx-layout-name="핵심 권고">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FAF8FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="215" width="1136" height="325" rx="0" fill="#EEE2FF" id="statement-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+<path d="M104 215 h104 v38 h-40 l-12 12 l-12 -12 h-40Z" fill="#592594"/>
+<text x="156" y="241" font-family="Pretendard" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">권고안</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="105 333 1060 74"><text x="105" y="389" font-family="Pretendard" font-size="56" font-weight="800" fill="#23193B" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="105 432 1060 45"><text x="105" y="459" font-family="Pretendard" font-size="27" font-weight="500" fill="#443954" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+</svg>

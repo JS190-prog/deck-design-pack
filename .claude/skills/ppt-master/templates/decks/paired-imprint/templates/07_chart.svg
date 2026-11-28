@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="paired-imprint-master" data-pptx-master-name="맞접이" data-pptx-layout="paired-imprint-body" data-pptx-layout-name="맞접이 · 일반 본문">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8F2E7" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text x="80" y="86" font-family="Pretendard" font-size="18" font-weight="700" fill="#843E31" text-anchor="start">변화 수치</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 105 1120 60">
+  <text x="80" y="153" font-family="Pretendard" font-size="48" font-weight="700" fill="#2B2925" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="80 175 1120 35">
+  <text x="80" y="198" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <text x="80" y="324" font-family="Pretendard" font-size="25" font-weight="700" fill="#843E31" text-anchor="start">개입 전</text>
+  <rect x="260" y="285" width="560" height="54" fill="#843E31"/>
+  <text x="838" y="324" font-family="Pretendard" font-size="29" font-weight="700" fill="#843E31" text-anchor="start">70%</text>
+  <text x="80" y="449" font-family="Pretendard" font-size="25" font-weight="700" fill="#326052" text-anchor="start">개입 후</text>
+  <rect x="260" y="410" width="720" height="54" fill="#326052"/>
+  <text x="998" y="449" font-family="Pretendard" font-size="29" font-weight="700" fill="#326052" text-anchor="start">90%</text>
+  <line x1="260" y1="500" x2="1060" y2="500" stroke="#D9CAB9" stroke-width="1"/>
+  <line x1="260" y1="500" x2="260" y2="511" stroke="#D9CAB9" stroke-width="1"/>
+  <text x="260" y="541" font-family="Pretendard" font-size="19" font-weight="500" fill="#63594D" text-anchor="middle">0%</text>
+  <line x1="460" y1="500" x2="460" y2="511" stroke="#D9CAB9" stroke-width="1"/>
+  <text x="460" y="541" font-family="Pretendard" font-size="19" font-weight="500" fill="#63594D" text-anchor="middle">25%</text>
+  <line x1="660" y1="500" x2="660" y2="511" stroke="#D9CAB9" stroke-width="1"/>
+  <text x="660" y="541" font-family="Pretendard" font-size="19" font-weight="500" fill="#63594D" text-anchor="middle">50%</text>
+  <line x1="860" y1="500" x2="860" y2="511" stroke="#D9CAB9" stroke-width="1"/>
+  <text x="860" y="541" font-family="Pretendard" font-size="19" font-weight="500" fill="#63594D" text-anchor="middle">75%</text>
+  <line x1="1060" y1="500" x2="1060" y2="511" stroke="#D9CAB9" stroke-width="1"/>
+  <text x="1060" y="541" font-family="Pretendard" font-size="19" font-weight="500" fill="#63594D" text-anchor="middle">100%</text>
+  <text x="80" y="602" font-family="Pretendard" font-size="21" font-weight="500" fill="#63594D" text-anchor="start">가상 관찰 · 각 기간 반납 완료 100건 · 같은 도구 12종</text>
+  <text x="1200" y="671" font-family="Pretendard" font-size="16" font-weight="500" fill="#63594D" text-anchor="end">07</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="seed-pocket-master" data-pptx-master-name="씨앗 주머니" data-pptx-layout="01_cover" data-pptx-layout-name="표지">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFF9EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="750" y="76" width="458" height="564" rx="112" fill="#F9D9EA" id="art-panel" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text x="72" y="126" font-family="Pretendard" font-size="23" font-weight="800" fill="#693A72" text-anchor="start">교실 관찰 수업</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 247 620 98"><text x="72" y="327" font-family="Pretendard" font-size="80" font-weight="800" fill="#302338" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 361 620 48"><text x="72" y="391" font-family="Pretendard" font-size="30" font-weight="500" fill="#47394D" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<path d="M807 498 H1150 Q1150 578 1070 578 H887 Q807 578 807 498Z" fill="#FFE7AE"/>
+<path d="M925 491 c-49 -32 -42 -101 31 -119 c60 38 50 89 -31 119Z" fill="#693A72"/>
+<path d="M926 477 C911 407 951 364 979 325 M974 337 C981 260 1066 234 1115 244 C1102 315 1045 351 974 337Z" fill="#CFEDDD" stroke="#693A72" stroke-width="6"/>
+<circle cx="859" cy="220" r="21" fill="#E8DAFF"/>
+<circle cx="1087" cy="422" r="17" fill="#FFFFFF"/>
+<text x="74" y="579" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">관찰하고, 예상하고, 확인해요</text>
+</svg>

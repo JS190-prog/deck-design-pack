@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="lesson-selvage-master" data-pptx-master-name="배움매듭" data-pptx-layout="lesson-selvage-two-column" data-pptx-layout-name="배움매듭 · 두열">
+  <rect x="0" y="0" width="1280" height="720" fill="#F1F2FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text x="80" y="86" font-family="Pretendard" font-size="18" font-weight="700" fill="#3A4591" text-anchor="start">풀이 예제</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 105 1120 60">
+  <text x="80" y="153" font-family="Pretendard" font-size="48" font-weight="700" fill="#202443" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="80 175 1120 35">
+  <text x="80" y="198" font-family="Pretendard" font-size="23" font-weight="500" fill="#333D60" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <line x1="107" y1="262" x2="107" y2="528" stroke="#BCC6E5" stroke-width="2"/>
+  <rect x="80" y="273" width="54" height="54" fill="#3A4591"/>
+  <text x="107" y="309" font-family="Pretendard" font-size="25" font-weight="700" fill="#F1F2FF" text-anchor="middle">1</text>
+  <text x="162" y="308" font-family="Pretendard" font-size="28" font-weight="700" fill="#202443" text-anchor="start">분모</text>
+  <g id="slot-step_1" data-pptx-placeholder="body" data-pptx-placeholder-idx="2" data-pptx-placeholder-bounds="292 283 335 37">
+  <text x="292" y="308" font-family="Pretendard" font-size="25" font-weight="500" fill="#333D60" text-anchor="start" data-pptx-placeholder-carrier="true">{{STEP_1}}</text>
+  </g>
+  <rect x="80" y="372" width="54" height="54" fill="#3A4591"/>
+  <text x="107" y="408" font-family="Pretendard" font-size="25" font-weight="700" fill="#F1F2FF" text-anchor="middle">2</text>
+  <text x="162" y="407" font-family="Pretendard" font-size="28" font-weight="700" fill="#202443" text-anchor="start">분자</text>
+  <g id="slot-step_2" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="292 382 335 37">
+  <text x="292" y="407" font-family="Pretendard" font-size="25" font-weight="500" fill="#333D60" text-anchor="start" data-pptx-placeholder-carrier="true">{{STEP_2}}</text>
+  </g>
+  <rect x="80" y="471" width="54" height="54" fill="#3A4591"/>
+  <text x="107" y="507" font-family="Pretendard" font-size="25" font-weight="700" fill="#F1F2FF" text-anchor="middle">3</text>
+  <text x="162" y="506" font-family="Pretendard" font-size="28" font-weight="700" fill="#202443" text-anchor="start">계산</text>
+  <g id="slot-step_3" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="292 481 335 37">
+  <text x="292" y="506" font-family="Pretendard" font-size="25" font-weight="500" fill="#333D60" text-anchor="start" data-pptx-placeholder-carrier="true">{{STEP_3}}</text>
+  </g>
+  <rect x="698" y="265" width="502" height="280" fill="#E1E6FC"/>
+  <text x="740" y="327" font-family="Pretendard" font-size="22" font-weight="700" fill="#3A4591" text-anchor="start">완료율</text>
+  <g id="slot-result" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="740 344 410 124">
+  <text x="740" y="456" font-family="Pretendard" font-size="112" font-weight="700" fill="#3A4591" text-anchor="start" data-pptx-placeholder-carrier="true">{{RESULT}}</text>
+  </g>
+  <text x="744" y="504" font-family="Pretendard" font-size="23" font-weight="500" fill="#333D60" text-anchor="start">확인 화면까지 도달한 비율</text>
+  <line x1="80" y1="684" x2="336" y2="684" stroke="#BCC6E5" stroke-width="1"/>
+  <text x="88" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#4E5774" text-anchor="start">개념</text>
+  <path d="M 360 684 H 381 L 387 676 L 393 684 H 616" fill="none" stroke="#3A4591" stroke-width="2"/>
+  <circle cx="387" cy="676" r="3" fill="#3A4591"/>
+  <text x="368" y="670" font-family="Pretendard" font-size="17" font-weight="700" fill="#3A4591" text-anchor="start">풀이</text>
+  <line x1="640" y1="684" x2="896" y2="684" stroke="#BCC6E5" stroke-width="1"/>
+  <text x="648" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#4E5774" text-anchor="start">확인</text>
+  <line x1="920" y1="684" x2="1176" y2="684" stroke="#BCC6E5" stroke-width="1"/>
+  <text x="928" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#4E5774" text-anchor="start">정리</text>
+  <text x="1200" y="670" font-family="Pretendard" font-size="16" font-weight="500" fill="#4E5774" text-anchor="end">05</text>
+</svg>

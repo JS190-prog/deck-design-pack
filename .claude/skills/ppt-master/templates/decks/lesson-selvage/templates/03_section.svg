@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="lesson-selvage-master" data-pptx-master-name="배움매듭" data-pptx-layout="lesson-selvage-chapter" data-pptx-layout-name="배움매듭 · 표지와 장 구분">
+  <rect x="0" y="0" width="1280" height="720" fill="#F1F2FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="820" y="116" width="380" height="432" fill="#E1E6FC"/>
+  <path d="M 930 468 V 354 H 1008 V 276 H 1090 V 195" fill="none" stroke="#3A4591" stroke-width="3"/>
+  <circle cx="930" cy="468" r="7" fill="#3A4591"/>
+  <text x="944" y="498" font-family="Pretendard" font-size="20" font-weight="700" fill="#333D60" text-anchor="start">시작</text>
+  <circle cx="1008" cy="354" r="7" fill="#3A4591"/>
+  <text x="1022" y="384" font-family="Pretendard" font-size="20" font-weight="700" fill="#333D60" text-anchor="start">완료</text>
+  <circle cx="1090" cy="276" r="7" fill="#3A4591"/>
+  <text x="1104" y="306" font-family="Pretendard" font-size="20" font-weight="700" fill="#333D60" text-anchor="start">비율</text>
+  <circle cx="1090" cy="195" r="14" fill="#A7B681"/>
+  <text x="80" y="170" font-family="Pretendard" font-size="21" font-weight="700" fill="#3A4591" text-anchor="start">두 번째 단계 · 풀이</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 219 720 78">
+  <text x="80" y="285" font-family="Pretendard" font-size="66" font-weight="700" fill="#202443" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-title_line" data-pptx-placeholder="body" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="80 299 720 78">
+  <text x="80" y="365" font-family="Pretendard" font-size="66" font-weight="700" fill="#202443" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE_LINE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="2" data-pptx-placeholder-bounds="80 423 720 37">
+  <text x="80" y="448" font-family="Pretendard" font-size="25" font-weight="500" fill="#333D60" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <line x1="80" y1="684" x2="336" y2="684" stroke="#BCC6E5" stroke-width="1"/>
+  <text x="88" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#4E5774" text-anchor="start">개념</text>
+  <path d="M 360 684 H 381 L 387 676 L 393 684 H 616" fill="none" stroke="#3A4591" stroke-width="2"/>
+  <circle cx="387" cy="676" r="3" fill="#3A4591"/>
+  <text x="368" y="670" font-family="Pretendard" font-size="17" font-weight="700" fill="#3A4591" text-anchor="start">풀이</text>
+  <line x1="640" y1="684" x2="896" y2="684" stroke="#BCC6E5" stroke-width="1"/>
+  <text x="648" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#4E5774" text-anchor="start">확인</text>
+  <line x1="920" y1="684" x2="1176" y2="684" stroke="#BCC6E5" stroke-width="1"/>
+  <text x="928" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#4E5774" text-anchor="start">정리</text>
+  <text x="1200" y="670" font-family="Pretendard" font-size="16" font-weight="500" fill="#4E5774" text-anchor="end">03</text>
+</svg>

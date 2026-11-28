@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="figure-register-master" data-pptx-master-name="도판첩" data-pptx-layout="figure-register-timeline" data-pptx-layout-name="도판첩 · 일정">
+  <rect x="0" y="0" width="1280" height="720" fill="#FCFAF7" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="180" y="242" width="920" height="257" fill="#F0EAF5" id="figure-surface" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="160" y="86" font-family="Pretendard" font-size="18" font-weight="700" fill="#613C76" text-anchor="start">참고자료</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="160 105 960 60">
+  <text x="160" y="153" font-family="Pretendard" font-size="48" font-weight="700" fill="#241C2D" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="160 175 960 35">
+  <text x="160" y="198" font-family="Pretendard" font-size="23" font-weight="500" fill="#483C53" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <path d="M 187 228 H 162 V 513 H 187" fill="none" stroke="#613C76" stroke-width="2"/>
+  <path d="M 1093 228 H 1118 V 513 H 1093" fill="none" stroke="#613C76" stroke-width="2"/>
+  <line x1="216" y1="326" x2="816" y2="326" stroke="#CFC1D5" stroke-width="2"/>
+  <circle cx="216" cy="326" r="7" fill="#613C76"/>
+  <text x="216" y="301" font-family="Pretendard" font-size="21" font-weight="700" fill="#613C76" text-anchor="start">자료 01</text>
+  <text x="216" y="391" font-family="Pretendard" font-size="29" font-weight="700" fill="#241C2D" text-anchor="start">관찰 계획서</text>
+  <text x="216" y="430" font-family="Pretendard" font-size="22" font-weight="500" fill="#483C53" text-anchor="start">좌석과 관찰 시각 정의</text>
+  <circle cx="516" cy="326" r="7" fill="#613C76"/>
+  <text x="516" y="301" font-family="Pretendard" font-size="21" font-weight="700" fill="#613C76" text-anchor="start">자료 02</text>
+  <text x="516" y="391" font-family="Pretendard" font-size="29" font-weight="700" fill="#241C2D" text-anchor="start">원시 기록표</text>
+  <text x="516" y="430" font-family="Pretendard" font-size="22" font-weight="500" fill="#483C53" text-anchor="start">평일 10일 착석 수</text>
+  <circle cx="816" cy="326" r="7" fill="#613C76"/>
+  <text x="816" y="301" font-family="Pretendard" font-size="21" font-weight="700" fill="#613C76" text-anchor="start">자료 03</text>
+  <text x="816" y="391" font-family="Pretendard" font-size="29" font-weight="700" fill="#241C2D" text-anchor="start">집계표</text>
+  <text x="816" y="430" font-family="Pretendard" font-size="22" font-weight="500" fill="#483C53" text-anchor="start">시간대별 평균과 비율</text>
+  <line x1="180" y1="545" x2="1100" y2="545" stroke="#CFC1D5" stroke-width="1"/>
+  <text x="180" y="577" font-family="Pretendard" font-size="19" font-weight="700" fill="#613C76" text-anchor="start">자료 연결</text>
+  <text x="312" y="577" font-family="Pretendard" font-size="21" font-weight="700" fill="#241C2D" text-anchor="start">정의·원시 기록·집계의 연결 관계</text>
+  <text x="312" y="610" font-family="Pretendard" font-size="18" font-weight="500" fill="#66596D" text-anchor="start">출처 · 가상 연구 자료 목록</text>
+  <text x="1120" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#66596D" text-anchor="end">09</text>
+</svg>

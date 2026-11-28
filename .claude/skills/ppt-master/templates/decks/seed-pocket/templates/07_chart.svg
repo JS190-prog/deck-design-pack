@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="seed-pocket-master" data-pptx-master-name="씨앗 주머니" data-pptx-layout="07_chart" data-pptx-layout-name="관찰 그래프">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFF9EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="235" width="1136" height="353" rx="44" fill="#FFFFFF" id="chart-panel" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 101 1120 70"><text x="72" y="153" font-family="Pretendard" font-size="52" font-weight="800" fill="#302338" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 175 1120 42"><text x="72" y="199" font-family="Pretendard" font-size="24" font-weight="500" fill="#47394D" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<line x1="395" y1="293" x2="395" y2="496" stroke="#DFCBD9" stroke-width="1"/>
+<text x="395" y="538" font-family="Pretendard" font-size="21" font-weight="500" fill="#67536A" text-anchor="middle">0</text>
+<line x1="519" y1="293" x2="519" y2="496" stroke="#DFCBD9" stroke-width="1"/>
+<text x="519" y="538" font-family="Pretendard" font-size="21" font-weight="500" fill="#67536A" text-anchor="middle">2</text>
+<line x1="643" y1="293" x2="643" y2="496" stroke="#DFCBD9" stroke-width="1"/>
+<text x="643" y="538" font-family="Pretendard" font-size="21" font-weight="500" fill="#67536A" text-anchor="middle">4</text>
+<line x1="767" y1="293" x2="767" y2="496" stroke="#DFCBD9" stroke-width="1"/>
+<text x="767" y="538" font-family="Pretendard" font-size="21" font-weight="500" fill="#67536A" text-anchor="middle">6</text>
+<line x1="891" y1="293" x2="891" y2="496" stroke="#DFCBD9" stroke-width="1"/>
+<text x="891" y="538" font-family="Pretendard" font-size="21" font-weight="500" fill="#67536A" text-anchor="middle">8</text>
+<line x1="1015" y1="293" x2="1015" y2="496" stroke="#DFCBD9" stroke-width="1"/>
+<text x="1015" y="538" font-family="Pretendard" font-size="21" font-weight="500" fill="#67536A" text-anchor="middle">10</text>
+<text x="119" y="355" font-family="Pretendard" font-size="26" font-weight="800" fill="#302338" text-anchor="start">촉촉한 종이</text>
+<text x="119" y="457" font-family="Pretendard" font-size="26" font-weight="800" fill="#302338" text-anchor="start">마른 종이</text>
+<rect x="395" y="324" width="496" height="42" rx="21" fill="#693A72"/>
+<text x="912" y="355" font-family="Pretendard" font-size="29" font-weight="800" fill="#693A72" text-anchor="start">8알</text>
+<circle cx="395" cy="448" r="7" fill="#693A72"/>
+<text x="419" y="458" font-family="Pretendard" font-size="29" font-weight="800" fill="#693A72" text-anchor="start">0알</text>
+<text x="1068" y="538" font-family="Pretendard" font-size="21" font-weight="500" fill="#67536A" text-anchor="start">발아 개수</text>
+</svg>

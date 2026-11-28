@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="choice-notch-master" data-pptx-master-name="선택의 표식" data-pptx-layout="03_section" data-pptx-layout-name="결정 질문">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FAF8FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="92" width="1136" height="480" rx="0" fill="#D6B9FF" id="question-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+<path d="M106 92 h122 v38 h-49 l-12 12 l-12 -12 h-49Z" fill="#592594"/>
+<text x="167" y="118" font-family="Pretendard" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">심의 질문</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="110 238 1060 79"><text x="110" y="299" font-family="Pretendard" font-size="61" font-weight="800" fill="#23193B" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<text x="110" y="378" font-family="Pretendard" font-size="61" font-weight="800" fill="#23193B" text-anchor="start">예약을 받을까요?</text>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="110 460 1030 45"><text x="110" y="487" font-family="Pretendard" font-size="27" font-weight="500" fill="#443954" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+</svg>

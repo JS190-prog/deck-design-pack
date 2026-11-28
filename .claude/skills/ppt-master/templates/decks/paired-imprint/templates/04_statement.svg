@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="paired-imprint-master" data-pptx-master-name="맞접이" data-pptx-layout="paired-imprint-statement" data-pptx-layout-name="맞접이 · 한문장">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8F2E7" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path d="M 128 279 H 1200 V 539 H 80 V 327 Z" fill="#E4EBE0" id="fold-after" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="80" y="86" font-family="Pretendard" font-size="18" font-weight="700" fill="#843E31" text-anchor="start">현장 한마디</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 105 1120 60">
+  <text x="80" y="153" font-family="Pretendard" font-size="48" font-weight="700" fill="#2B2925" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="80 175 1120 35">
+  <text x="80" y="198" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <path d="M 128 279 V 327 H 80 Z" fill="#326052"/>
+  <text x="156" y="405" font-family="Pretendard" font-size="41" font-weight="700" fill="#2B2925" text-anchor="start">“목록을 읽지 않고도 어디에 둘지 알겠더라고요.”</text>
+  <text x="160" y="478" font-family="Pretendard" font-size="22" font-weight="700" fill="#326052" text-anchor="start">개입 후 이용자 인터뷰 · 가상 발언</text>
+  <text x="1200" y="671" font-family="Pretendard" font-size="16" font-weight="500" fill="#63594D" text-anchor="end">04</text>
+</svg>

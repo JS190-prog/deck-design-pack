@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="seed-pocket-master" data-pptx-master-name="씨앗 주머니" data-pptx-layout="05_two_column" data-pptx-layout-name="힌트">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFF9EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="128" width="1136" height="450" rx="70" fill="#FFE7AE" id="pocket" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect x="112" y="166" width="116" height="48" rx="24" fill="#FFFFFF"/>
+<text x="170" y="199" font-family="Pretendard" font-size="24" font-weight="800" fill="#693A72" text-anchor="middle">힌트</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 237 1032 68"><text x="112" y="287" font-family="Pretendard" font-size="50" font-weight="800" fill="#302338" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<rect x="112" y="325" width="470" height="132" rx="30" fill="#FFFFFF"/>
+<rect x="606" y="325" width="562" height="132" rx="30" fill="#FFFFFF"/>
+<text x="142" y="377" font-family="Pretendard" font-size="32" font-weight="800" fill="#302338" text-anchor="start">가 컵</text>
+<text x="142" y="422" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">종이가 촉촉해요</text>
+<text x="636" y="377" font-family="Pretendard" font-size="32" font-weight="800" fill="#302338" text-anchor="start">나 컵</text>
+<text x="636" y="422" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">종이가 말라 있어요</text>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 503 925 42"><text x="112" y="527" font-family="Pretendard" font-size="24" font-weight="500" fill="#47394D" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+</svg>

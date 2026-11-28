@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="choice-notch-master" data-pptx-master-name="선택의 표식" data-pptx-layout="02_agenda" data-pptx-layout-name="검토 순서">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FAF8FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<line x1="72" y1="93" x2="272" y2="93" stroke="#592594" stroke-width="4" id="heading-line" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect x="72" y="244" width="1136" height="338" rx="0" fill="#FFFFFF" id="agenda-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 111 1120 70"><text x="72" y="163" font-family="Pretendard" font-size="52" font-weight="800" fill="#23193B" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 186 1120 42"><text x="72" y="210" font-family="Pretendard" font-size="24" font-weight="500" fill="#443954" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<text x="103" y="318" font-family="Pretendard" font-size="27" font-weight="800" fill="#592594" text-anchor="start">01</text>
+<text x="194" y="318" font-family="Pretendard" font-size="29" font-weight="800" fill="#23193B" text-anchor="start">대안 확인</text>
+<text x="471" y="318" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">각 방식의 운영 범위와 제약을 봅니다.</text>
+<line x1="103" y1="346" x2="1175" y2="346" stroke="#D9CFE9" stroke-width="1"/>
+<text x="103" y="420" font-family="Pretendard" font-size="27" font-weight="800" fill="#592594" text-anchor="start">02</text>
+<text x="194" y="420" font-family="Pretendard" font-size="29" font-weight="800" fill="#23193B" text-anchor="start">기준 대조</text>
+<text x="471" y="420" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">비용·일정과 기준별 충족도를 읽습니다.</text>
+<line x1="103" y1="448" x2="1175" y2="448" stroke="#D9CFE9" stroke-width="1"/>
+<text x="103" y="522" font-family="Pretendard" font-size="27" font-weight="800" fill="#592594" text-anchor="start">03</text>
+<text x="194" y="522" font-family="Pretendard" font-size="29" font-weight="800" fill="#23193B" text-anchor="start">승인 조건</text>
+<text x="471" y="522" font-family="Pretendard" font-size="25" font-weight="500" fill="#443954" text-anchor="start">시범 범위와 확대 판단 시점을 정합니다.</text>
+</svg>

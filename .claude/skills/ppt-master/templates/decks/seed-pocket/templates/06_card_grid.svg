@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="seed-pocket-master" data-pptx-master-name="씨앗 주머니" data-pptx-layout="06_card_grid" data-pptx-layout-name="낱말 카드">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#FFF9EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="235" width="1136" height="348" rx="40" fill="#FFFFFF" id="lesson-cards" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 101 1120 70"><text x="72" y="153" font-family="Pretendard" font-size="52" font-weight="800" fill="#302338" text-anchor="start" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+<g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 175 1120 42"><text x="72" y="199" font-family="Pretendard" font-size="24" font-weight="500" fill="#47394D" text-anchor="start" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+<rect x="94" y="255" width="344" height="300" rx="42" fill="#F9D9EA"/>
+<path d="M172 368 c-49 -32 -42 -101 31 -119 c60 38 50 89 -31 119Z" fill="#693A72"/>
+<text x="124" y="423" font-family="Pretendard" font-size="43" font-weight="800" fill="#302338" text-anchor="start">발아</text>
+<text x="124" y="474" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">씨앗에서 뿌리가</text>
+<text x="124" y="510" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">처음 나오는 일</text>
+<rect x="464" y="255" width="344" height="300" rx="42" fill="#FFE7AE"/>
+<circle cx="531" cy="316" r="29" fill="#693A72"/>
+<text x="494" y="423" font-family="Pretendard" font-size="43" font-weight="800" fill="#302338" text-anchor="start">산소</text>
+<text x="494" y="474" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">씨앗이 숨을 쉬는 데</text>
+<text x="494" y="510" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">필요한 공기 성분</text>
+<rect x="834" y="255" width="344" height="300" rx="42" fill="#CFEDDD"/>
+<path d="M899 279 Q956 346 899 348 Q842 346 899 279Z" fill="#693A72"/>
+<text x="864" y="423" font-family="Pretendard" font-size="43" font-weight="800" fill="#302338" text-anchor="start">수분</text>
+<text x="864" y="474" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">종이를 촉촉하게</text>
+<text x="864" y="510" font-family="Pretendard" font-size="25" font-weight="500" fill="#47394D" text-anchor="start">해 주는 물기</text>
+</svg>

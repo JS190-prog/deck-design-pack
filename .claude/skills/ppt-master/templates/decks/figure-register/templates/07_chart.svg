@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="figure-register-master" data-pptx-master-name="도판첩" data-pptx-layout="figure-register-chart" data-pptx-layout-name="도판첩 · 차트">
+  <rect x="0" y="0" width="1280" height="720" fill="#FCFAF7" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="180" y="241" width="920" height="268" fill="#F0EAF5" id="figure-surface" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="160" y="86" font-family="Pretendard" font-size="18" font-weight="700" fill="#613C76" text-anchor="start">근거</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="160 105 960 60">
+  <text x="160" y="153" font-family="Pretendard" font-size="48" font-weight="700" fill="#241C2D" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="160 175 960 35">
+  <text x="160" y="198" font-family="Pretendard" font-size="23" font-weight="500" fill="#483C53" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <path d="M 187 227 H 162 V 523 H 187" fill="none" stroke="#613C76" stroke-width="2"/>
+  <path d="M 1093 227 H 1118 V 523 H 1093" fill="none" stroke="#613C76" stroke-width="2"/>
+  <line x1="275" y1="461.0" x2="1055" y2="461.0" stroke="#CFC1D5" stroke-width="1"/>
+  <text x="252" y="467.0" font-family="Pretendard" font-size="17" font-weight="500" fill="#66596D" text-anchor="end">0%</text>
+  <line x1="275" y1="413.5" x2="1055" y2="413.5" stroke="#CFC1D5" stroke-width="1"/>
+  <text x="252" y="419.5" font-family="Pretendard" font-size="17" font-weight="500" fill="#66596D" text-anchor="end">25%</text>
+  <line x1="275" y1="366.0" x2="1055" y2="366.0" stroke="#CFC1D5" stroke-width="1"/>
+  <text x="252" y="372.0" font-family="Pretendard" font-size="17" font-weight="500" fill="#66596D" text-anchor="end">50%</text>
+  <line x1="275" y1="318.5" x2="1055" y2="318.5" stroke="#CFC1D5" stroke-width="1"/>
+  <text x="252" y="324.5" font-family="Pretendard" font-size="17" font-weight="500" fill="#66596D" text-anchor="end">75%</text>
+  <line x1="275" y1="271.0" x2="1055" y2="271.0" stroke="#CFC1D5" stroke-width="1"/>
+  <text x="252" y="277.0" font-family="Pretendard" font-size="17" font-weight="500" fill="#66596D" text-anchor="end">100%</text>
+  <path d="M 335 385.0 L 555 347.0 L 775 309.0 L 995 337.5" fill="none" stroke="#613C76" stroke-width="3"/>
+  <circle cx="335" cy="385.0" r="7" fill="#613C76"/>
+  <text x="335" y="368.0" font-family="Pretendard" font-size="23" font-weight="700" fill="#613C76" text-anchor="middle">40%</text>
+  <text x="335" y="490" font-family="Pretendard" font-size="18" font-weight="500" fill="#483C53" text-anchor="middle">10시</text>
+  <circle cx="555" cy="347.0" r="7" fill="#613C76"/>
+  <text x="555" y="330.0" font-family="Pretendard" font-size="23" font-weight="700" fill="#613C76" text-anchor="middle">60%</text>
+  <text x="555" y="490" font-family="Pretendard" font-size="18" font-weight="500" fill="#483C53" text-anchor="middle">12시</text>
+  <circle cx="775" cy="309.0" r="7" fill="#613C76"/>
+  <text x="775" y="292.0" font-family="Pretendard" font-size="23" font-weight="700" fill="#613C76" text-anchor="middle">80%</text>
+  <text x="775" y="490" font-family="Pretendard" font-size="18" font-weight="500" fill="#483C53" text-anchor="middle">14시</text>
+  <circle cx="995" cy="337.5" r="7" fill="#613C76"/>
+  <text x="995" y="320.5" font-family="Pretendard" font-size="23" font-weight="700" fill="#613C76" text-anchor="middle">65%</text>
+  <text x="995" y="490" font-family="Pretendard" font-size="18" font-weight="500" fill="#483C53" text-anchor="middle">16시</text>
+  <line x1="180" y1="545" x2="1100" y2="545" stroke="#CFC1D5" stroke-width="1"/>
+  <text x="180" y="577" font-family="Pretendard" font-size="19" font-weight="700" fill="#613C76" text-anchor="start">도판 05</text>
+  <text x="312" y="577" font-family="Pretendard" font-size="21" font-weight="700" fill="#241C2D" text-anchor="start">시간대별 평균 좌석 점유율</text>
+  <text x="312" y="610" font-family="Pretendard" font-size="18" font-weight="500" fill="#66596D" text-anchor="start">출처 · 가상 열람실 관찰 기록</text>
+  <text x="1120" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#66596D" text-anchor="end">07</text>
+</svg>

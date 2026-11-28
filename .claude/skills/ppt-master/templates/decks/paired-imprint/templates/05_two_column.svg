@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="paired-imprint-master" data-pptx-master-name="맞접이" data-pptx-layout="paired-imprint-two-column" data-pptx-layout-name="맞접이 · 두열">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8F2E7" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path d="M 80 271 H 582 L 630 319 V 576 H 80 Z" fill="#F1E3D5" id="fold-before" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path d="M 698 271 H 1200 V 576 H 650 V 319 Z" fill="#E4EBE0" id="fold-after" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="80" y="86" font-family="Pretendard" font-size="18" font-weight="700" fill="#843E31" text-anchor="start">비교</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 105 1120 60">
+  <text x="80" y="153" font-family="Pretendard" font-size="48" font-weight="700" fill="#2B2925" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="80 175 1120 35">
+  <text x="80" y="198" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <path d="M 582 271 V 319 H 630 Z" fill="#843E31"/>
+  <text x="146" y="337" font-family="Pretendard" font-size="23" font-weight="700" fill="#843E31" text-anchor="start">개입 전</text>
+  <g id="slot-pair_1" data-pptx-placeholder="body" data-pptx-placeholder-idx="2" data-pptx-placeholder-bounds="146 365 446 48">
+  <text x="146" y="401" font-family="Pretendard" font-size="36" font-weight="700" fill="#2B2925" text-anchor="start" data-pptx-placeholder-carrier="true">{{PAIR_1}}</text>
+  </g>
+  <text x="146" y="453" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start">① 도구 이름과 번호를 찾음</text>
+  <text x="146" y="502" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start">② 같은 번호의 칸을 확인</text>
+  <text x="146" y="551" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start">③ 도구를 넣고 목록을 다시 확인</text>
+  <path d="M 698 271 V 319 H 650 Z" fill="#326052"/>
+  <text x="716" y="337" font-family="Pretendard" font-size="23" font-weight="700" fill="#326052" text-anchor="start">개입 후</text>
+  <g id="slot-pair_2" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="716 365 446 48">
+  <text x="716" y="401" font-family="Pretendard" font-size="36" font-weight="700" fill="#2B2925" text-anchor="start" data-pptx-placeholder-carrier="true">{{PAIR_2}}</text>
+  </g>
+  <text x="716" y="453" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start">① 도구와 같은 윤곽을 찾음</text>
+  <text x="716" y="502" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start">② 윤곽에 방향을 맞춰 놓음</text>
+  <text x="716" y="551" font-family="Pretendard" font-size="23" font-weight="500" fill="#49413A" text-anchor="start">③ 표시 밖으로 나온 부분을 확인</text>
+  <text x="1200" y="671" font-family="Pretendard" font-size="16" font-weight="500" fill="#63594D" text-anchor="end">05</text>
+</svg>

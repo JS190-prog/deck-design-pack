@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="lesson-selvage-master" data-pptx-master-name="배움매듭" data-pptx-layout="lesson-selvage-body" data-pptx-layout-name="배움매듭 · 일반 본문">
+  <rect x="0" y="0" width="1280" height="720" fill="#F1F2FF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <text x="80" y="86" font-family="Pretendard" font-size="18" font-weight="700" fill="#3A4591" text-anchor="start">가상 응답 · 20명</text>
+  <g id="slot-title" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 105 1120 60">
+  <text x="80" y="153" font-family="Pretendard" font-size="48" font-weight="700" fill="#202443" text-anchor="start" data-pptx-placeholder-carrier="true">{{TITLE}}</text>
+  </g>
+  <g id="slot-subtitle" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="80 175 1120 35">
+  <text x="80" y="198" font-family="Pretendard" font-size="23" font-weight="500" fill="#333D60" text-anchor="start" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text>
+  </g>
+  <text x="96" y="315" font-family="Pretendard" font-size="27" font-weight="700" fill="#202443" text-anchor="start">65%</text>
+  <rect x="218" y="285" width="132" height="40" fill="#A7B681"/>
+  <text x="372" y="315" font-family="Pretendard" font-size="24" font-weight="700" fill="#202443" text-anchor="start">3명</text>
+  <text x="96" y="398" font-family="Pretendard" font-size="27" font-weight="700" fill="#202443" text-anchor="start">70%</text>
+  <rect x="218" y="368" width="660" height="40" fill="#3A4591"/>
+  <text x="900" y="398" font-family="Pretendard" font-size="24" font-weight="700" fill="#202443" text-anchor="start">15명</text>
+  <text x="96" y="481" font-family="Pretendard" font-size="27" font-weight="700" fill="#202443" text-anchor="start">75%</text>
+  <rect x="218" y="451" width="88" height="40" fill="#A7B681"/>
+  <text x="328" y="481" font-family="Pretendard" font-size="24" font-weight="700" fill="#202443" text-anchor="start">2명</text>
+  <line x1="218" y1="266" x2="218" y2="501" stroke="#BCC6E5" stroke-width="1"/>
+  <text x="96" y="567" font-family="Pretendard" font-size="21" font-weight="500" fill="#4E5774" text-anchor="start">차트는 응답 수를 표시합니다. 각 비율의 정답 여부는 다음 쪽에서 확인합니다.</text>
+  <line x1="80" y1="684" x2="336" y2="684" stroke="#BCC6E5" stroke-width="1"/>
+  <text x="88" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#4E5774" text-anchor="start">개념</text>
+  <line x1="360" y1="684" x2="616" y2="684" stroke="#BCC6E5" stroke-width="1"/>
+  <text x="368" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#4E5774" text-anchor="start">풀이</text>
+  <path d="M 640 684 H 661 L 667 676 L 673 684 H 896" fill="none" stroke="#3A4591" stroke-width="2"/>
+  <circle cx="667" cy="676" r="3" fill="#3A4591"/>
+  <text x="648" y="670" font-family="Pretendard" font-size="17" font-weight="700" fill="#3A4591" text-anchor="start">확인</text>
+  <line x1="920" y1="684" x2="1176" y2="684" stroke="#BCC6E5" stroke-width="1"/>
+  <text x="928" y="670" font-family="Pretendard" font-size="17" font-weight="500" fill="#4E5774" text-anchor="start">정리</text>
+  <text x="1200" y="670" font-family="Pretendard" font-size="16" font-weight="500" fill="#4E5774" text-anchor="end">07</text>
+</svg>
