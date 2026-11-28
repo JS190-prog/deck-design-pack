@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="gentle-links-master" data-pptx-master-name="차근 잇기" data-pptx-layout="gentle-links-chart-bar" data-pptx-layout-name="막대 차트">
+  <rect x="0" y="0" width="1280" height="720" fill="#F7FBF6" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="88" y="56" width="64" height="8" fill="#236C58" id="layout-start-mark" data-pptx-layer="layout" data-pptx-editable="false" rx="4"/>
+  <rect x="160" y="56" width="30" height="8" fill="#BDDACD" id="layout-next-mark" data-pptx-layer="layout" data-pptx-editable="false" rx="4"/>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="88 81 1104 76"><text x="88" y="130" font-family="Pretendard" font-size="49" fill="#14382F" font-weight="650" text-anchor="start" id="title-carrier" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-bounds="88 161 1104 68"><text x="88" y="183" font-family="Pretendard" font-size="22" fill="#31594E" font-weight="400" text-anchor="start" id="subtitle-carrier" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <g id="chart_area-slot" data-pptx-placeholder="object" data-pptx-placeholder-bounds="88 235 1110 396" data-pptx-placeholder-binding="proxy">
+    <text x="643.0" y="433.0" font-family="Pretendard" font-size="24" fill="#31594E" font-weight="400" text-anchor="middle">{{CHART_AREA}}</text>
+  </g>
+</svg>

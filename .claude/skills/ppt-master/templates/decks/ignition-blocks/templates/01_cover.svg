@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="ignition-blocks-master" data-pptx-master-name="점화 블록" data-pptx-layout="ignition-blocks-cover" data-pptx-layout-name="표지">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF9ED" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#3225BA" id="layout-color-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path d="M 1050 0 L 1280 0 L 1280 720 L 661 720 Z" fill="#FF673C" id="layout-diagonal" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path d="M 1034 274 L 1280 274 L 1280 322 L 1008 322 L 849 616 L 786 616 Z" fill="#E6F85A" id="layout-inset" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="80" y="126" font-family="Pretendard" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="start">{{KICKER}}</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="74 173 676 256"><text x="80" y="269" font-family="Pretendard" font-size="96" fill="#FFFFFF" font-weight="900" text-anchor="start" id="title-carrier" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-bounds="80 507 608 85"><text x="80" y="533" font-family="Pretendard" font-size="26" fill="#FFFFFF" font-weight="600" text-anchor="start" id="subtitle-carrier" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+</svg>

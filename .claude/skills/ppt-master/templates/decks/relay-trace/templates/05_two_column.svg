@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="relay-trace-master" data-pptx-master-name="신호 경로" data-pptx-layout="relay-columns" data-pptx-layout-name="신호 경로 · 구조와 설정">
+  <rect x="0" y="0" width="1280" height="720" fill="#101A23" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="170" y1="0" x2="170" y2="650" stroke="#304955" stroke-width="1" id="address-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="49" y1="650" x2="1200" y2="650" stroke="#304955" stroke-width="1" id="footer-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="49" y="58" width="20" height="3" fill="#F0BE73" id="rail-signal" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="770" y="242" width="430" height="347" fill="#162833" id="config-surface" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="744" y1="242" x2="744" y2="590" stroke="#304955" stroke-width="1" id="config-divider" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="49" y="108" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">05</text>
+  <text x="49" y="144" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4">흐름</text>
+  <text x="224" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#A1BBC4">이벤트 처리 개선</text>
+  <text x="1200" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#A1BBC4" text-anchor="end">05</text>
+  <text x="224" y="81" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">구조와 설정</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="224 97 976 63"><text x="224" y="144" font-family="Pretendard" font-size="44" font-weight="700" fill="#F0F6F5" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="224 166 976 33"><text x="224" y="191" font-family="Pretendard" font-size="23" font-weight="500" fill="#D0DFE3" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="224" y="276" font-family="Pretendard" font-size="17" font-weight="700" fill="#A1BBC4" letter-spacing="2.1">실행 경로</text>
+  <path d="M 449 329 H 497 M 590 360 V 438 H 397 V 480 M 590 438 H 599 V 480" fill="none" stroke="#64818D" stroke-width="2"/>
+  <rect x="224" y="299" width="225" height="61" fill="#1D3541" stroke="#64818D" stroke-width="1"/>
+  <text x="336.5" y="337" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0F6F5" text-anchor="middle">이벤트 수집</text>
+  <rect x="497" y="299" width="184" height="61" fill="#1D3541" stroke="#F0BE73" stroke-width="2"/>
+  <text x="589" y="337" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0BE73" text-anchor="middle">대기열</text>
+  <rect x="321" y="480" width="152" height="61" fill="#1D3541" stroke="#64818D" stroke-width="1"/>
+  <text x="397" y="518" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0F6F5" text-anchor="middle">작업자 1</text>
+  <rect x="523" y="480" width="152" height="61" fill="#1D3541" stroke="#64818D" stroke-width="1"/>
+  <text x="599" y="518" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0F6F5" text-anchor="middle">작업자 2</text>
+  <circle cx="590" cy="438" r="7" fill="#F0BE73" stroke="#F0BE73" stroke-width="2"/>
+  <text x="224" y="581" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4">작업자 두 개만 표시 · 실제 작업자 여덟 개</text>
+  <text x="800" y="279" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">운영 설정</text>
+  <line x1="800" y1="301" x2="1170" y2="301" stroke="#304955" stroke-width="1"/>
+  <text x="800" y="352" font-family="Pretendard" font-size="17" font-weight="700" fill="#A1BBC4" letter-spacing="2.1">01</text>
+  <text x="867" y="352" font-family="Pretendard" font-size="23" font-weight="600" fill="#D0DFE3">작업자</text>
+  <text x="1168" y="352" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0BE73" text-anchor="end">08</text>
+  <line x1="800" y1="375" x2="1170" y2="375" stroke="#304955" stroke-width="1"/>
+  <text x="800" y="420" font-family="Pretendard" font-size="17" font-weight="700" fill="#A1BBC4" letter-spacing="2.1">02</text>
+  <text x="867" y="420" font-family="Pretendard" font-size="23" font-weight="600" fill="#D0DFE3">배치 크기</text>
+  <text x="1168" y="420" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0BE73" text-anchor="end">100</text>
+  <line x1="800" y1="443" x2="1170" y2="443" stroke="#304955" stroke-width="1"/>
+  <text x="800" y="488" font-family="Pretendard" font-size="17" font-weight="700" fill="#A1BBC4" letter-spacing="2.1">03</text>
+  <text x="867" y="488" font-family="Pretendard" font-size="23" font-weight="600" fill="#D0DFE3">재시도</text>
+  <text x="1168" y="488" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0BE73" text-anchor="end">03</text>
+  <line x1="800" y1="511" x2="1170" y2="511" stroke="#304955" stroke-width="1"/>
+</svg>

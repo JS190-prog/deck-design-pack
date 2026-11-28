@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="margin-folio-master" data-pptx-master-name="여백의 주석" data-pptx-layout="folio-timeline" data-pptx-layout-name="여백의 주석 · 실습 흐름">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8EEE0" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="76" x2="1168" y2="76" stroke="#D4BFAA" stroke-width="1" id="top-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="650" x2="1168" y2="650" stroke="#D4BFAA" stroke-width="1" id="folio-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="334" x2="1168" y2="334" stroke="#D4BFAA" stroke-width="2" id="practice-axis" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="112" y="125" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">03  /  적용</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 138 1056 66"><text x="112" y="187" font-family="Pretendard" font-size="46" font-weight="700" fill="#30251D" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 208 1056 35"><text x="112" y="234" font-family="Pretendard" font-size="24" font-weight="500" fill="#4F3C2D" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="112" y="289" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">10시</text>
+  <circle cx="117" cy="334" r="6" fill="#933F31"/>
+  <g id="act-1-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="112 386 328 45"><text x="112" y="419" font-family="Pretendard" font-size="31" font-weight="700" fill="#30251D" id="act-1-text" data-pptx-placeholder-carrier="true">{{ACT_1}}</text></g>
+  <text x="112" y="473" font-family="Pretendard" font-size="22" font-weight="500" fill="#4F3C2D">햇볕·그늘 각 한 곳</text>
+  <text x="471" y="289" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">13시</text>
+  <circle cx="476" cy="334" r="6" fill="#933F31"/>
+  <g id="act-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="471 386 328 45"><text x="471" y="419" font-family="Pretendard" font-size="31" font-weight="700" fill="#30251D" id="act-2-text" data-pptx-placeholder-carrier="true">{{ACT_2}}</text></g>
+  <text x="471" y="473" font-family="Pretendard" font-size="22" font-weight="500" fill="#4F3C2D">표면 온도·그늘 경계</text>
+  <text x="830" y="289" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">16시</text>
+  <circle cx="835" cy="334" r="6" fill="#933F31"/>
+  <g id="act-3-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="830 386 328 45"><text x="830" y="419" font-family="Pretendard" font-size="31" font-weight="700" fill="#30251D" id="act-3-text" data-pptx-placeholder-carrier="true">{{ACT_3}}</text></g>
+  <text x="830" y="473" font-family="Pretendard" font-size="22" font-weight="500" fill="#4F3C2D">오후에 바뀐 그늘 위치</text>
+  <text x="112" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545">도시의 그늘을 읽는 법</text>
+  <text x="1168" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545" text-anchor="end">03 · 적용  /  09</text>
+</svg>

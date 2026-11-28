@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="margin-folio-master" data-pptx-master-name="여백의 주석" data-pptx-layout="folio-agenda" data-pptx-layout-name="여백의 주석 · 글의 차례">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8EEE0" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="76" x2="1168" y2="76" stroke="#D4BFAA" stroke-width="1" id="top-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="650" x2="1168" y2="650" stroke="#D4BFAA" stroke-width="1" id="folio-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="802" y1="271" x2="802" y2="588" stroke="#D4BFAA" stroke-width="1" id="agenda-margin" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="112" y="125" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">차례</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 138 1056 66"><text x="112" y="187" font-family="Pretendard" font-size="46" font-weight="700" fill="#30251D" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 208 1056 35"><text x="112" y="234" font-family="Pretendard" font-size="24" font-weight="500" fill="#4F3C2D" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="112" y="318" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">01</text>
+  <g id="item-1-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="188 284 230 46"><text x="188" y="318" font-family="Pretendard" font-size="32" font-weight="700" fill="#30251D" id="item-1-text" data-pptx-placeholder-carrier="true">{{ITEM_1}}</text></g>
+  <text x="430" y="318" font-family="Pretendard" font-size="21" font-weight="500" fill="#4F3C2D">같은 시각에 어디를 재야 할까</text>
+  <line x1="112" y1="344" x2="742" y2="344" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="112" y="415" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">02</text>
+  <g id="item-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="188 381 230 46"><text x="188" y="415" font-family="Pretendard" font-size="32" font-weight="700" fill="#30251D" id="item-2-text" data-pptx-placeholder-carrier="true">{{ITEM_2}}</text></g>
+  <text x="430" y="415" font-family="Pretendard" font-size="21" font-weight="500" fill="#4F3C2D">온도 차이가 가장 큰 시각은 언제일까</text>
+  <line x1="112" y1="441" x2="742" y2="441" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="112" y="512" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">03</text>
+  <g id="item-3-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="188 478 230 46"><text x="188" y="512" font-family="Pretendard" font-size="32" font-weight="700" fill="#30251D" id="item-3-text" data-pptx-placeholder-carrier="true">{{ITEM_3}}</text></g>
+  <text x="430" y="512" font-family="Pretendard" font-size="21" font-weight="500" fill="#4F3C2D">어디에 그늘을 만들면 좋을까</text>
+  <line x1="112" y1="538" x2="742" y2="538" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="832" y="320" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">읽기 질문</text>
+  <text x="832" y="363" font-family="Pretendard" font-size="20" font-weight="500" fill="#4F3C2D">그늘의 위치를 바꾸면</text>
+  <text x="832" y="392" font-family="Pretendard" font-size="20" font-weight="500" fill="#4F3C2D">가장 더운 지점도 달라질까요?</text>
+  <text x="112" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545">도시의 그늘을 읽는 법</text>
+  <text x="1168" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545" text-anchor="end">차례  /  02</text>
+</svg>

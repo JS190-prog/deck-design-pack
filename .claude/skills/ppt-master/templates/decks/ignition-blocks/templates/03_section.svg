@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="ignition-blocks-master" data-pptx-master-name="점화 블록" data-pptx-layout="ignition-blocks-section" data-pptx-layout-name="장 구분">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF9ED" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#FF673C" id="layout-section-field" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path d="M 920 0 L 1280 0 L 1280 720 L 576 720 Z" fill="#3225BA" id="layout-diagonal" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path d="M 1080 0 L 1152 0 L 807 720 L 735 720 Z" fill="#E6F85A" id="layout-inset" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="80" y="126" font-family="Pretendard" font-size="25" fill="#17163B" font-weight="700" text-anchor="start">{{KICKER}}</text>
+  <g id="chapter_title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="74 170 630 256"><text x="80" y="250" font-family="Pretendard" font-size="80" fill="#17163B" font-weight="900" text-anchor="start" id="chapter_title-carrier" data-pptx-placeholder-carrier="true">{{CHAPTER_TITLE}}</text></g>
+  <g id="chapter_desc-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-bounds="80 507 608 85"><text x="80" y="533" font-family="Pretendard" font-size="26" fill="#17163B" font-weight="600" text-anchor="start" id="chapter_desc-carrier" data-pptx-placeholder-carrier="true">{{CHAPTER_DESC}}</text></g>
+</svg>

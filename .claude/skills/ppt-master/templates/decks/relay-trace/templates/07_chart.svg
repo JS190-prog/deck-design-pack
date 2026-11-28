@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="relay-trace-master" data-pptx-master-name="신호 경로" data-pptx-layout="relay-line" data-pptx-layout-name="신호 경로 · 지연 추이">
+  <rect x="0" y="0" width="1280" height="720" fill="#101A23" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="170" y1="0" x2="170" y2="650" stroke="#304955" stroke-width="1" id="address-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="49" y1="650" x2="1200" y2="650" stroke="#304955" stroke-width="1" id="footer-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="49" y="58" width="20" height="3" fill="#F0BE73" id="rail-signal" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="899" y="239" width="301" height="351" fill="#162833" id="chart-summary" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="273" y1="510" x2="849" y2="510" stroke="#304955" stroke-width="1" id="chart-base" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="49" y="108" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">07</text>
+  <text x="49" y="144" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4">측정</text>
+  <text x="224" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#A1BBC4">이벤트 처리 개선</text>
+  <text x="1200" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#A1BBC4" text-anchor="end">07</text>
+  <text x="224" y="81" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">처리 시간 · 95백분위</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="224 97 976 63"><text x="224" y="144" font-family="Pretendard" font-size="44" font-weight="700" fill="#F0F6F5" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="224 166 976 33"><text x="224" y="191" font-family="Pretendard" font-size="23" font-weight="500" fill="#D0DFE3" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <line x1="273" y1="510" x2="849" y2="510" stroke="#304955" stroke-width="1"/>
+  <text x="255" y="515" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4" text-anchor="end">0</text>
+  <line x1="273" y1="464" x2="849" y2="464" stroke="#304955" stroke-width="1"/>
+  <text x="255" y="469" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4" text-anchor="end">100</text>
+  <line x1="273" y1="418" x2="849" y2="418" stroke="#304955" stroke-width="1"/>
+  <text x="255" y="423" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4" text-anchor="end">200</text>
+  <line x1="273" y1="372" x2="849" y2="372" stroke="#304955" stroke-width="1"/>
+  <text x="255" y="377" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4" text-anchor="end">300</text>
+  <line x1="273" y1="326" x2="849" y2="326" stroke="#304955" stroke-width="1"/>
+  <text x="255" y="331" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4" text-anchor="end">400</text>
+  <line x1="273" y1="280" x2="849" y2="280" stroke="#304955" stroke-width="1"/>
+  <text x="255" y="285" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4" text-anchor="end">500</text>
+  <text x="230" y="253" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4">ms</text>
+  <polyline points="324,317 482,351 638,385 793,401" stroke="#F0BE73" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="324" cy="317" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+  <text x="324" y="296" font-family="Pretendard" font-size="20" font-weight="700" fill="#F0F6F5" text-anchor="middle">420</text>
+  <text x="324" y="546" font-family="Pretendard" font-size="18" font-weight="600" fill="#A1BBC4" text-anchor="middle">기준</text>
+  <circle cx="482" cy="351" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+  <text x="482" y="330" font-family="Pretendard" font-size="20" font-weight="700" fill="#F0F6F5" text-anchor="middle">345</text>
+  <text x="482" y="546" font-family="Pretendard" font-size="18" font-weight="600" fill="#A1BBC4" text-anchor="middle">분리</text>
+  <circle cx="638" cy="385" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+  <text x="638" y="364" font-family="Pretendard" font-size="20" font-weight="700" fill="#F0F6F5" text-anchor="middle">272</text>
+  <text x="638" y="546" font-family="Pretendard" font-size="18" font-weight="600" fill="#A1BBC4" text-anchor="middle">병렬화</text>
+  <circle cx="793" cy="401" r="7" fill="#F0BE73" stroke="#F0BE73" stroke-width="2"/>
+  <text x="793" y="380" font-family="Pretendard" font-size="20" font-weight="700" fill="#F0BE73" text-anchor="middle">238</text>
+  <text x="793" y="546" font-family="Pretendard" font-size="18" font-weight="600" fill="#A1BBC4" text-anchor="middle">최종</text>
+  <text x="927" y="292" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">최종</text>
+  <text x="1174" y="405" font-family="Pretendard" font-size="62" font-weight="700" fill="#F0F6F5" text-anchor="end">238 ms</text>
+  <line x1="927" y1="446" x2="1174" y2="446" stroke="#304955" stroke-width="1"/>
+  <text x="927" y="489" font-family="Pretendard" font-size="20" font-weight="600" fill="#D0DFE3">기준 420 ms 대비 43% 감소</text>
+  <text x="927" y="528" font-family="Pretendard" font-size="17" font-weight="500" fill="#A1BBC4">초당 이벤트 2,000건</text>
+</svg>

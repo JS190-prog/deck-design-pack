@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="margin-folio-master" data-pptx-master-name="여백의 주석" data-pptx-layout="folio-cover" data-pptx-layout-name="여백의 주석 · 표지">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8EEE0" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="76" x2="1168" y2="76" stroke="#D4BFAA" stroke-width="1" id="top-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="650" x2="1168" y2="650" stroke="#D4BFAA" stroke-width="1" id="folio-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="733" y="142" width="435" height="352" fill="#EFE0CC" id="cover-art" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="112" y1="513" x2="662" y2="513" stroke="#D4BFAA" stroke-width="1" id="cover-note-rule" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="112" y="141" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">도시 기후 관찰 수업</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 200 550 105"><text x="112" y="278" font-family="Pretendard" font-size="73" font-weight="700" fill="#30251D" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="title-line-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="112 294 550 105"><text x="112" y="372" font-family="Pretendard" font-size="73" font-weight="700" fill="#30251D" id="title-line-2-text" data-pptx-placeholder-carrier="true">{{TITLE_LINE_2}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 416 550 39"><text x="112" y="445" font-family="Pretendard" font-size="27" font-weight="500" fill="#4F3C2D" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="112" y="555" font-family="Pretendard" font-size="20" font-weight="600" fill="#6B5545">관찰 기록 · 2026년 8월</text>
+  <circle cx="1080" cy="220" r="44" fill="#933F31"/>
+  <path d="M 755 432 L 1150 432 L 1002 379 L 925 379 Z" fill="#B2876C"/>
+  <path d="M 867 370 L 893 283 L 910 283 L 908 370 Z" fill="#71372C"/>
+  <circle cx="891" cy="258" r="65" fill="#B2876C"/>
+  <circle cx="840" cy="294" r="43" fill="#B2876C"/>
+  <circle cx="941" cy="286" r="49" fill="#B2876C"/>
+  <line x1="755" y1="432" x2="1150" y2="432" stroke="#933F31" stroke-width="1"/>
+  <line x1="753" y1="469" x2="1148" y2="469" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="733" y="534" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">그림 01</text>
+  <text x="733" y="566" font-family="Pretendard" font-size="20" font-weight="500" fill="#4F3C2D">나무 한 그루가 보행로 위에 만드는 그늘</text>
+  <text x="112" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545">도시의 그늘을 읽는 법</text>
+  <text x="1168" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545" text-anchor="end">관찰 수업  /  01</text>
+</svg>

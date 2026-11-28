@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="datum-columns-master" data-pptx-master-name="기준선" data-pptx-layout="datum-bars" data-pptx-layout-name="기준선 · 가로 막대">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAF8" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="72" y1="650" x2="1208" y2="650" stroke="#CCD8D3" stroke-width="1" id="base-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="72" y="646" width="20" height="4" fill="#256254" id="datum-mark" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="226" y1="245" x2="226" y2="557" stroke="#CCD8D3" stroke-width="1" id="bar-origin" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="902" y1="245" x2="902" y2="586" stroke="#CCD8D3" stroke-width="1" id="chart-datum" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="72" y="85" font-family="Pretendard" font-size="18" font-weight="700" fill="#256254">정시 배송률 · 월별</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 103 1136 63"><text x="72" y="150" font-family="Pretendard" font-size="44" font-weight="700" fill="#192B28" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 172 1136 35"><text x="72" y="198" font-family="Pretendard" font-size="24" font-weight="500" fill="#394E49" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <line x1="226" y1="249" x2="226" y2="548" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="226" y="579" font-family="Pretendard" font-size="17" font-weight="600" fill="#516862" text-anchor="middle">0</text>
+  <line x1="376" y1="249" x2="376" y2="548" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="376" y="579" font-family="Pretendard" font-size="17" font-weight="600" fill="#516862" text-anchor="middle">25</text>
+  <line x1="526" y1="249" x2="526" y2="548" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="526" y="579" font-family="Pretendard" font-size="17" font-weight="600" fill="#516862" text-anchor="middle">50</text>
+  <line x1="676" y1="249" x2="676" y2="548" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="676" y="579" font-family="Pretendard" font-size="17" font-weight="600" fill="#516862" text-anchor="middle">75</text>
+  <line x1="826" y1="249" x2="826" y2="548" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="826" y="579" font-family="Pretendard" font-size="17" font-weight="600" fill="#516862" text-anchor="middle">100</text>
+  <text x="72" y="294" font-family="Pretendard" font-size="22" font-weight="600" fill="#394E49">6월</text>
+  <rect x="226" y="264" width="432" height="42" fill="#A7BDB5"/>
+  <text x="889" y="294" font-family="Pretendard" font-size="21" font-weight="700" fill="#394E49" text-anchor="end">72%</text>
+  <text x="72" y="367" font-family="Pretendard" font-size="22" font-weight="600" fill="#394E49">7월</text>
+  <rect x="226" y="337" width="504" height="42" fill="#A7BDB5"/>
+  <text x="889" y="367" font-family="Pretendard" font-size="21" font-weight="700" fill="#394E49" text-anchor="end">84%</text>
+  <text x="72" y="440" font-family="Pretendard" font-size="22" font-weight="600" fill="#394E49">8월</text>
+  <rect x="226" y="410" width="546" height="42" fill="#A7BDB5"/>
+  <text x="889" y="440" font-family="Pretendard" font-size="21" font-weight="700" fill="#394E49" text-anchor="end">91%</text>
+  <text x="72" y="513" font-family="Pretendard" font-size="22" font-weight="600" fill="#394E49">9월</text>
+  <rect x="226" y="483" width="564" height="42" fill="#256254"/>
+  <text x="889" y="513" font-family="Pretendard" font-size="21" font-weight="700" fill="#256254" text-anchor="end">94%</text>
+  <text x="946" y="330" font-family="Pretendard" font-size="20" font-weight="600" fill="#516862">기준월 대비</text>
+  <text x="1208" y="431" font-family="Pretendard" font-size="74" font-weight="700" fill="#256254" text-anchor="end">+22%p</text>
+  <text x="946" y="485" font-family="Pretendard" font-size="20" font-weight="500" fill="#394E49">6월 → 9월</text>
+  <text x="72" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#516862">가상 데이터 · 확정 주문 기준</text>
+  <text x="1208" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#516862" text-anchor="end">07</text>
+</svg>

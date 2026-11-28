@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="datum-columns-master" data-pptx-master-name="기준선" data-pptx-layout="datum-roadmap" data-pptx-layout-name="기준선 · 실행 일정">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAF8" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="72" y1="650" x2="1208" y2="650" stroke="#CCD8D3" stroke-width="1" id="base-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="72" y="646" width="20" height="4" fill="#256254" id="datum-mark" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="72" y1="330" x2="1208" y2="330" stroke="#CCD8D3" stroke-width="2" id="roadmap-axis" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="72" y="85" font-family="Pretendard" font-size="18" font-weight="700" fill="#256254">4분기 실행</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 103 1136 63"><text x="72" y="150" font-family="Pretendard" font-size="44" font-weight="700" fill="#192B28" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 172 1136 35"><text x="72" y="198" font-family="Pretendard" font-size="24" font-weight="500" fill="#394E49" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="72" y="288" font-family="Pretendard" font-size="25" font-weight="700" fill="#256254">10월</text>
+  <circle cx="78" cy="330" r="6" fill="#256254"/>
+  <g id="step-1-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="72 380 352 45"><text x="72" y="413" font-family="Pretendard" font-size="31" font-weight="700" fill="#192B28" id="step-1-text" data-pptx-placeholder-carrier="true">{{STEP_1}}</text></g>
+  <text x="72" y="463" font-family="Pretendard" font-size="22" font-weight="500" fill="#394E49">월요일 적체 점검</text>
+  <text x="454" y="288" font-family="Pretendard" font-size="25" font-weight="700" fill="#256254">11월</text>
+  <circle cx="460" cy="330" r="6" fill="#256254"/>
+  <g id="step-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="454 380 352 45"><text x="454" y="413" font-family="Pretendard" font-size="31" font-weight="700" fill="#192B28" id="step-2-text" data-pptx-placeholder-carrier="true">{{STEP_2}}</text></g>
+  <text x="454" y="463" font-family="Pretendard" font-size="22" font-weight="500" fill="#394E49">작업 시작 시각 조정</text>
+  <text x="836" y="288" font-family="Pretendard" font-size="25" font-weight="700" fill="#256254">12월</text>
+  <circle cx="842" cy="330" r="6" fill="#256254"/>
+  <g id="step-3-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="836 380 352 45"><text x="836" y="413" font-family="Pretendard" font-size="31" font-weight="700" fill="#192B28" id="step-3-text" data-pptx-placeholder-carrier="true">{{STEP_3}}</text></g>
+  <text x="836" y="463" font-family="Pretendard" font-size="22" font-weight="500" fill="#394E49">정시 배송률 95% 확인</text>
+  <text x="72" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#516862">정기배송 운영 성과</text>
+  <text x="1208" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#516862" text-anchor="end">09</text>
+</svg>

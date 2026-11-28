@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="relay-trace-master" data-pptx-master-name="신호 경로" data-pptx-layout="relay-closing" data-pptx-layout-name="신호 경로 · 전환 결정">
+  <rect x="0" y="0" width="1280" height="720" fill="#101A23" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="170" y1="0" x2="170" y2="650" stroke="#304955" stroke-width="1" id="address-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="49" y1="650" x2="1200" y2="650" stroke="#304955" stroke-width="1" id="footer-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="49" y="58" width="20" height="3" fill="#F0BE73" id="rail-signal" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="224" y="481" width="976" height="102" fill="#162833" id="next-action-bed" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="224" y1="234" x2="1200" y2="234" stroke="#304955" stroke-width="1" id="closing-top" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="49" y="108" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">0A</text>
+  <text x="49" y="144" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4">마무리</text>
+  <text x="224" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#A1BBC4">이벤트 처리 개선</text>
+  <text x="1200" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#A1BBC4" text-anchor="end">10</text>
+  <text x="224" y="200" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">다음 실행</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="224 278 956 98"><text x="224" y="351" font-family="Pretendard" font-size="68" font-weight="700" fill="#F0F6F5" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="224 393 951 36"><text x="224" y="420" font-family="Pretendard" font-size="25" font-weight="500" fill="#D0DFE3" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <circle cx="256" cy="530" r="7" fill="#F0BE73" stroke="#F0BE73" stroke-width="2"/>
+  <text x="291" y="539" font-family="Pretendard" font-size="22" font-weight="700" fill="#F0F6F5">전환 기준</text>
+  <text x="479" y="539" font-family="Pretendard" font-size="22" font-weight="600" fill="#D0DFE3">95백분위 250 ms 이하</text>
+  <text x="1172" y="539" font-family="Pretendard" font-size="22" font-weight="700" fill="#F0BE73" text-anchor="end">재시도율 1% 미만</text>
+</svg>

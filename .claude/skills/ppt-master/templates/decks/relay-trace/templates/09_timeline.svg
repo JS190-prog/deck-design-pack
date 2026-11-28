@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="relay-trace-master" data-pptx-master-name="신호 경로" data-pptx-layout="relay-roadmap" data-pptx-layout-name="신호 경로 · 전환 로드맵">
+  <rect x="0" y="0" width="1280" height="720" fill="#101A23" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="170" y1="0" x2="170" y2="650" stroke="#304955" stroke-width="1" id="address-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="49" y1="650" x2="1200" y2="650" stroke="#304955" stroke-width="1" id="footer-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="49" y="58" width="20" height="3" fill="#F0BE73" id="rail-signal" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="245" y1="325" x2="1168" y2="325" stroke="#64818D" stroke-width="2" id="rollout-main" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="49" y="108" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">09</text>
+  <text x="49" y="144" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4">일정</text>
+  <text x="224" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#A1BBC4">이벤트 처리 개선</text>
+  <text x="1200" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#A1BBC4" text-anchor="end">09</text>
+  <text x="224" y="81" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">적용 계획</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="224 97 976 63"><text x="224" y="144" font-family="Pretendard" font-size="44" font-weight="700" fill="#F0F6F5" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="224 166 976 33"><text x="224" y="191" font-family="Pretendard" font-size="23" font-weight="500" fill="#D0DFE3" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="245" y="291" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">1주차</text>
+  <circle cx="245" cy="325" r="7" fill="#F0BE73" stroke="#F0BE73" stroke-width="2"/>
+  <line x1="245" y1="337" x2="245" y2="407" stroke="#64818D" stroke-width="1"/>
+  <g id="phase-1-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="245 422 301 49"><text x="245" y="459" font-family="Pretendard" font-size="34" font-weight="700" fill="#F0F6F5" id="phase-1-text" data-pptx-placeholder-carrier="true">{{PHASE_1}}</text></g>
+  <text x="245" y="512" font-family="Pretendard" font-size="22" font-weight="500" fill="#D0DFE3">250 ms 이하 확인</text>
+  <text x="565" y="291" font-family="Pretendard" font-size="17" font-weight="700" fill="#A1BBC4" letter-spacing="2.1">2주차</text>
+  <circle cx="565" cy="325" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+  <line x1="565" y1="337" x2="565" y2="407" stroke="#64818D" stroke-width="1"/>
+  <g id="phase-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="565 422 301 49"><text x="565" y="459" font-family="Pretendard" font-size="34" font-weight="700" fill="#F0F6F5" id="phase-2-text" data-pptx-placeholder-carrier="true">{{PHASE_2}}</text></g>
+  <text x="565" y="512" font-family="Pretendard" font-size="22" font-weight="500" fill="#D0DFE3">재시도율 1% 미만 확인</text>
+  <text x="885" y="291" font-family="Pretendard" font-size="17" font-weight="700" fill="#A1BBC4" letter-spacing="2.1">3주차</text>
+  <circle cx="885" cy="325" r="7" fill="#101A23" stroke="#64818D" stroke-width="2"/>
+  <line x1="885" y1="337" x2="885" y2="407" stroke="#64818D" stroke-width="1"/>
+  <g id="phase-3-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="885 422 301 49"><text x="885" y="459" font-family="Pretendard" font-size="34" font-weight="700" fill="#F0F6F5" id="phase-3-text" data-pptx-placeholder-carrier="true">{{PHASE_3}}</text></g>
+  <text x="885" y="512" font-family="Pretendard" font-size="22" font-weight="500" fill="#D0DFE3">같은 기준으로 재측정</text>
+  <text x="245" y="584" font-family="Pretendard" font-size="18" font-weight="600" fill="#A1BBC4">기준을 넘으면 직전 단계로 복귀합니다.</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="gentle-links-master" data-pptx-master-name="차근 잇기" data-pptx-layout="gentle-links-two-column" data-pptx-layout-name="두 열 본문">
+  <rect x="0" y="0" width="1280" height="720" fill="#F7FBF6" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="88" y="56" width="64" height="8" fill="#236C58" id="layout-start-mark" data-pptx-layer="layout" data-pptx-editable="false" rx="4"/>
+  <rect x="160" y="56" width="30" height="8" fill="#BDDACD" id="layout-next-mark" data-pptx-layer="layout" data-pptx-editable="false" rx="4"/>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="88 81 1104 76"><text x="88" y="130" font-family="Pretendard" font-size="49" fill="#14382F" font-weight="650" text-anchor="start" id="title-carrier" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-bounds="88 161 1104 68"><text x="88" y="183" font-family="Pretendard" font-size="22" fill="#31594E" font-weight="400" text-anchor="start" id="subtitle-carrier" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <rect x="598" y="401" width="83" height="12" fill="#BDDACD" rx="6"/>
+  <rect x="88" y="253" width="520" height="317" fill="#D9EEE3" rx="44"/>
+  <rect x="118" y="287" width="43" height="46" fill="#236C58" rx="20"/>
+  <text x="140" y="319" font-family="Pretendard" font-size="24" fill="#FFFFFF" font-weight="750" text-anchor="middle">1</text>
+  <g id="column_1_title-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="119 356 433 54" data-pptx-placeholder-idx="2"><text x="119" y="387" font-family="Pretendard" font-size="31" fill="#14382F" font-weight="750" text-anchor="start" id="column_1_title-carrier" data-pptx-placeholder-carrier="true">{{COLUMN_1_TITLE}}</text></g>
+  <g id="column_1_body-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="119 423 466 133" data-pptx-placeholder-idx="3"><text x="119" y="450" font-family="Pretendard" font-size="27" fill="#31594E" font-weight="500" text-anchor="start" id="column_1_body-carrier" data-pptx-placeholder-carrier="true">{{COLUMN_1_BODY}}</text></g>
+  <rect x="672" y="253" width="520" height="317" fill="#FAE2CA" rx="44"/>
+  <rect x="702" y="287" width="43" height="46" fill="#236C58" rx="20"/>
+  <text x="724" y="319" font-family="Pretendard" font-size="24" fill="#FFFFFF" font-weight="750" text-anchor="middle">2</text>
+  <g id="column_2_title-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="703 356 433 54" data-pptx-placeholder-idx="4"><text x="703" y="387" font-family="Pretendard" font-size="31" fill="#14382F" font-weight="750" text-anchor="start" id="column_2_title-carrier" data-pptx-placeholder-carrier="true">{{COLUMN_2_TITLE}}</text></g>
+  <g id="column_2_body-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="703 423 466 133" data-pptx-placeholder-idx="5"><text x="703" y="450" font-family="Pretendard" font-size="27" fill="#31594E" font-weight="500" text-anchor="start" id="column_2_body-carrier" data-pptx-placeholder-carrier="true">{{COLUMN_2_BODY}}</text></g>
+</svg>

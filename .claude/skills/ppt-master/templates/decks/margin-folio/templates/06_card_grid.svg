@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="margin-folio-master" data-pptx-master-name="여백의 주석" data-pptx-layout="folio-cards" data-pptx-layout-name="여백의 주석 · 관찰 카드">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8EEE0" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="76" x2="1168" y2="76" stroke="#D4BFAA" stroke-width="1" id="top-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="650" x2="1168" y2="650" stroke="#D4BFAA" stroke-width="1" id="folio-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="112" y="287" width="330" height="244" fill="#EFE0CC" id="prompt-card-0" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="475" y="287" width="330" height="244" fill="#EFE0CC" id="prompt-card-1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="838" y="287" width="330" height="244" fill="#EFE0CC" id="prompt-card-2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="112" y="125" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">현장 질문</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 138 1056 66"><text x="112" y="187" font-family="Pretendard" font-size="46" font-weight="700" fill="#30251D" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 208 1056 35"><text x="112" y="234" font-family="Pretendard" font-size="24" font-weight="500" fill="#4F3C2D" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="136" y="337" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">관찰 1</text>
+  <line x1="136" y1="359" x2="417" y2="359" stroke="#D4BFAA" stroke-width="1"/>
+  <g id="prompt-1-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="136 384 258 49"><text x="136" y="421" font-family="Pretendard" font-size="34" font-weight="700" fill="#30251D" id="prompt-1-text" data-pptx-placeholder-carrier="true">{{PROMPT_1}}</text></g>
+  <text x="136" y="474" font-family="Pretendard" font-size="19" font-weight="500" fill="#4F3C2D">그늘의 경계는 어디인가</text>
+  <text x="499" y="337" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">관찰 2</text>
+  <line x1="499" y1="359" x2="780" y2="359" stroke="#D4BFAA" stroke-width="1"/>
+  <g id="prompt-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="499 384 258 49"><text x="499" y="421" font-family="Pretendard" font-size="34" font-weight="700" fill="#30251D" id="prompt-2-text" data-pptx-placeholder-carrier="true">{{PROMPT_2}}</text></g>
+  <text x="499" y="474" font-family="Pretendard" font-size="19" font-weight="500" fill="#4F3C2D">같은 보도블록인가</text>
+  <text x="862" y="337" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">관찰 3</text>
+  <line x1="862" y1="359" x2="1143" y2="359" stroke="#D4BFAA" stroke-width="1"/>
+  <g id="prompt-3-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="862 384 258 49"><text x="862" y="421" font-family="Pretendard" font-size="34" font-weight="700" fill="#30251D" id="prompt-3-text" data-pptx-placeholder-carrier="true">{{PROMPT_3}}</text></g>
+  <text x="862" y="474" font-family="Pretendard" font-size="19" font-weight="500" fill="#4F3C2D">바람이 달라진 시점은 언제인가</text>
+  <text x="112" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545">도시의 그늘을 읽는 법</text>
+  <text x="1168" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545" text-anchor="end">01 · 관찰  /  06</text>
+</svg>

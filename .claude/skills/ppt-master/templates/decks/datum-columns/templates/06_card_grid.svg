@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="datum-columns-master" data-pptx-master-name="기준선" data-pptx-layout="datum-cards" data-pptx-layout-name="기준선 · 지표 카드">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAF8" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="72" y1="650" x2="1208" y2="650" stroke="#CCD8D3" stroke-width="1" id="base-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="72" y="646" width="20" height="4" fill="#256254" id="datum-mark" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="72" y="270" width="372" height="280" fill="#EAF0ED" id="card-1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="454" y="270" width="372" height="280" fill="#EAF0ED" id="card-2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect x="836" y="270" width="372" height="280" fill="#EAF0ED" id="card-3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="72" y="85" font-family="Pretendard" font-size="18" font-weight="700" fill="#256254">운영 지표</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 103 1136 63"><text x="72" y="150" font-family="Pretendard" font-size="44" font-weight="700" fill="#192B28" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 172 1136 35"><text x="72" y="198" font-family="Pretendard" font-size="24" font-weight="500" fill="#394E49" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <g id="metric-1-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="94 299 310 33"><text x="94" y="324" font-family="Pretendard" font-size="23" font-weight="600" fill="#394E49" id="metric-1-text" data-pptx-placeholder-carrier="true">{{METRIC_1}}</text></g>
+  <text x="416" y="441" font-family="Pretendard" font-size="64" font-weight="700" fill="#192B28" text-anchor="end">5,000건</text>
+  <line x1="94" y1="476" x2="416" y2="476" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="94" y="518" font-family="Pretendard" font-size="19" font-weight="500" fill="#516862">9월 전체 집계</text>
+  <g id="metric-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="476 299 310 33"><text x="476" y="324" font-family="Pretendard" font-size="23" font-weight="600" fill="#394E49" id="metric-2-text" data-pptx-placeholder-carrier="true">{{METRIC_2}}</text></g>
+  <text x="798" y="441" font-family="Pretendard" font-size="64" font-weight="700" fill="#256254" text-anchor="end">94%</text>
+  <line x1="476" y1="476" x2="798" y2="476" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="476" y="518" font-family="Pretendard" font-size="19" font-weight="500" fill="#516862">4,700건 ÷ 5,000건</text>
+  <g id="metric-3-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="858 299 310 33"><text x="858" y="324" font-family="Pretendard" font-size="23" font-weight="600" fill="#394E49" id="metric-3-text" data-pptx-placeholder-carrier="true">{{METRIC_3}}</text></g>
+  <text x="1180" y="441" font-family="Pretendard" font-size="64" font-weight="700" fill="#192B28" text-anchor="end">1.8%</text>
+  <line x1="858" y1="476" x2="1180" y2="476" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="858" y="518" font-family="Pretendard" font-size="19" font-weight="500" fill="#516862">90건 ÷ 5,000건</text>
+  <text x="72" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#516862">정기배송 운영 성과</text>
+  <text x="1208" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#516862" text-anchor="end">06</text>
+</svg>

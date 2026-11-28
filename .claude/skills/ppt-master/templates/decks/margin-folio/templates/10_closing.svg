@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="margin-folio-master" data-pptx-master-name="여백의 주석" data-pptx-layout="folio-closing" data-pptx-layout-name="여백의 주석 · 실습 질문">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8EEE0" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="76" x2="1168" y2="76" stroke="#D4BFAA" stroke-width="1" id="top-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="650" x2="1168" y2="650" stroke="#D4BFAA" stroke-width="1" id="folio-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="832" y="179" width="336" height="345" fill="#71372C" id="quote-panel" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="860" y1="213" x2="1140" y2="213" stroke="#F8EEE0" stroke-width="1" id="quote-rule" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="112" y1="518" x2="772" y2="518" stroke="#D4BFAA" stroke-width="1" id="last-lede-rule" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="112" y="153" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">다음 관찰</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 220 660 99"><text x="112" y="294" font-family="Pretendard" font-size="69" font-weight="700" fill="#30251D" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="title-line-2-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="112 304 650 99"><text x="112" y="378" font-family="Pretendard" font-size="69" font-weight="700" fill="#30251D" id="title-line-2-text" data-pptx-placeholder-carrier="true">{{TITLE_LINE_2}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 419 667 39"><text x="112" y="448" font-family="Pretendard" font-size="27" font-weight="500" fill="#4F3C2D" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="862" y="260" font-family="Pretendard" font-size="18" font-weight="600" fill="#F8EEE0">수업 후 실습</text>
+  <text x="862" y="333" font-family="Pretendard" font-size="28" font-weight="700" fill="#F8EEE0">가장 뜨거운 곳에</text>
+  <text x="862" y="374" font-family="Pretendard" font-size="28" font-weight="700" fill="#F8EEE0">그늘 하나를 그립니다.</text>
+  <text x="862" y="452" font-family="Pretendard" font-size="19" font-weight="600" fill="#F8EEE0">선택 이유를 한 줄로 적습니다.</text>
+  <text x="112" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545">도시의 그늘을 읽는 법</text>
+  <text x="1168" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545" text-anchor="end">03 · 적용  /  10</text>
+</svg>

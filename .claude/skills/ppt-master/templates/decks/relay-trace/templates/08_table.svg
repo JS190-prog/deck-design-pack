@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="relay-trace-master" data-pptx-master-name="신호 경로" data-pptx-layout="relay-table" data-pptx-layout-name="신호 경로 · 설정 비교 표">
+  <rect x="0" y="0" width="1280" height="720" fill="#101A23" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="170" y1="0" x2="170" y2="650" stroke="#304955" stroke-width="1" id="address-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="49" y1="650" x2="1200" y2="650" stroke="#304955" stroke-width="1" id="footer-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="49" y="58" width="20" height="3" fill="#F0BE73" id="rail-signal" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="224" y="492" width="976" height="57" fill="#1D3541" id="final-row" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="224" y1="249" x2="1200" y2="249" stroke="#304955" stroke-width="1" id="table-top" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="49" y="108" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">08</text>
+  <text x="49" y="144" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4">비교</text>
+  <text x="224" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#A1BBC4">이벤트 처리 개선</text>
+  <text x="1200" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#A1BBC4" text-anchor="end">08</text>
+  <text x="224" y="81" font-family="Pretendard" font-size="17" font-weight="700" fill="#F0BE73" letter-spacing="2.1">시험 설정</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="224 97 976 63"><text x="224" y="144" font-family="Pretendard" font-size="44" font-weight="700" fill="#F0F6F5" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="224 166 976 33"><text x="224" y="191" font-family="Pretendard" font-size="23" font-weight="500" fill="#D0DFE3" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="243" y="291" font-family="Pretendard" font-size="19" font-weight="700" fill="#A1BBC4">시험 단계</text>
+  <text x="627" y="291" font-family="Pretendard" font-size="19" font-weight="700" fill="#A1BBC4" text-anchor="end">작업자</text>
+  <text x="835" y="291" font-family="Pretendard" font-size="19" font-weight="700" fill="#A1BBC4" text-anchor="end">배치 크기</text>
+  <text x="1176" y="291" font-family="Pretendard" font-size="19" font-weight="700" fill="#A1BBC4" text-anchor="end">95백분위 지연</text>
+  <text x="243" y="351" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3">기준</text>
+  <text x="627" y="351" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3" text-anchor="end">04</text>
+  <text x="835" y="351" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3" text-anchor="end">200</text>
+  <text x="1176" y="351" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3" text-anchor="end">420 ms</text>
+  <line x1="224" y1="369" x2="1200" y2="369" stroke="#304955" stroke-width="1"/>
+  <text x="243" y="411" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3">대기열 분리</text>
+  <text x="627" y="411" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3" text-anchor="end">04</text>
+  <text x="835" y="411" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3" text-anchor="end">200</text>
+  <text x="1176" y="411" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3" text-anchor="end">345 ms</text>
+  <line x1="224" y1="429" x2="1200" y2="429" stroke="#304955" stroke-width="1"/>
+  <text x="243" y="471" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3">작업자 확대</text>
+  <text x="627" y="471" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3" text-anchor="end">08</text>
+  <text x="835" y="471" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3" text-anchor="end">200</text>
+  <text x="1176" y="471" font-family="Pretendard" font-size="23" font-weight="700" fill="#D0DFE3" text-anchor="end">272 ms</text>
+  <line x1="224" y1="489" x2="1200" y2="489" stroke="#304955" stroke-width="1"/>
+  <text x="243" y="531" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0BE73">배치 축소</text>
+  <text x="627" y="531" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0BE73" text-anchor="end">08</text>
+  <text x="835" y="531" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0BE73" text-anchor="end">100</text>
+  <text x="1176" y="531" font-family="Pretendard" font-size="23" font-weight="700" fill="#F0BE73" text-anchor="end">238 ms</text>
+  <line x1="224" y1="549" x2="1200" y2="549" stroke="#304955" stroke-width="1"/>
+  <text x="224" y="588" font-family="Pretendard" font-size="17" font-weight="600" fill="#A1BBC4">가상 기준 · 초당 이벤트 2,000건</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="margin-folio-master" data-pptx-master-name="여백의 주석" data-pptx-layout="folio-table" data-pptx-layout-name="여백의 주석 · 기록 표">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8EEE0" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="76" x2="1168" y2="76" stroke="#D4BFAA" stroke-width="1" id="top-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="112" y1="650" x2="1168" y2="650" stroke="#D4BFAA" stroke-width="1" id="folio-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="112" y="401" width="660" height="66" fill="#EFE0CC" id="midday-row" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line x1="802" y1="274" x2="802" y2="585" stroke="#D4BFAA" stroke-width="1" id="table-margin" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="112" y="125" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">측정 기록</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="112 138 1056 66"><text x="112" y="187" font-family="Pretendard" font-size="46" font-weight="700" fill="#30251D" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="112 208 1056 35"><text x="112" y="234" font-family="Pretendard" font-size="24" font-weight="500" fill="#4F3C2D" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="112" y="318" font-family="Pretendard" font-size="19" font-weight="700" fill="#6B5545">시각</text>
+  <text x="415" y="318" font-family="Pretendard" font-size="19" font-weight="700" fill="#6B5545" text-anchor="end">햇볕</text>
+  <text x="580" y="318" font-family="Pretendard" font-size="19" font-weight="700" fill="#6B5545" text-anchor="end">그늘</text>
+  <text x="750" y="318" font-family="Pretendard" font-size="19" font-weight="700" fill="#6B5545" text-anchor="end">차이</text>
+  <line x1="112" y1="338" x2="772" y2="338" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="125" y="384" font-family="Pretendard" font-size="24" font-weight="700" fill="#30251D">10시</text>
+  <text x="415" y="384" font-family="Pretendard" font-size="24" font-weight="600" fill="#4F3C2D" text-anchor="end">33.1</text>
+  <text x="580" y="384" font-family="Pretendard" font-size="24" font-weight="600" fill="#4F3C2D" text-anchor="end">26.8</text>
+  <text x="750" y="384" font-family="Pretendard" font-size="24" font-weight="700" fill="#4F3C2D" text-anchor="end">6.3</text>
+  <line x1="112" y1="402" x2="772" y2="402" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="125" y="449" font-family="Pretendard" font-size="24" font-weight="700" fill="#30251D">13시</text>
+  <text x="415" y="449" font-family="Pretendard" font-size="24" font-weight="600" fill="#4F3C2D" text-anchor="end">42.6</text>
+  <text x="580" y="449" font-family="Pretendard" font-size="24" font-weight="600" fill="#4F3C2D" text-anchor="end">31.4</text>
+  <text x="750" y="449" font-family="Pretendard" font-size="24" font-weight="700" fill="#933F31" text-anchor="end">11.2</text>
+  <line x1="112" y1="467" x2="772" y2="467" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="125" y="514" font-family="Pretendard" font-size="24" font-weight="700" fill="#30251D">16시</text>
+  <text x="415" y="514" font-family="Pretendard" font-size="24" font-weight="600" fill="#4F3C2D" text-anchor="end">38.2</text>
+  <text x="580" y="514" font-family="Pretendard" font-size="24" font-weight="600" fill="#4F3C2D" text-anchor="end">29.7</text>
+  <text x="750" y="514" font-family="Pretendard" font-size="24" font-weight="700" fill="#4F3C2D" text-anchor="end">8.5</text>
+  <line x1="112" y1="532" x2="772" y2="532" stroke="#D4BFAA" stroke-width="1"/>
+  <text x="832" y="318" font-family="Pretendard" font-size="18" font-weight="700" fill="#933F31">측정 조건</text>
+  <text x="832" y="364" font-family="Pretendard" font-size="20" font-weight="500" fill="#4F3C2D">2026년 8월의 가상 관찰</text>
+  <text x="832" y="393" font-family="Pretendard" font-size="20" font-weight="500" fill="#4F3C2D">한 지점에서 세 번 측정한 평균</text>
+  <text x="832" y="422" font-family="Pretendard" font-size="20" font-weight="500" fill="#4F3C2D">기온과 구분되는 표면 온도</text>
+  <text x="112" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545">도시의 그늘을 읽는 법</text>
+  <text x="1168" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#6B5545" text-anchor="end">02 · 비교  /  08</text>
+</svg>

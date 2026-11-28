@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="ignition-blocks-master" data-pptx-master-name="점화 블록" data-pptx-layout="ignition-blocks-two-column" data-pptx-layout-name="두 열 본문">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF9ED" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <path d="M 0 0 L 390 0 L 374 15 L 0 15 Z" fill="#3225BA" id="layout-top-edge" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path d="M 390 0 L 550 0 L 534 15 L 374 15 Z" fill="#FF673C" id="layout-top-signal" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 92 1120 76"><text x="80" y="149" font-family="Pretendard" font-size="57" fill="#17163B" font-weight="800" text-anchor="start" id="title-carrier" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-bounds="80 161 1120 68"><text x="80" y="184" font-family="Pretendard" font-size="23" fill="#332C52" font-weight="400" text-anchor="start" id="subtitle-carrier" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <rect x="80" y="262" width="520" height="81" fill="#3225BA"/>
+  <path d="M 549 262 L 600 262 L 600 343 L 508 343 Z" fill="#E6F85A"/>
+  <line x1="80" y1="560" x2="600" y2="560" stroke="#3225BA" stroke-width="3"/>
+  <g id="column_1_title-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="105 278 433 54" data-pptx-placeholder-idx="2"><text x="105" y="312" font-family="Pretendard" font-size="34" fill="#FFFFFF" font-weight="750" text-anchor="start" id="column_1_title-carrier" data-pptx-placeholder-carrier="true">{{COLUMN_1_TITLE}}</text></g>
+  <g id="column_1_body-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="105 383 466 133" data-pptx-placeholder-idx="3"><text x="105" y="411" font-family="Pretendard" font-size="28" fill="#332C52" font-weight="500" text-anchor="start" id="column_1_body-carrier" data-pptx-placeholder-carrier="true">{{COLUMN_1_BODY}}</text></g>
+  <rect x="680" y="262" width="520" height="81" fill="#FF673C"/>
+  <path d="M 1149 262 L 1200 262 L 1200 343 L 1108 343 Z" fill="#E6F85A"/>
+  <line x1="680" y1="560" x2="1200" y2="560" stroke="#3225BA" stroke-width="3"/>
+  <g id="column_2_title-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="705 278 433 54" data-pptx-placeholder-idx="4"><text x="705" y="312" font-family="Pretendard" font-size="34" fill="#17163B" font-weight="750" text-anchor="start" id="column_2_title-carrier" data-pptx-placeholder-carrier="true">{{COLUMN_2_TITLE}}</text></g>
+  <g id="column_2_body-slot" data-pptx-placeholder="body" data-pptx-placeholder-bounds="705 383 466 133" data-pptx-placeholder-idx="5"><text x="705" y="411" font-family="Pretendard" font-size="28" fill="#332C52" font-weight="500" text-anchor="start" id="column_2_body-carrier" data-pptx-placeholder-carrier="true">{{COLUMN_2_BODY}}</text></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="datum-columns-master" data-pptx-master-name="기준선" data-pptx-layout="datum-columns" data-pptx-layout-name="기준선 · 두 열 본문">
+  <rect x="0" y="0" width="1280" height="720" fill="#F8FAF8" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="72" y1="650" x2="1208" y2="650" stroke="#CCD8D3" stroke-width="1" id="base-rule" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="72" y="646" width="20" height="4" fill="#256254" id="datum-mark" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line x1="640" y1="246" x2="640" y2="599" stroke="#CCD8D3" stroke-width="1" id="column-datum" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text x="72" y="85" font-family="Pretendard" font-size="18" font-weight="700" fill="#256254">9월 운영 변화</text>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 103 1136 63"><text x="72" y="150" font-family="Pretendard" font-size="44" font-weight="700" fill="#192B28" id="title-text" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <g id="subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-placeholder-idx="1" data-pptx-placeholder-bounds="72 172 1136 35"><text x="72" y="198" font-family="Pretendard" font-size="24" font-weight="500" fill="#394E49" id="subtitle-text" data-pptx-placeholder-carrier="true">{{SUBTITLE}}</text></g>
+  <text x="72" y="283" font-family="Pretendard" font-size="19" font-weight="700" fill="#256254">조치</text>
+  <g id="left-head-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="3" data-pptx-placeholder-bounds="72 304 510 49"><text x="72" y="341" font-family="Pretendard" font-size="34" font-weight="700" fill="#192B28" id="left-head-text" data-pptx-placeholder-carrier="true">{{LEFT_HEAD}}</text></g>
+  <g id="left-one-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="4" data-pptx-placeholder-bounds="72 369 510 36"><text x="72" y="396" font-family="Pretendard" font-size="25" font-weight="500" fill="#394E49" id="left-one-text" data-pptx-placeholder-carrier="true">{{LEFT_ONE}}</text></g>
+  <g id="left-two-slot" data-pptx-placeholder="body" data-pptx-placeholder-idx="5" data-pptx-placeholder-bounds="72 416 520 36"><text x="72" y="443" font-family="Pretendard" font-size="25" font-weight="500" fill="#394E49" id="left-two-text" data-pptx-placeholder-carrier="true">{{LEFT_TWO}}</text></g>
+  <text x="695" y="283" font-family="Pretendard" font-size="19" font-weight="700" fill="#256254">9월 결과</text>
+  <text x="695" y="371" font-family="Pretendard" font-size="25" font-weight="600" fill="#394E49">정시 배송률</text>
+  <text x="1208" y="375" font-family="Pretendard" font-size="54" font-weight="700" fill="#256254" text-anchor="end">94%</text>
+  <line x1="695" y1="410" x2="1208" y2="410" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="695" y="493" font-family="Pretendard" font-size="25" font-weight="600" fill="#394E49">반품률</text>
+  <text x="1208" y="497" font-family="Pretendard" font-size="54" font-weight="700" fill="#192B28" text-anchor="end">1.8%</text>
+  <line x1="695" y1="532" x2="1208" y2="532" stroke="#CCD8D3" stroke-width="1"/>
+  <text x="695" y="574" font-family="Pretendard" font-size="18" font-weight="500" fill="#516862">분모 5,000건 · 확정 주문 기준</text>
+  <text x="72" y="682" font-family="Pretendard" font-size="16" font-weight="600" fill="#516862">정기배송 운영 성과</text>
+  <text x="1208" y="682" font-family="Pretendard" font-size="16" font-weight="700" fill="#516862" text-anchor="end">05</text>
+</svg>

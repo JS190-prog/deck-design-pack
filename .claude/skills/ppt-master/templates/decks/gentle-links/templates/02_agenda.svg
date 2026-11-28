@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="gentle-links-master" data-pptx-master-name="차근 잇기" data-pptx-layout="gentle-links-agenda" data-pptx-layout-name="목차">
+  <rect x="0" y="0" width="1280" height="720" fill="#F7FBF6" id="master-canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect x="88" y="56" width="64" height="8" fill="#236C58" id="layout-start-mark" data-pptx-layer="layout" data-pptx-editable="false" rx="4"/>
+  <rect x="160" y="56" width="30" height="8" fill="#BDDACD" id="layout-next-mark" data-pptx-layer="layout" data-pptx-editable="false" rx="4"/>
+  <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="88 81 1104 76"><text x="88" y="130" font-family="Pretendard" font-size="49" fill="#14382F" font-weight="650" text-anchor="start" id="title-carrier" data-pptx-placeholder-carrier="true">{{TITLE}}</text></g>
+  <rect x="120" y="255" width="8" height="148" fill="#BDDACD" rx="4"/>
+  <rect x="88" y="209" width="1104" height="98" fill="#D9EEE3" rx="32"/>
+  <rect x="107" y="237" width="36" height="42" fill="#236C58" rx="17"/>
+  <text x="125" y="266" font-family="Pretendard" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+  <text x="181" y="271" font-family="Pretendard" font-size="30" fill="#14382F" font-weight="650" text-anchor="start">{{TOC_ITEM_1_TITLE}}</text>
+  <text x="607" y="271" font-family="Pretendard" font-size="22" fill="#31594E" font-weight="500" text-anchor="start">{{TOC_ITEM_1_DESC}}</text>
+  <rect x="120" y="391" width="8" height="148" fill="#BDDACD" rx="4"/>
+  <rect x="88" y="345" width="1104" height="98" fill="#FAE2CA" rx="32"/>
+  <rect x="107" y="373" width="36" height="42" fill="#236C58" rx="17"/>
+  <text x="125" y="402" font-family="Pretendard" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+  <text x="181" y="407" font-family="Pretendard" font-size="30" fill="#14382F" font-weight="650" text-anchor="start">{{TOC_ITEM_2_TITLE}}</text>
+  <text x="607" y="407" font-family="Pretendard" font-size="22" fill="#31594E" font-weight="500" text-anchor="start">{{TOC_ITEM_2_DESC}}</text>
+  <rect x="88" y="481" width="1104" height="98" fill="#EAE3F2" rx="32"/>
+  <rect x="107" y="509" width="36" height="42" fill="#236C58" rx="17"/>
+  <text x="125" y="538" font-family="Pretendard" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+  <text x="181" y="543" font-family="Pretendard" font-size="30" fill="#14382F" font-weight="650" text-anchor="start">{{TOC_ITEM_3_TITLE}}</text>
+  <text x="607" y="543" font-family="Pretendard" font-size="22" fill="#31594E" font-weight="500" text-anchor="start">{{TOC_ITEM_3_DESC}}</text>
+</svg>
