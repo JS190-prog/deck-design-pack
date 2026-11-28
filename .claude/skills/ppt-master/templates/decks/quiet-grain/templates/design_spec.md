@@ -81,7 +81,7 @@ Pretendard를 사용합니다. 대표 크기는 표지 76px, 본문 제목 42px,
 
 | 굵기 | 서체 |
 |---|---|
-| 300�750 | `Pretendard` |
+| 300–750 | `Pretendard` |
 
 ## IV. Signature Design Elements · 조형과 배치
 
