@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="heat-horizon-master" data-pptx-master-name="열의 지평선" data-pptx-layout="03_detail" data-pptx-layout-name="실증 연료 절감의 크기">
+<rect width="1280" height="720" fill="#1E1645" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="68 194 544 247"><text data-pptx-placeholder-carrier="true" x="68" y="384" fill="#FFD578" font-family="Pretendard" font-size="190" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="72" y="148" fill="#FFADCF" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">한 달 동안의 온수 가열 전력 절감</text>
+<text x="74" y="482" fill="#F7DCE9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">180 → 148 kWh</text>
+<text x="74" y="529" fill="#F7DCE9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">주당 가열 전력 평균</text>
+<g id="chart-555-149" data-pptx-native="chart"><metadata data-pptx-native="chart">{&quot;x&quot;:555,&quot;y&quot;:149,&quot;width&quot;:657,&quot;height&quot;:480,&quot;type&quot;:&quot;column&quot;,&quot;categories&quot;:[&quot;설치 전&quot;,&quot;설치 후&quot;],&quot;series&quot;:[{&quot;name&quot;:&quot;주간 전력 (kWh)&quot;,&quot;values&quot;:[180,148]}],&quot;style&quot;:{&quot;font_family&quot;:&quot;Pretendard&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;background_color&quot;:&quot;#2E235C&quot;,&quot;colors&quot;:[&quot;#FFD578&quot;]},&quot;axes&quot;:{&quot;value&quot;:{&quot;minimum&quot;:0,&quot;maximum&quot;:200,&quot;major_unit&quot;:50}},&quot;show_legend&quot;:true,&quot;legend_position&quot;:&quot;top&quot;,&quot;data_labels&quot;:{&quot;show_value&quot;:true,&quot;font_family&quot;:&quot;Pretendard&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;}}</metadata><rect x="555" y="149" width="657" height="480" fill="#2E235C"/>
+<path d="M617 571h558" fill="none" stroke="#665778" stroke-width="1"/>
+<text x="605" y="577" fill="#F7DCE9" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M617 477.25h558" fill="none" stroke="#665778" stroke-width="1"/>
+<text x="605" y="483.25" fill="#F7DCE9" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">50</text>
+<path d="M617 383.5h558" fill="none" stroke="#665778" stroke-width="1"/>
+<text x="605" y="389.5" fill="#F7DCE9" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">100</text>
+<path d="M617 289.75h558" fill="none" stroke="#665778" stroke-width="1"/>
+<text x="605" y="295.75" fill="#F7DCE9" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">150</text>
+<path d="M617 196h558" fill="none" stroke="#665778" stroke-width="1"/>
+<text x="605" y="202" fill="#F7DCE9" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">200</text>
+<text x="756.5" y="607" fill="#FFF5EC" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">설치 전</text>
+<text x="1035.5" y="607" fill="#FFF5EC" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">설치 후</text>
+<rect x="717.5" y="233.5" width="78" height="337.5" fill="#FFD578"/>
+<text x="756.5" y="223.5" fill="#FFF5EC" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">180</text>
+<rect x="996.5" y="293.5" width="78" height="277.5" fill="#FFD578"/>
+<text x="1035.5" y="283.5" fill="#FFF5EC" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">148</text>
+<rect x="637" y="170" width="25" height="5" fill="#FFD578"/>
+<text x="673" y="180" fill="#FFF5EC" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">주간 전력 (kWh)</text>
+</g>
+</svg>

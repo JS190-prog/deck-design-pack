@@ -109,6 +109,17 @@
       "delivery_purpose": "balanced"
     }
   },
+  "heat-horizon": {
+    "summary": "공동 세탁소의 배수열 회수 기술을 시범 장비에서 구역 전체로 넓히는 로드맵 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#FFD578",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "ignition-blocks": {
     "summary": "코발트와 주황의 큰 색면으로 발표의 전환점을 짚습니다.",
     "canvas_format": "ppt169",

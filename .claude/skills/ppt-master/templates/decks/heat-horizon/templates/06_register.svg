@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="heat-horizon-master" data-pptx-master-name="열의 지평선" data-pptx-layout="06_register" data-pptx-layout-name="세 해의 확대 범위">
+<rect width="1280" height="720" fill="#1E1645" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="68 54 572 75"><text data-pptx-placeholder-carrier="true" x="68" y="112" fill="#FFF5EC" font-family="Pretendard" font-size="58" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<defs><linearGradient id="heat" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#1E1645"/><stop offset="57%" stop-color="#5A2048"/><stop offset="100%" stop-color="#863328"/></linearGradient><linearGradient id="range" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#C14773"/><stop offset="57%" stop-color="#F58D53"/><stop offset="100%" stop-color="#FFD578"/></linearGradient></defs><text x="67" y="279" fill="#FFF5EC" font-family="Pretendard" font-size="44" font-weight="800" text-anchor="start">2027</text>
+<rect x="234" y="247" width="302" height="44" fill="url(#range)"/>
+<text x="240" y="326" fill="#F7DCE9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">세탁기 1대</text>
+<text x="67" y="398" fill="#FFF5EC" font-family="Pretendard" font-size="44" font-weight="800" text-anchor="start">2028</text>
+<rect x="234" y="366" width="585" height="44" fill="url(#range)"/>
+<text x="240" y="445" fill="#F7DCE9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">세탁기 6대</text>
+<text x="67" y="517" fill="#FFF5EC" font-family="Pretendard" font-size="44" font-weight="800" text-anchor="start">2029</text>
+<rect x="234" y="485" width="846" height="44" fill="url(#range)"/>
+<text x="240" y="564" fill="#F7DCE9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">세탁소 3곳</text>
+<path d="M234 621H1116" fill="none" stroke="#C3AFDA" stroke-width="2"/>
+<text x="233" y="665" fill="#F7DCE9" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">익숙해진 관리법을 다음 설치에 적용합니다.</text>
+</svg>

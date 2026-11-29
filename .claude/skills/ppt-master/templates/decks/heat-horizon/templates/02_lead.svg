@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="heat-horizon-master" data-pptx-master-name="열의 지평선" data-pptx-layout="02_lead" data-pptx-layout-name="배수열과 급수의 교환 단면">
+<rect width="1280" height="720" fill="#1E1645" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="68 45 555 78"><text data-pptx-placeholder-carrier="true" x="68" y="105" fill="#FFF5EC" font-family="Pretendard" font-size="60" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<rect x="506" y="189" width="295" height="367" fill="#2E235C"/>
+<path d="M66 275H460L570 344H727L838 275H1214" fill="none" stroke="#FFD578" stroke-width="15"/>
+<path d="M1214 474H838L726 405H570L460 474H66" fill="none" stroke="#FFADCF" stroke-width="15"/>
+<path d="M578 355v38" fill="none" stroke="#FFF5EC" stroke-width="3"/>
+<path d="M630 355v38" fill="none" stroke="#FFF5EC" stroke-width="3"/>
+<path d="M682 355v38" fill="none" stroke="#FFF5EC" stroke-width="3"/>
+<path d="M734 355v38" fill="none" stroke="#FFF5EC" stroke-width="3"/>
+<text x="68" y="241" fill="#FFD578" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">미지근한 배수  38℃</text>
+<text x="857" y="241" fill="#FFD578" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">나가는 배수  27℃</text>
+<text x="68" y="535" fill="#FFADCF" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">예열한 급수  21℃</text>
+<text x="873" y="535" fill="#FFADCF" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">들어온 급수  12℃</text>
+<text x="505" y="635" fill="#F7DCE9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">두 물줄기는 섞이지 않습니다.</text>
+</svg>
