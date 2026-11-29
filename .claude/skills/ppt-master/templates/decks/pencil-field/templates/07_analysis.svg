@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="pencil-field-master" data-pptx-master-name="연필 자국" data-pptx-layout="07_analysis" data-pptx-layout-name="변형 지점 큰 관찰 스케치">
+<rect width="1280" height="720" fill="#FAF5DF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="60" y="56" fill="#6B580A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">생활과학 실습   /   관찰</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="56 79 594 86"><text data-pptx-placeholder-carrier="true" x="57" y="128" fill="#292C1B" font-family="Pretendard" font-size="58" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M104 430l43 -2 -7 90 -57 0 21 -88M1076 430l47 0 15 90 -70 0 8 -90" fill="none" stroke="#292C1B" stroke-width="3"/>
+<path d="M93 514l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M105 514l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M117 514l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M129 514l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1074 514l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1086 514l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1098 514l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1110 514l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M96 429Q356 412 540 447Q636 486 739 454Q889 417 1126 430M100 438Q359 419 539 456Q640 496 738 462Q904 428 1121 439" fill="none" stroke="#292C1B" stroke-width="5"/>
+<path d="M530 380h216l-20 70q-84 26-176 0Z" fill="#EDE7CB" stroke="#292C1B" stroke-width="3"/>
+<path d="M557 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M569 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M581 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M593 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M605 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M617 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M629 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M641 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M653 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M665 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M677 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M689 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M701 422l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M449 335Q509.5 308 570 447m-17 -3l17 3 -8 15" fill="none" stroke="#6B580A" stroke-width="3"/>
+<text x="258" y="314" fill="#6B580A" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">접시 바로 아래</text>
+<path d="M877 561Q813 534 749 480m-17 -3l17 3 -8 15" fill="none" stroke="#6B580A" stroke-width="3"/>
+<text x="907" y="579" fill="#3F4430" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">중앙 아래쪽 휨</text>
+<text x="61" y="667" fill="#3F4430" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">힘이 놓인 곳과 변형이 시작된 곳을 짝지어 표시합니다.</text>
+</svg>

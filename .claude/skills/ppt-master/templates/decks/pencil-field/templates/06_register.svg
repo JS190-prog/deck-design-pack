@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="pencil-field-master" data-pptx-master-name="연필 자국" data-pptx-layout="06_register" data-pptx-layout-name="접는 법별 하중 도표">
+<rect width="1280" height="720" fill="#FAF5DF" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="60" y="56" fill="#6B580A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">생활과학 실습   /   비교</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="57 73 467 88"><text data-pptx-placeholder-carrier="true" x="57" y="128" fill="#292C1B" font-family="Pretendard" font-size="55" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<g id="chart-69-191" data-pptx-native="chart" data-pptx-fallback-sha256="1e0f19865b440d53143a1be4e2b17f73afdd4dd05d9e514608847073a36c2edb"><metadata data-pptx-native="chart">{"x":69,"y":191,"width":826,"height":463,"type":"column","categories":["평판","세 번 접기","지그재그"],"series":[{"name":"평균 하중","values":[14,46,78]}],"style":{"font_family":"Pretendard","color":"#292C1B","background_color":"#EDE7CB","colors":["#6B580A"]},"axes":{"value":{"minimum":0,"maximum":96,"major_unit":24}},"show_legend":true,"legend_position":"top","data_labels":{"show_value":true,"font_family":"Pretendard","color":"#292C1B"}}</metadata><rect x="69" y="191" width="826" height="463" fill="#EDE7CB" />
+<path d="M131 596h727" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="119" y="602" fill="#3F4430" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M131 506.5h727" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="119" y="512.5" fill="#3F4430" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">24</text>
+<path d="M131 417h727" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="119" y="423" fill="#3F4430" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">48</text>
+<path d="M131 327.5h727" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="119" y="333.5" fill="#3F4430" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">72</text>
+<path d="M131 238h727" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="119" y="244" fill="#3F4430" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">96</text>
+<text x="252.16666666666669" y="632" fill="#292C1B" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">평판</text>
+<text x="494.5" y="632" fill="#292C1B" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">세 번 접기</text>
+<text x="736.8333333333334" y="632" fill="#292C1B" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">지그재그</text>
+<rect x="213.16666666666669" y="543.7916666666666" width="78" height="52.20833333333337" fill="#6B580A" />
+<text x="252.16666666666669" y="533.7916666666666" fill="#292C1B" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">14</text>
+<rect x="455.5" y="424.4583333333333" width="78" height="171.54166666666669" fill="#6B580A" />
+<text x="494.5" y="414.4583333333333" fill="#292C1B" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">46</text>
+<rect x="697.8333333333334" y="305.125" width="78" height="290.875" fill="#6B580A" />
+<text x="736.8333333333334" y="295.125" fill="#292C1B" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">78</text>
+<rect x="151" y="212" width="25" height="5" fill="#6B580A" />
+<text x="187" y="222" fill="#292C1B" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">평균 하중</text>
+</g><path d="M948 270q101 -7 233 -2m-229 10q91 -6 227 -5" fill="none" stroke="#6B580A" stroke-width="3" />
+<text x="949" y="346" fill="#292C1B" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">종이는 그대로</text>
+<text x="949" y="395" fill="#3F4430" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">접는 법만 바꿨습니다.</text>
+<path d="M1081 443Q1002.5 416 924 483m-17 -3l17 3 -8 15" fill="none" stroke="#6B580A" stroke-width="3" />
+</svg>
