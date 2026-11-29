@@ -377,7 +377,7 @@
   "section-grid": {
     "summary": "청색 격자와 치수선으로 설비의 조립 관계를 읽는 덱",
     "canvas_format": "ppt169",
-    "page_count": 10,
+    "page_count": 8,
     "primary_color": "#73CFED",
     "defaults": {
       "mode": "pyramid",

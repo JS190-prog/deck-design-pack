@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="section-grid-master" data-pptx-master-name="단면 격자" data-pptx-layout="05_record" data-pptx-layout-name="저장량 시험">
+<rect width="1280" height="720" fill="#132847" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="42" y="63" fill="#73CFED" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">단면 격자     T–05   /   충수 시험</text>
+
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="42 86 1196 69"><text data-pptx-placeholder-carrier="true" x="42" y="140" fill="#F0F5FF" font-family="Pretendard" font-size="49" font-weight="850" text-anchor="start">{{TITLE}}</text></g>
+
+<g id="chart-43-173" data-pptx-native="chart" data-pptx-fallback-sha256="dac450e2f8a64e882fc8644635ee6419fca3791527f3d088479ed0219a2f404c"><metadata data-pptx-native="chart">{"x":43,"y":173,"width":1194,"height":443,"type":"column","categories":["0분","5분","10분","15분","20분"],"series":[{"name":"보관통 수량","values":[0,54,111,163,206],"color":"#73CFED"}],"style":{"font_family":"Pretendard","color":"#F0F5FF","background_color":"#203D60"},"value_axis":{"min":0,"max":240},"data_labels":{"show_value":true,"font_family":"Pretendard","color":"#F0F5FF"}}</metadata><rect x="43" y="173" width="1194" height="443" fill="#203D60" />
+<path d="M105 558h1095" fill="none" stroke="#355679" stroke-width="1" />
+<text x="93" y="564" fill="#D7E4F4" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M105 473.5h1095" fill="none" stroke="#355679" stroke-width="1" />
+<text x="93" y="479.5" fill="#D7E4F4" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">60</text>
+<path d="M105 389h1095" fill="none" stroke="#355679" stroke-width="1" />
+<text x="93" y="395" fill="#D7E4F4" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">120</text>
+<path d="M105 304.5h1095" fill="none" stroke="#355679" stroke-width="1" />
+<text x="93" y="310.5" fill="#D7E4F4" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">180</text>
+<path d="M105 220h1095" fill="none" stroke="#355679" stroke-width="1" />
+<text x="93" y="226" fill="#D7E4F4" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">240</text>
+<text x="214.5" y="594" fill="#F0F5FF" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">0분</text>
+<text x="433.5" y="594" fill="#F0F5FF" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">5분</text>
+<text x="652.5" y="594" fill="#F0F5FF" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">10분</text>
+<text x="871.5" y="594" fill="#F0F5FF" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">15분</text>
+<text x="1090.5" y="594" fill="#F0F5FF" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">20분</text>
+<text x="214.5" y="548" fill="#F0F5FF" font-family="Pretendard" font-size="22" font-weight="750" text-anchor="middle">0</text>
+<rect x="394.5" y="481.95" width="78" height="76.05000000000001" fill="#73CFED" />
+<text x="433.5" y="471.95" fill="#F0F5FF" font-family="Pretendard" font-size="22" font-weight="750" text-anchor="middle">54</text>
+<rect x="613.5" y="401.67499999999995" width="78" height="156.32500000000005" fill="#73CFED" />
+<text x="652.5" y="391.67499999999995" fill="#F0F5FF" font-family="Pretendard" font-size="22" font-weight="750" text-anchor="middle">111</text>
+<rect x="832.5" y="328.44166666666666" width="78" height="229.55833333333334" fill="#73CFED" />
+<text x="871.5" y="318.44166666666666" fill="#F0F5FF" font-family="Pretendard" font-size="22" font-weight="750" text-anchor="middle">163</text>
+<rect x="1051.5" y="267.8833333333333" width="78" height="290.1166666666667" fill="#73CFED" />
+<text x="1090.5" y="257.8833333333333" fill="#F0F5FF" font-family="Pretendard" font-size="22" font-weight="750" text-anchor="middle">206</text>
+<rect x="125" y="194" width="25" height="5" fill="#73CFED" />
+<text x="161" y="204" fill="#F0F5FF" font-family="Pretendard" font-size="20" font-weight="650" text-anchor="start">보관통 수량</text>
+</g>
+<text x="44" y="669" fill="#D7E4F4" font-family="Pretendard" font-size="24" font-weight="550" text-anchor="start">단위 · L   /   가상 충수 시험에서 15~20분 사이에 180 L 사용 기준을 통과했습니다.</text>
+</svg>

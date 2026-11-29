@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="section-grid-master" data-pptx-master-name="단면 격자" data-pptx-layout="04_figure" data-pptx-layout-name="모듈 분해도">
+<rect width="1280" height="720" fill="#132847" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="42 33 1196 41"><text data-pptx-placeholder-carrier="true" x="42" y="63" fill="#73CFED" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+
+<path d="M526 102V647" fill="none" stroke="#4D93B2" stroke-width="2"/>
+
+<path d="M209 213L493 131L807 210L520 297ZM209 213V237L520 320L807 234V210" fill="none" stroke="#73CFED" stroke-width="4"/>
+
+<path d="M330 324L492 279L690 327L521 380ZM330 324L359 382L519 431L660 382L690 327" fill="none" stroke="#4D93B2" stroke-width="5"/>
+
+<path d="M210 440L491 358L805 439L522 526ZM210 440V522L522 616L805 522V439M522 526V616" fill="none" stroke="#73CFED" stroke-width="5"/>
+
+<path d="M807 210H975M690 327H975M805 496H975" fill="none" stroke="#73CFED" stroke-width="2"/>
+
+<text x="996" y="223" fill="#F0F5FF" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">01  점검 덮개</text>
+<text x="996" y="339" fill="#F0F5FF" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">02  여과망</text>
+<text x="996" y="505" fill="#F0F5FF" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">03  유입통</text>
+
+<text x="43" y="677" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="550" text-anchor="start">여과망을 들어낼 수 있도록 덮개 위를 비웁니다.</text>
+</svg>

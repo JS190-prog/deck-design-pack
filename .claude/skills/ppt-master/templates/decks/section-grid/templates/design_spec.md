@@ -5,7 +5,7 @@ kind: deck
 category: scenario
 native_structure_mode: structured
 summary: "청색 격자와 치수선으로 설비의 조립 관계를 읽는 덱"
-keywords: ["단면", "치수", "격자"]
+keywords: ["단면","치수","격자"]
 primary_color: "#73CFED"
 canvas_format: ppt169
 canvas_width: 1280
@@ -15,21 +15,19 @@ source_canvas_width: 1280
 source_canvas_height: 720
 source_viewbox: "0 0 1280 720"
 replication_mode: standard
-page_count: 10
+page_count: 8
 defaults:
   mode: pyramid
   delivery_purpose: presentation
 placeholders:
-  01_cover: ["{{TITLE}}", "{{SUBTITLE}}"]
-  02_agenda: ["{{TITLE}}", "{{SUBTITLE}}"]
-  03_section: ["{{TITLE}}", "{{SUBTITLE}}"]
-  04_statement: ["{{TITLE}}", "{{SUBTITLE}}"]
-  05_two_column: ["{{TITLE}}", "{{SUBTITLE}}"]
-  06_card_grid: ["{{TITLE}}", "{{SUBTITLE}}"]
-  07_chart: ["{{TITLE}}", "{{SUBTITLE}}"]
-  08_table: ["{{TITLE}}", "{{SUBTITLE}}"]
-  09_timeline: ["{{TITLE}}", "{{SUBTITLE}}"]
-  10_closing: ["{{TITLE}}", "{{SUBTITLE}}"]
+  01_cover: ["{{TITLE}}"]
+  02_lead: ["{{TITLE}}"]
+  03_detail: ["{{TITLE}}"]
+  04_figure: ["{{TITLE}}"]
+  05_record: ["{{TITLE}}"]
+  06_register: ["{{TITLE}}"]
+  07_analysis: ["{{TITLE}}"]
+  08_closing: ["{{TITLE}}"]
 ---
 
 # 단면 격자 디자인 사양
@@ -53,41 +51,39 @@ placeholders:
 
 ### 본문 대비
 
-sRGB 상대 명도 기준으로 측정했습니다.
-
 | 전경 | 배경 | 대비 |
 |---|---|---:|
+| ink | surface | 10.12:1 |
 | ink | canvas | 13.51:1 |
 | body | canvas | 11.46:1 |
 | muted | canvas | 8.85:1 |
 | accent | canvas | 8.35:1 |
-| ink | surface | 10.12:1 |
 | body | surface | 8.59:1 |
 | accent | surface | 6.26:1 |
+| canvas | accent | 8.35:1 |
 
 ## III. Typography
 
 | 굵기 | 서체 |
 |---|---|
-| 500–800 | `Pretendard` |
+| 500–900 | `Pretendard` |
+
+본문 / 장 제목 / 전시 제목 크기 · 21–29 / 32–49 / 66–210 px
 
 ## IV. Layout & Spacing
 
-좌우 여백은 66px를 기준으로 둡니다. 표지에서 제목과 계열별 도해를 함께 보여 주고 본문 장 제목은 47px로 둡니다.
-본문과 차트에는 21–31px을 사용합니다. 장 순서는 고정 도형으로 안내하며 전환 효과를 지정하지 않습니다.
-차트 막대와 표의 수치는 같은 관찰값으로 바꿉니다. 차트 안의 가장 긴 막대는 표의 최댓값에 대응합니다.
+도번과 치수선, 격자 위 인출선을 각 면에 적용합니다.
+전면 개념 단면에서 평면·분해도·확대 상세로 참조 범위를 바꿉니다.
 
 ## V. Page Roster
 
-| 파일 | 장 |
-|---|---|
-| `01_cover.svg` | 표지 |
-| `02_agenda.svg` | 발표 순서 |
-| `03_section.svg` | 장 구분 |
-| `04_statement.svg` | 핵심 관찰 |
-| `05_two_column.svg` | 비교 |
-| `06_card_grid.svg` | 항목 카드 |
-| `07_chart.svg` | 측정값 차트 |
-| `08_table.svg` | 측정값 표 |
-| `09_timeline.svg` | 확인 순서 |
-| `10_closing.svg` | 마무리 |
+| 파일 | 장 | 조판 |
+|---|---|---|
+| `01_cover.svg` | 설비 단면 표지 | 세 탱크를 관통하는 1:20 개념 단면과 우하단 표제란을 본문보다 먼저 읽게 합니다. |
+| `02_lead.svg` | 평면 배관 | 설치 구역을 평면으로 펼치고, 점검 동선과 호스 연결 경로를 선의 종류와 위치로 구분합니다. |
+| `03_detail.svg` | 침전통 확대 | 침전 높이와 분리 범위를 확대하고 바닥 배수 위치를 별도 인출선으로 지시합니다. |
+| `04_figure.svg` | 모듈 분해도 | 조립 축에 따라 뚜껑·여과 바구니·용기 몸체를 분리하고 조립 순서를 인출선으로 보입니다. |
+| `05_record.svg` | 저장량 시험 | 눈금 위로 상승하는 충수량을 세로 기둥으로 나타내고 180 L 사용 기준을 가로로 표시합니다. |
+| `06_register.svg` | 설비 목록 | 표제란처럼 기호·품목·사양·확인 순서를 구획하고 총량의 의미를 표 아래에 분명히 적습니다. |
+| `07_analysis.svg` | 수위 판독 | 세 수위선을 확대하고 보관통 수위에서 읽어야 할 사용 기준을 숫자로 고정합니다. |
+| `08_closing.svg` | 인계 도곽 | 세 가지 점검을 도곽 왼쪽의 체크란과 오른쪽의 개정 표제란에 나눠 씁니다. |
