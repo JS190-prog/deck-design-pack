@@ -43,6 +43,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "count-circuit": {
+    "summary": "큰 수치와 기준선으로 운영 상태를 읽는 데이터 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#69E4BA",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "datum-columns": {
     "summary": "목표와 실적이 한눈에 비교되는 차분한 수치 보고",
     "canvas_format": "ppt169",
@@ -110,6 +121,17 @@
       "visual_style_behavior": "사선으로 맞물린 큰 색면 위에 굵고 큰 글자를 배치하고 본문 배경에는 밝은 단색을 사용한다."
     }
   },
+  "index-drawer": {
+    "summary": "정렬 탭과 목록을 반복해 기록의 위치를 찾는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#3D6748",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "jangpm": {
     "summary": "Korean editorial lecture / report decks — 강의, 워크숍, 전략 브리핑, 분석 리포트",
     "canvas_format": "ppt169",
@@ -119,6 +141,28 @@
       "mode": "instructional",
       "visual_style": "editorial",
       "delivery_purpose": "balanced"
+    }
+  },
+  "jump-pattern": {
+    "summary": "비껴 놓은 도형과 점무늬로 활동의 박자를 만드는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#6133B7",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "kiln-mark": {
+    "summary": "가는 황동선과 넓은 여백으로 소재를 소개하는 공방 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#F1B76A",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
     }
   },
   "koscom-chevron": {
@@ -220,6 +264,28 @@
       "delivery_purpose": "presentation"
     }
   },
+  "pencil-field": {
+    "summary": "연필 선과 손그림 번호로 실습 관찰을 이어 가는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#6B580A",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "platform-steps": {
+    "summary": "세 작업 단위를 높이가 다른 블록으로 보여 주는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#14647C",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "polarity": {
     "summary": "흑백 극성 반전 개발자 덱 — 기술 발표, 데모데이, 개발자 컨퍼런스, 플랫폼/인프라 소개 (Vercel 계열 모노크롬 + 메시 그라디언트에서 착안)",
     "canvas_format": "ppt169",
@@ -275,6 +341,28 @@
       "delivery_purpose": "text"
     }
   },
+  "river-spread": {
+    "summary": "공간 기록을 큰 삽화와 짧은 캡션으로 엮는 매거진형 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#982957",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "root-canopy": {
+    "summary": "잎맥과 완만한 면으로 자연 공간의 관계를 그리는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#34612D",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "scroll-rail": {
     "summary": "이어지는 서사의 라이트 페이퍼 덱 — 연혁·로드맵, 데이터 스토리, 신제품 공개, 진단 브리핑, 키노트 선언 (하단 진행 레일 + 정지점 한 곳 한 주장 + 앵커 라인 handoff)",
     "canvas_format": "ppt169",
@@ -282,6 +370,17 @@
     "primary_color": "#FF4F2E",
     "defaults": {
       "mode": "narrative",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "section-grid": {
+    "summary": "청색 격자와 치수선으로 설비의 조립 관계를 읽는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#73CFED",
+    "defaults": {
+      "mode": "pyramid",
       "visual_style": "editorial",
       "delivery_purpose": "presentation"
     }
@@ -297,6 +396,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "shape-foundry": {
+    "summary": "원과 삼각형으로 제품의 조립 원리를 설명하는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#1453A8",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "signal-green": {
     "summary": "블랙 히어로 + 시그널 그린 기술 키노트 덱 — AI·GPU·인프라 브리핑, 개발자 세션, 기술 컨퍼런스, 벤치마크 발표 (NVIDIA 계열 앵귤러 지오메트리 + 단일 그린 악센트에서 착안)",
     "canvas_format": "ppt169",
@@ -305,6 +415,28 @@
     "defaults": {
       "mode": "showcase",
       "visual_style": "dark-tech",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "street-edition": {
+    "summary": "제호와 가는 단 구분선으로 현장 소식을 읽히게 하는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#884322",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "threshold-strip": {
+    "summary": "중립색 면에 한 가지 경고색을 써서 점검 기준을 드러내는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#9F2636",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
       "delivery_purpose": "presentation"
     }
   },
