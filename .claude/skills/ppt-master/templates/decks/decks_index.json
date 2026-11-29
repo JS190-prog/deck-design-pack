@@ -473,6 +473,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "tile-tally": {
+    "summary": "구립도서관 네 지점의 한 해 대출과 방문을 같은 크기의 색 칸으로 세어 보여 주는 연간 현황 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#1F3FB0",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "warm-doc": {
     "summary": "웜 뉴트럴 문서형 덱 — 사내 문서·핸드북, 온보딩, 팀 위키 발표, 프로세스 안내 (Notion 계열 웜그레이 + 파스텔 틴트 카드에서 착안)",
     "canvas_format": "ppt169",

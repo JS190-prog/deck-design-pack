@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="tile-tally-master" data-pptx-master-name="칸 셈판" data-pptx-layout="07_analysis" data-pptx-layout-name="지점 점검표">
+<rect width="1280" height="720" fill="#FFE14A" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="table-72-170" data-pptx-native="table" data-pptx-fallback-sha256="81b89b85dc1449a9507dc55878918c6f51b60e0acfe0f488cf1ca933f56c3ed2"><metadata data-pptx-native="table">{"x":72,"y":170,"width":1136,"height":340,"strict_grid":true,"column_widths":[1.1,1,1,1.1,1.6],"columns":[{"text":"지점","fill":"#FFF2A6","color":"#17150E","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"대출 (만 권)","fill":"#FFF2A6","color":"#17150E","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"방문 (만 명)","fill":"#FFF2A6","color":"#17150E","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"회원 증가 (%)","fill":"#FFF2A6","color":"#17150E","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"다음 해 과제","fill":"#FFF2A6","color":"#17150E","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"중앙관","fill":"#FFE14A","color":"#17150E","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"14.2","fill":"#FFE14A","color":"#17150E","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"16.8","fill":"#1F3FB0","color":"#FFE14A","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"6","fill":"#FFE14A","color":"#17150E","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"열람석 40석 증설","fill":"#FFE14A","color":"#17150E","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"강변관","fill":"#FFF2A6","color":"#17150E","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"11.6","fill":"#FFF2A6","color":"#17150E","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"10.4","fill":"#FFF2A6","color":"#17150E","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"12","fill":"#FFF2A6","color":"#17150E","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"저녁 운영 연장","fill":"#FFF2A6","color":"#17150E","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"언덕관","fill":"#FFE14A","color":"#17150E","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"8.9","fill":"#FFE14A","color":"#17150E","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"7.1","fill":"#FFE14A","color":"#17150E","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"4","fill":"#FFE14A","color":"#17150E","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"이동 도서 차량","fill":"#FFE14A","color":"#17150E","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"시장관","fill":"#FFF2A6","color":"#17150E","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"6.4","fill":"#FFF2A6","color":"#17150E","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"5.5","fill":"#FFF2A6","color":"#17150E","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"15","fill":"#1F3FB0","color":"#FFE14A","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"어린이 코너 확장","fill":"#FFF2A6","color":"#17150E","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#B8A240","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="72" y="170" width="215.44827586206895" height="68" fill="#FFF2A6" />
+<path d="M72 170h215.44827586206895" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="90" y="213" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">지점</text>
+<rect x="287.44827586206895" y="170" width="195.8620689655172" height="68" fill="#FFF2A6" />
+<path d="M287.44827586206895 170h195.8620689655172" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="465.31034482758616" y="213" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">대출 (만 권)</text>
+<rect x="483.31034482758616" y="170" width="195.8620689655172" height="68" fill="#FFF2A6" />
+<path d="M483.31034482758616 170h195.8620689655172" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="661.1724137931034" y="213" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">방문 (만 명)</text>
+<rect x="679.1724137931034" y="170" width="215.44827586206895" height="68" fill="#FFF2A6" />
+<path d="M679.1724137931034 170h215.44827586206895" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="876.6206896551723" y="213" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">회원 증가 (%)</text>
+<rect x="894.6206896551723" y="170" width="313.37931034482756" height="68" fill="#FFF2A6" />
+<path d="M894.6206896551723 170h313.37931034482756" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="912.6206896551723" y="213" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">다음 해 과제</text>
+<rect x="72" y="238" width="215.44827586206895" height="68" fill="#FFE14A" />
+<path d="M72 238h215.44827586206895" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="90" y="281" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">중앙관</text>
+<rect x="287.44827586206895" y="238" width="195.8620689655172" height="68" fill="#FFE14A" />
+<path d="M287.44827586206895 238h195.8620689655172" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="465.31034482758616" y="281" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">14.2</text>
+<rect x="483.31034482758616" y="238" width="195.8620689655172" height="68" fill="#1F3FB0" />
+<path d="M483.31034482758616 238h195.8620689655172" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="661.1724137931034" y="281" fill="#FFE14A" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">16.8</text>
+<rect x="679.1724137931034" y="238" width="215.44827586206895" height="68" fill="#FFE14A" />
+<path d="M679.1724137931034 238h215.44827586206895" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="876.6206896551723" y="281" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">6</text>
+<rect x="894.6206896551723" y="238" width="313.37931034482756" height="68" fill="#FFE14A" />
+<path d="M894.6206896551723 238h313.37931034482756" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="912.6206896551723" y="281" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">열람석 40석 증설</text>
+<rect x="72" y="306" width="215.44827586206895" height="68" fill="#FFF2A6" />
+<path d="M72 306h215.44827586206895" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="90" y="349" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">강변관</text>
+<rect x="287.44827586206895" y="306" width="195.8620689655172" height="68" fill="#FFF2A6" />
+<path d="M287.44827586206895 306h195.8620689655172" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="465.31034482758616" y="349" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">11.6</text>
+<rect x="483.31034482758616" y="306" width="195.8620689655172" height="68" fill="#FFF2A6" />
+<path d="M483.31034482758616 306h195.8620689655172" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="661.1724137931034" y="349" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">10.4</text>
+<rect x="679.1724137931034" y="306" width="215.44827586206895" height="68" fill="#FFF2A6" />
+<path d="M679.1724137931034 306h215.44827586206895" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="876.6206896551723" y="349" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">12</text>
+<rect x="894.6206896551723" y="306" width="313.37931034482756" height="68" fill="#FFF2A6" />
+<path d="M894.6206896551723 306h313.37931034482756" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="912.6206896551723" y="349" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">저녁 운영 연장</text>
+<rect x="72" y="374" width="215.44827586206895" height="68" fill="#FFE14A" />
+<path d="M72 374h215.44827586206895" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="90" y="417" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">언덕관</text>
+<rect x="287.44827586206895" y="374" width="195.8620689655172" height="68" fill="#FFE14A" />
+<path d="M287.44827586206895 374h195.8620689655172" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="465.31034482758616" y="417" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">8.9</text>
+<rect x="483.31034482758616" y="374" width="195.8620689655172" height="68" fill="#FFE14A" />
+<path d="M483.31034482758616 374h195.8620689655172" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="661.1724137931034" y="417" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">7.1</text>
+<rect x="679.1724137931034" y="374" width="215.44827586206895" height="68" fill="#FFE14A" />
+<path d="M679.1724137931034 374h215.44827586206895" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="876.6206896551723" y="417" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">4</text>
+<rect x="894.6206896551723" y="374" width="313.37931034482756" height="68" fill="#FFE14A" />
+<path d="M894.6206896551723 374h313.37931034482756" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="912.6206896551723" y="417" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">이동 도서 차량</text>
+<rect x="72" y="442" width="215.44827586206895" height="68" fill="#FFF2A6" />
+<path d="M72 442h215.44827586206895" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="90" y="485" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">시장관</text>
+<rect x="287.44827586206895" y="442" width="195.8620689655172" height="68" fill="#FFF2A6" />
+<path d="M287.44827586206895 442h195.8620689655172" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="465.31034482758616" y="485" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">6.4</text>
+<rect x="483.31034482758616" y="442" width="195.8620689655172" height="68" fill="#FFF2A6" />
+<path d="M483.31034482758616 442h195.8620689655172" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="661.1724137931034" y="485" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">5.5</text>
+<rect x="679.1724137931034" y="442" width="215.44827586206895" height="68" fill="#1F3FB0" />
+<path d="M679.1724137931034 442h215.44827586206895" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="876.6206896551723" y="485" fill="#FFE14A" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">15</text>
+<rect x="894.6206896551723" y="442" width="313.37931034482756" height="68" fill="#FFF2A6" />
+<path d="M894.6206896551723 442h313.37931034482756" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="912.6206896551723" y="485" fill="#17150E" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">어린이 코너 확장</text>
+</g><rect x="72" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="99" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="126" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="153" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="180" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="207" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="234" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="261" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="288" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="315" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="342" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="369" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="396" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="423" y="560" width="22" height="22" fill="#1F3FB0" />
+<rect x="450" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="477" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="504" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="531" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="558" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="585" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="612" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="639" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="666" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="693" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="720" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="747" y="560" width="22" height="22" fill="#B0271A" />
+<rect x="774" y="560" width="22" height="22" fill="#0D6340" />
+<rect x="801" y="560" width="22" height="22" fill="#0D6340" />
+<rect x="828" y="560" width="22" height="22" fill="#0D6340" />
+<rect x="855" y="560" width="22" height="22" fill="#0D6340" />
+<rect x="882" y="560" width="22" height="22" fill="#0D6340" />
+<rect x="909" y="560" width="22" height="22" fill="#0D6340" />
+<rect x="936" y="560" width="22" height="22" fill="#0D6340" />
+<rect x="963" y="560" width="22" height="22" fill="#0D6340" />
+<rect x="990" y="560" width="22" height="22" fill="#0D6340" />
+<rect x="1017" y="560" width="22" height="22" fill="#17150E" />
+<rect x="1044" y="560" width="22" height="22" fill="#17150E" />
+<rect x="1071" y="560" width="22" height="22" fill="#17150E" />
+<rect x="1098" y="560" width="22" height="22" fill="#17150E" />
+<rect x="1125" y="560" width="22" height="22" fill="#17150E" />
+<rect x="1152" y="560" width="22" height="22" fill="#17150E" />
+<text x="72" y="630" fill="#3A3524" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">한 칸 = 1만 권 · 41칸 · 굵은 칸은 15 이상</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 80 443 65"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#17150E" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="tile-tally-master" data-pptx-master-name="칸 셈판" data-pptx-layout="04_figure" data-pptx-layout-name="칸 지도">
+<rect width="1280" height="720" fill="#FFE14A" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="320" y="176" width="116" height="116" fill="#1F3FB0"/>
+<text x="332" y="212" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">강둑동</text>
+<text x="332" y="272" fill="#FFE14A" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">82</text>
+<rect x="444" y="176" width="116" height="116" fill="#0D6340"/>
+<text x="456" y="212" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">나루동</text>
+<text x="456" y="272" fill="#FFE14A" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">64</text>
+<rect x="72" y="300" width="116" height="116" fill="#FFF2A6"/>
+<text x="84" y="336" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">버들동</text>
+<text x="84" y="396" fill="#17150E" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">41</text>
+<rect x="196" y="300" width="116" height="116" fill="#1F3FB0"/>
+<text x="208" y="336" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">모래동</text>
+<text x="208" y="396" fill="#FFE14A" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">77</text>
+<rect x="320" y="300" width="116" height="116" fill="#1F3FB0"/>
+<text x="332" y="336" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">장터동</text>
+<text x="332" y="396" fill="#FFE14A" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">88</text>
+<rect x="444" y="300" width="116" height="116" fill="#0D6340"/>
+<text x="456" y="336" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">다리동</text>
+<text x="456" y="396" fill="#FFE14A" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">52</text>
+<rect x="196" y="424" width="116" height="116" fill="#FFF2A6"/>
+<text x="208" y="460" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">언덕동</text>
+<text x="208" y="520" fill="#17150E" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">35</text>
+<rect x="320" y="424" width="116" height="116" fill="#FFF2A6"/>
+<text x="332" y="460" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">숲길동</text>
+<text x="332" y="520" fill="#17150E" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">29</text>
+<rect x="444" y="424" width="116" height="116" fill="#1F3FB0"/>
+<text x="456" y="460" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">새벽동</text>
+<text x="456" y="520" fill="#FFE14A" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">70</text>
+<rect x="568" y="424" width="116" height="116" fill="#0D6340"/>
+<text x="580" y="460" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">물결동</text>
+<text x="580" y="520" fill="#FFE14A" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">46</text>
+<rect x="320" y="548" width="116" height="116" fill="#FFF2A6"/>
+<text x="332" y="584" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">들녘동</text>
+<text x="332" y="644" fill="#17150E" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">33</text>
+<rect x="444" y="548" width="116" height="116" fill="#0D6340"/>
+<text x="456" y="584" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">빛골동</text>
+<text x="456" y="644" fill="#FFE14A" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">58</text>
+<rect x="770" y="220" width="56" height="56" fill="#1F3FB0"/>
+<text x="846" y="244" fill="#17150E" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">70명 이상</text>
+<text x="846" y="278" fill="#3A3524" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">강둑 · 모래 · 장터 · 새벽</text>
+<rect x="770" y="330" width="56" height="56" fill="#0D6340"/>
+<text x="846" y="354" fill="#17150E" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">45–69명</text>
+<text x="846" y="388" fill="#3A3524" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">나루 · 다리 · 물결 · 빛골</text>
+<rect x="770" y="440" width="56" height="56" fill="#FFF2A6"/>
+<text x="846" y="464" fill="#17150E" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">45명 미만</text>
+<text x="846" y="498" fill="#3A3524" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">버들 · 언덕 · 숲길 · 들녘</text>
+<text x="770" y="600" fill="#3A3524" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">주민 100명당 연간 방문 · 2026년</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 80 593 65"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#17150E" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

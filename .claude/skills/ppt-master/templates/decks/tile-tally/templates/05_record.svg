@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="tile-tally-master" data-pptx-master-name="칸 셈판" data-pptx-layout="05_record" data-pptx-layout-name="반납 흐름 블록">
+<rect width="1280" height="720" fill="#FFE14A" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="180" width="200" height="440" fill="#1F3FB0"/>
+<text x="92" y="222" fill="#FFE14A" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">반납</text>
+<text x="92" y="262" fill="#FFE14A" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">41.1만 권</text>
+<path d="M272 180L520 172V374.4L272 382.4Z" fill="#FFF2A6" stroke="none" stroke-width="0"/>
+<rect x="520" y="172" width="220" height="202.4" fill="#B0271A"/>
+<text x="540" y="208" fill="#FFE14A" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">무인 반납함 46%</text>
+<path d="M272 382.4L520 386.4V553.5999999999999L272 549.5999999999999Z" fill="#FFF2A6" stroke="none" stroke-width="0"/>
+<rect x="520" y="386.4" width="220" height="167.2" fill="#0D6340"/>
+<text x="540" y="422.4" fill="#FFE14A" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">창구 38%</text>
+<path d="M272 549.6L520 565.5999999999999V635.9999999999999L272 620Z" fill="#FFF2A6" stroke="none" stroke-width="0"/>
+<rect x="520" y="565.5999999999999" width="220" height="70.4" fill="#17150E"/>
+<text x="540" y="601.5999999999999" fill="#FFE14A" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">상호대차 16%</text>
+<path d="M740 180L968 180V589L740 591Z" fill="#FFF2A6" stroke="none" stroke-width="0"/>
+<path d="M740 603L968 599V621L740 619Z" fill="#FFF2A6" stroke="none" stroke-width="0"/>
+<rect x="968" y="180" width="180" height="409" fill="#1F3FB0"/>
+<text x="988" y="222" fill="#FFE14A" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">서가 복귀</text>
+<text x="988" y="258" fill="#FFE14A" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">93%</text>
+<rect x="968" y="599" width="180" height="22" fill="#B0271A"/>
+<rect x="968" y="629" width="180" height="9" fill="#17150E"/>
+<text x="1160" y="618" fill="#17150E" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="start">수선 5%</text>
+<text x="1160" y="642" fill="#17150E" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="start">폐기 2%</text>
+<text x="72" y="676" fill="#3A3524" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">2026년 반납 처리 기준 · 띠 너비는 권수에 비례</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 80 724 65"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#17150E" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

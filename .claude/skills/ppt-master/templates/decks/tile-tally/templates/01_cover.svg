@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="tile-tally-master" data-pptx-master-name="칸 셈판" data-pptx-layout="01_cover" data-pptx-layout-name="칸 더미 표지">
+<rect width="1280" height="720" fill="#FFE14A" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="70" y="130" fill="#17150E" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">강변구립도서관 2026 연간 이용 보고</text>
+<text x="70" y="410" fill="#3A3524" font-family="Pretendard" font-size="30" font-weight="700" text-anchor="start">한 칸이 1만 권입니다.</text>
+<text x="70" y="640" fill="#17150E" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">네 지점 · 대출 41.1만 권 · 방문 39.8만 명</text>
+<rect x="704" y="120" width="64" height="64" fill="#1F3FB0"/>
+<rect x="776" y="120" width="64" height="64" fill="#1F3FB0"/>
+<rect x="848" y="120" width="64" height="64" fill="#1F3FB0"/>
+<rect x="920" y="120" width="64" height="64" fill="#1F3FB0"/>
+<rect x="992" y="120" width="64" height="64" fill="#1F3FB0"/>
+<rect x="1064" y="120" width="64" height="64" fill="#1F3FB0"/>
+<rect x="1136" y="120" width="64" height="64" fill="#1F3FB0"/>
+<rect x="704" y="192" width="64" height="64" fill="#1F3FB0"/>
+<rect x="776" y="192" width="64" height="64" fill="#1F3FB0"/>
+<rect x="848" y="192" width="64" height="64" fill="#1F3FB0"/>
+<rect x="920" y="192" width="64" height="64" fill="#1F3FB0"/>
+<rect x="992" y="192" width="64" height="64" fill="#1F3FB0"/>
+<rect x="1064" y="192" width="64" height="64" fill="#1F3FB0"/>
+<rect x="1136" y="192" width="64" height="64" fill="#1F3FB0"/>
+<rect x="704" y="264" width="64" height="64" fill="#B0271A"/>
+<rect x="776" y="264" width="64" height="64" fill="#B0271A"/>
+<rect x="848" y="264" width="64" height="64" fill="#B0271A"/>
+<rect x="920" y="264" width="64" height="64" fill="#B0271A"/>
+<rect x="992" y="264" width="64" height="64" fill="#B0271A"/>
+<rect x="1064" y="264" width="64" height="64" fill="#B0271A"/>
+<rect x="1136" y="264" width="64" height="64" fill="#B0271A"/>
+<rect x="704" y="336" width="64" height="64" fill="#B0271A"/>
+<rect x="776" y="336" width="64" height="64" fill="#B0271A"/>
+<rect x="848" y="336" width="64" height="64" fill="#B0271A"/>
+<rect x="920" y="336" width="64" height="64" fill="#B0271A"/>
+<rect x="992" y="336" width="64" height="64" fill="#B0271A"/>
+<rect x="1064" y="336" width="64" height="64" fill="#0D6340"/>
+<rect x="1136" y="336" width="64" height="64" fill="#0D6340"/>
+<rect x="704" y="408" width="64" height="64" fill="#0D6340"/>
+<rect x="776" y="408" width="64" height="64" fill="#0D6340"/>
+<rect x="848" y="408" width="64" height="64" fill="#0D6340"/>
+<rect x="920" y="408" width="64" height="64" fill="#0D6340"/>
+<rect x="992" y="408" width="64" height="64" fill="#0D6340"/>
+<rect x="1064" y="408" width="64" height="64" fill="#0D6340"/>
+<rect x="1136" y="408" width="64" height="64" fill="#0D6340"/>
+<rect x="704" y="480" width="64" height="64" fill="#17150E"/>
+<rect x="776" y="480" width="64" height="64" fill="#17150E"/>
+<rect x="848" y="480" width="64" height="64" fill="#17150E"/>
+<rect x="920" y="480" width="64" height="64" fill="#17150E"/>
+<rect x="992" y="480" width="64" height="64" fill="#17150E"/>
+<rect x="1064" y="480" width="64" height="64" fill="#17150E"/>
+<path d="M1137 481h62v62h-62Z" fill="none" stroke="#17150E" stroke-width="2"/>
+<rect x="704" y="584" width="24" height="24" fill="#1F3FB0"/>
+<text x="736" y="604" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">중앙관</text>
+<rect x="832" y="584" width="24" height="24" fill="#B0271A"/>
+<text x="864" y="604" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">강변관</text>
+<rect x="960" y="584" width="24" height="24" fill="#0D6340"/>
+<text x="992" y="604" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">언덕관</text>
+<rect x="1088" y="584" width="24" height="24" fill="#17150E"/>
+<text x="1120" y="604" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">시장관</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="64 220 823 143"><text data-pptx-placeholder-carrier="true" x="64" y="330" fill="#17150E" font-family="Pretendard" font-size="110" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>
