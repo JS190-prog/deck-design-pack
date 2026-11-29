@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="kiln-mark-master" data-pptx-master-name="가마 자국" data-pptx-layout="02_lead" data-pptx-layout-name="세 시편의 선반">
+<rect width="1280" height="720" fill="#2F1C20" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<path d="M72 525H1208" fill="none" stroke="#F99972" stroke-width="4"/>
+<text x="84" y="268" fill="#FFEFE0" font-family="Pretendard" font-size="55" font-weight="900" text-anchor="start">1,160℃</text>
+<path d="M84 388l272 -38 39 30 -272 38Z" fill="#F99972" stroke="none" stroke-width="0"/>
+<path d="M84 388l39 30 272 -38v82l-272 38 -39 -30Z" fill="#AB6957" stroke="none" stroke-width="0"/>
+<text x="84" y="586" fill="#F99972" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">94 mm</text>
+<text x="84" y="627" fill="#F4D0BB" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">구운 뒤 남은 길이</text>
+<text x="471" y="268" fill="#FFEFE0" font-family="Pretendard" font-size="55" font-weight="900" text-anchor="start">1,190℃</text>
+<path d="M471 388l266 -38 39 30 -266 38Z" fill="#F99972" stroke="none" stroke-width="0"/>
+<path d="M471 388l39 30 266 -38v82l-266 38 -39 -30Z" fill="#AB6957" stroke="none" stroke-width="0"/>
+<text x="471" y="586" fill="#F99972" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">92 mm</text>
+<text x="471" y="627" fill="#F4D0BB" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">구운 뒤 남은 길이</text>
+<text x="853" y="268" fill="#FFEFE0" font-family="Pretendard" font-size="55" font-weight="900" text-anchor="start">1,220℃</text>
+<path d="M853 388l258 -38 39 30 -258 38Z" fill="#F99972" stroke="none" stroke-width="0"/>
+<path d="M853 388l39 30 258 -38v82l-258 38 -39 -30Z" fill="#AB6957" stroke="none" stroke-width="0"/>
+<text x="853" y="586" fill="#F99972" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">89 mm</text>
+<text x="853" y="627" fill="#F4D0BB" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">구운 뒤 남은 길이</text>
+<text x="73" y="670" fill="#F4D0BB" font-family="Pretendard" font-size="23" font-weight="700" text-anchor="start">처음에는 모두 100 mm로 잘랐습니다.</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 89 677 71"><text data-pptx-placeholder-carrier="true" x="72" y="146" fill="#FFEFE0" font-family="Pretendard" font-size="57" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

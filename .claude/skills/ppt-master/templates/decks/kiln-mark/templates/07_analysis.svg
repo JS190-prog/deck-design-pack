@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="kiln-mark-master" data-pptx-master-name="가마 자국" data-pptx-layout="07_analysis" data-pptx-layout-name="실물 크기 환산">
+<rect width="1280" height="720" fill="#2F1C20" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="92" y="271" width="822" height="61" fill="#F99972"/>
+<text x="118" y="312" fill="#2F1C20" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">소성 전  98 mm</text>
+<rect x="92" y="387" width="755" height="61" fill="#774336"/>
+<text x="118" y="428" fill="#FFEFE0" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">소성 후  90 mm</text>
+<path d="M914 334V499M847 447V499M847 488H914" fill="none" stroke="#F99972" stroke-width="3"/>
+<text x="945" y="507" fill="#F99972" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">약 8 mm</text>
+<text x="93" y="600" fill="#F4D0BB" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">목표 90 mm ÷ 0.92 ≈ 97.8 mm</text>
+<text x="93" y="646" fill="#F4D0BB" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">건조 시편을 기준으로 재단 폭을 잡습니다.</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 86 619 69"><text data-pptx-placeholder-carrier="true" x="72" y="141" fill="#FFEFE0" font-family="Pretendard" font-size="55" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

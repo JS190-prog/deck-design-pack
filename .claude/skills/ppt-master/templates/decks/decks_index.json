@@ -165,6 +165,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "kiln-mark": {
+    "summary": "공방에서 찻잔용 흙을 세 온도로 구워 수축과 흡수율을 비교하는 시편 기록 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#F99972",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "koscom-chevron": {
     "summary": "코스콤 공식 PPT 샘플(Black·Blue·Orange, 2026.06)을 pack 문법으로 재작성한 하우스 덱 — 오렌지 셰브론(›) 모티프, KoPub돋움체 Bold/Medium, 화이트 본문 + 네이비 챕터 + 블랙 시그니처",
     "canvas_format": "ppt169",
