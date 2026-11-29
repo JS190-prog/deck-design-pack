@@ -421,7 +421,7 @@
   "street-edition": {
     "summary": "제호와 가는 단 구분선으로 현장 소식을 읽히게 하는 덱",
     "canvas_format": "ppt169",
-    "page_count": 10,
+    "page_count": 8,
     "primary_color": "#884322",
     "defaults": {
       "mode": "pyramid",

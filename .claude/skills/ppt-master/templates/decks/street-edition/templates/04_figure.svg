@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="street-edition-master" data-pptx-master-name="골목판" data-pptx-layout="04_figure" data-pptx-layout-name="판 수치">
+<rect width="1280" height="720" fill="#F7F0DB" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="54" y="58" fill="#884322" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">골목판   /   이번 주 결산</text>
+<rect x="54" y="78" width="1172" height="3" fill="#884322"/>
+
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 101 1172 90"><text data-pptx-placeholder-carrier="true" x="54" y="174" fill="#322920" font-family="Pretendard" font-size="65" font-weight="850" text-anchor="start">{{TITLE}}</text></g>
+
+<path d="M258 385H462Q580 385 665 317H780" fill="none" stroke="#884322" stroke-width="28"/>
+
+<path d="M462 385Q580 385 665 505H780" fill="none" stroke="#DB9B66" stroke-width="8"/>
+
+<text x="56" y="405" fill="#322920" font-family="Pretendard" font-size="106" font-weight="900" text-anchor="start">75</text>
+<text x="59" y="463" fill="#4C4033" font-family="Pretendard" font-size="29" font-weight="700" text-anchor="start">총 접수</text>
+
+<text x="808" y="348" fill="#884322" font-family="Pretendard" font-size="93" font-weight="900" text-anchor="start">63</text>
+<text x="979" y="329" fill="#322920" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">수리 후 인도</text>
+
+<text x="808" y="535" fill="#322920" font-family="Pretendard" font-size="87" font-weight="850" text-anchor="start">12</text>
+<text x="979" y="517" fill="#322920" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">부품 확보 대기</text>
+
+<rect x="54" y="623" width="1172" height="2" fill="#884322"/>
+<text x="55" y="667" fill="#4C4033" font-family="Pretendard" font-size="22" font-weight="550" text-anchor="start">가상 접수표 집계   ·   완료와 대기 건수의 합계는 전체 접수와 같습니다.</text>
+</svg>
