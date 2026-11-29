@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="chapter-band-master" data-pptx-master-name="장의 색띠" data-pptx-layout="04_figure" data-pptx-layout-name="겹친 원 시장 장">
+<rect width="1280" height="720" fill="#FAFAFD" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="72" width="156" height="44" fill="#1F5FBF"/>
+<text x="92" y="103" fill="#FAFAFD" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">03  시장</text>
+<circle cx="330" cy="460" r="220" fill="#DCE6F7"/>
+<circle cx="330" cy="540" r="140" fill="#1F5FBF"/>
+<circle cx="330" cy="618" r="62" fill="#8E2867"/>
+<path d="M330 240H640" fill="none" stroke="#1A1733" stroke-width="2"/>
+<circle cx="330" cy="240" r="6" fill="#1A1733"/>
+<text x="660" y="252" fill="#1A1733" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">8,600억 원</text>
+<text x="662" y="290" fill="#3D3A58" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">수도권 아파트 가구의 공구 구입·보관 지출</text>
+<path d="M330 400H640" fill="none" stroke="#1A1733" stroke-width="2"/>
+<circle cx="330" cy="400" r="6" fill="#1A1733"/>
+<text x="660" y="412" fill="#1F5FBF" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">1,140억 원</text>
+<text x="662" y="450" fill="#3D3A58" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">공용 공간이 있는 1,900개 단지</text>
+<path d="M330 556H640" fill="none" stroke="#1A1733" stroke-width="2"/>
+<circle cx="330" cy="556" r="6" fill="#1A1733"/>
+<text x="660" y="568" fill="#5B3FD6" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">38억 원</text>
+<text x="662" y="606" fill="#3D3A58" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">3년 안에 함 300개 · 6만 가구</text>
+<rect x="728" y="694" width="92" height="6" fill="#C23D14"/>
+<rect x="824" y="694" width="92" height="6" fill="#0B7268"/>
+<rect x="920" y="686" width="92" height="14" fill="#1F5FBF"/>
+<text x="920" y="672" fill="#1A1733" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="start">03 시장</text>
+<rect x="1016" y="694" width="92" height="6" fill="#5B3FD6"/>
+<rect x="1112" y="694" width="92" height="6" fill="#8E2867"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 136 648 65"><text data-pptx-placeholder-carrier="true" x="72" y="186" fill="#1A1733" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="index-drawer-master" data-pptx-master-name="색인 서랍" data-pptx-layout="03_detail" data-pptx-layout-name="거리 기록 표본 확대">
+<rect width="1280" height="720" fill="#F7F2E3" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="57" y="54" fill="#3D6748" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">색인 서랍   /   사진 표본</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="57 59 519 86"><text data-pptx-placeholder-carrier="true" x="54" y="133" fill="#303B33" font-family="Pretendard" font-size="57" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<rect x="45" y="169" width="710" height="496" fill="#F7F2E3"/>
+<rect x="62.75" y="186.856" width="674.5" height="431.52" fill="#A6BC86"/>
+<path d="M62.75 618.376L385.8 402.12L449.7 402.12L737.25 618.376Z" fill="#E5E1D3" stroke="none" stroke-width="1"/>
+<path d="M62.75 268.2L222.5 302.92L222.5 506.28000000000003L62.75 575.72Z" fill="#303B33" stroke="none" stroke-width="1"/>
+<path d="M222.5 302.92L371.6 357.48L371.6 441.8L222.5 506.28000000000003Z" fill="#3D6748" stroke="none" stroke-width="1"/>
+<path d="M737.25 288.03999999999996L478.09999999999997 357.48L478.09999999999997 451.71999999999997L737.25 595.56Z" fill="#536354" stroke="none" stroke-width="1"/>
+<path d="M62.75 382.28L222.5 392.20000000000005L307.7 407.08L307.7 431.88L208.3 417L62.75 431.88Z" fill="#E5E1D3" stroke="none" stroke-width="1"/>
+<path d="M737.25 372.36L563.3 387.24L485.2 412.03999999999996L485.2 431.88L627.1999999999999 421.96000000000004L737.25 436.84000000000003Z" fill="#F7F2E3" stroke="none" stroke-width="1"/>
+<rect x="110.32" y="451.71999999999997" width="42.6" height="77.872" fill="#B9BDA8"/>
+<rect x="591.7" y="446.76000000000005" width="53.25" height="64.48" fill="#303B33"/>
+<rect x="662.7" y="476.52" width="33.37" height="71.42399999999999" fill="#303B33"/>
+<rect x="375.15000000000003" y="355" width="101.52999999999999" height="26.784" fill="#303B33"/>
+<rect x="380.83" y="381.784" width="10.65" height="29.264" fill="#303B33"/>
+<rect x="461.06" y="381.784" width="10.65" height="32.24" fill="#303B33"/>
+<text x="424.85" y="374.344" fill="#F7F2E3" font-family="Pretendard" font-size="15.62" font-weight="800" text-anchor="middle">시장 입구</text>
+<path d="M321.90000000000003 617.384L410.65000000000003 455.192L417.75 455.192L350.3 617.384Z" fill="#B9BDA8" stroke="none" stroke-width="1"/>
+<rect x="62" y="653" width="298.2" height="2" fill="#B9BDA8"/>
+<path d="M804 216h286l20 -28h114v436h-420Z" fill="#E5E1D3" stroke="#B9BDA8" stroke-width="2"/>
+<text x="1168" y="210" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">거 01</text>
+<text x="831" y="290" fill="#303B33" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">시장 입구를 지나는 길</text>
+<rect x="828" y="322" width="359" height="2" fill="#B9BDA8"/>
+<text x="830" y="372" fill="#3D6748" font-family="Pretendard" font-size="23" font-weight="800" text-anchor="start">촬영 시기</text>
+<text x="830" y="411" fill="#415046" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">연도 미상, 겨울 추정</text>
+<text x="830" y="474" fill="#3D6748" font-family="Pretendard" font-size="23" font-weight="800" text-anchor="start">판독 단서</text>
+<text x="830" y="515" fill="#415046" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">사진 뒤에 시장 입구 메모</text>
+<text x="830" y="574" fill="#303B33" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">위치 확인 · 날짜 보류</text>
+</svg>

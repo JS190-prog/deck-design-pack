@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="fine-ties-master" data-pptx-master-name="가는 이음" data-pptx-layout="08_closing" data-pptx-layout-name="빈 마디 끝장">
+<rect width="1280" height="720" fill="#F6F3EE" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<circle cx="640" cy="360" r="301" fill="#A2441F"/>
+<circle cx="640" cy="360" r="299" fill="#F6F3EE"/>
+<text x="640" y="420" fill="#4E4640" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="middle">운영 간사와 회계 보조를 찾습니다.</text>
+<text x="640" y="466" fill="#6C635B" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="middle">신청 · 주민센터 2층 · 1월 10일까지</text>
+<circle cx="900" cy="510" r="17.5" fill="#A2441F"/>
+<circle cx="900" cy="510" r="14.5" fill="#F6F3EE"/>
+<text x="930" y="518" fill="#A2441F" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">운영 간사</text>
+<circle cx="380" cy="510" r="17.5" fill="#A2441F"/>
+<circle cx="380" cy="510" r="14.5" fill="#F6F3EE"/>
+<text x="350" y="518" fill="#A2441F" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="end">회계 보조</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="376 302 618 62"><text data-pptx-placeholder-carrier="true" x="376" y="350" fill="#2A2420" font-family="Pretendard" font-size="48" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

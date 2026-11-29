@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="index-drawer-master" data-pptx-master-name="색인 서랍" data-pptx-layout="06_register" data-pptx-layout-name="결손 메모와 재확인 경로">
+<rect width="1280" height="720" fill="#F7F2E3" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="55" y="62" fill="#3D6748" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">색인 서랍   /   결손 확인</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="55 78 518 88"><text data-pptx-placeholder-carrier="true" x="54" y="145" fill="#303B33" font-family="Pretendard" font-size="56" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<rect x="54" y="244" width="321" height="250" fill="#F7F2E3"/>
+<rect x="62.025" y="253" width="304.95" height="217.5" fill="#A6BC86"/>
+<path d="M62.025 470.5L208.07999999999998 361.5L236.96999999999997 361.5L366.97499999999997 470.5Z" fill="#E5E1D3" stroke="none" stroke-width="1"/>
+<path d="M62.025 294L134.25 311.5L134.25 414L62.025 449Z" fill="#303B33" stroke="none" stroke-width="1"/>
+<path d="M134.25 311.5L201.66 339L201.66 381.5L134.25 414Z" fill="#3D6748" stroke="none" stroke-width="1"/>
+<path d="M366.97499999999997 304L249.81 339L249.81 386.5L366.97499999999997 459Z" fill="#536354" stroke="none" stroke-width="1"/>
+<path d="M62.025 351.5L134.25 356.5L172.76999999999998 364L172.76999999999998 376.5L127.83 369L62.025 376.5Z" fill="#E5E1D3" stroke="none" stroke-width="1"/>
+<path d="M366.97499999999997 346.5L288.33 354L253.02 366.5L253.02 376.5L317.21999999999997 371.5L366.97499999999997 379Z" fill="#F7F2E3" stroke="none" stroke-width="1"/>
+<rect x="83.532" y="386.5" width="19.259999999999998" height="39.25" fill="#B9BDA8"/>
+<rect x="301.17" y="384" width="24.075" height="32.5" fill="#303B33"/>
+<rect x="333.27" y="399" width="15.087" height="36" fill="#303B33"/>
+<rect x="203.26500000000001" y="337.75" width="45.903" height="13.5" fill="#303B33"/>
+<rect x="205.833" y="351.25" width="4.8149999999999995" height="14.75" fill="#303B33"/>
+<rect x="242.106" y="351.25" width="4.8149999999999995" height="16.25" fill="#303B33"/>
+<text x="225.735" y="347.5" fill="#F7F2E3" font-family="Pretendard" font-size="7.061999999999999" font-weight="800" text-anchor="middle">시장 입구</text>
+<path d="M179.19 470L219.315 388.25L222.525 388.25L192.03 470Z" fill="#B9BDA8" stroke="none" stroke-width="1"/>
+<rect x="71" y="482" width="134.82" height="2" fill="#B9BDA8"/>
+<path d="M375 351H521V231H714M521 351V482H714" fill="none" stroke="#3D6748" stroke-width="4"/>
+<circle cx="521" cy="351" r="9" fill="#3D6748"/>
+<path d="M714 207h372l20 -28h114v181h-506Z" fill="#E5E1D3" stroke="#B9BDA8" stroke-width="2"/>
+<text x="1164" y="201" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">현장</text>
+<path d="M714 461h372l20 -28h114v177h-506Z" fill="#E5E1D3" stroke="#B9BDA8" stroke-width="2"/>
+<text x="1164" y="455" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">문답</text>
+<text x="740" y="263" fill="#303B33" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">가게 위치 먼저 확인</text>
+<text x="740" y="307" fill="#415046" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">간판 문구를 당시 지도와 대조</text>
+<text x="740" y="516" fill="#303B33" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">기증자에게 촬영 시점 문의</text>
+<text x="740" y="560" fill="#415046" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">계절과 행사 이름을 함께 질문</text>
+<text x="54" y="560" fill="#303B33" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">거 01–014 · 날짜 미확정</text>
+</svg>

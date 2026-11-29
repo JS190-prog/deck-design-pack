@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="long-course-master" data-pptx-master-name="긴 항로" data-pptx-layout="01_cover" data-pptx-layout-name="대각 항로 표지">
+<rect width="1280" height="720" fill="#0E1A30" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="76" y="110" fill="#E9B65C" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">바다빛 수산물류협동조합 · 2027–2031 중기 전략</text>
+<text x="76" y="330" fill="#D2DBE8" font-family="Pretendard" font-size="28" font-weight="700" text-anchor="start">네 사업의 자리와 1,020억 원의 배분</text>
+<path d="M72 600L1208 180" fill="none" stroke="#E9B65C" stroke-width="2"/>
+<circle cx="72" cy="600" r="8" fill="#E9B65C"/>
+<text x="88" y="640" fill="#9FB0C8" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">2027</text>
+<circle cx="356" cy="495" r="8" fill="#E9B65C"/>
+<text x="372" y="535" fill="#9FB0C8" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">2028</text>
+<circle cx="640" cy="390" r="8" fill="#E9B65C"/>
+<text x="656" y="430" fill="#9FB0C8" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">2029</text>
+<circle cx="924" cy="285" r="8" fill="#E9B65C"/>
+<text x="940" y="325" fill="#9FB0C8" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">2030</text>
+<circle cx="1208" cy="180" r="13" fill="#E9B65C"/>
+<text x="1190" y="154" fill="#E9B65C" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="end">2031</text>
+<text x="76" y="680" fill="#9FB0C8" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">이사회 보고 · 2026년 12월</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 154 792 125"><text data-pptx-placeholder-carrier="true" x="72" y="250" fill="#F3F5F9" font-family="Pretendard" font-size="96" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="jump-pattern-master" data-pptx-master-name="튀는 무늬" data-pptx-layout="08_closing" data-pptx-layout-name="자기 리듬 만드는 끝장">
+<rect width="1280" height="720" fill="#FFF3FB" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="65 139 732 125"><text data-pptx-placeholder-carrier="true" x="65" y="235" fill="#331D44" font-family="Pretendard" font-size="96" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="69" y="105" fill="#8C205F" font-family="Pretendard" font-size="25" font-weight="900" text-anchor="start">내 박자 바꾸기</text>
+<text x="69" y="299" fill="#533A64" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">둘째와 셋째 박을 바꿔 옆 모둠에게 들려줍니다.</text>
+<path d="M0 526L223 445L496 554L788 443L1048 559L1280 469" fill="none" stroke="#FFC145" stroke-width="62"/>
+<circle cx="223" cy="445" r="62.1" fill="#8C205F"/>
+<path d="M429.85 608l66.15 -114.75000000000001 66.15 114.75000000000001Z" fill="#FFC145" stroke="#331D44" stroke-width="5.4"/>
+<rect x="731.3" y="430.85" width="113.4" height="24.3" fill="#331D44"/>
+<circle cx="1048" cy="559" r="62.1" fill="#8C205F"/>
+</svg>

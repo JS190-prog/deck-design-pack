@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="day-journey-master" data-pptx-master-name="하루 여정" data-pptx-layout="05_record" data-pptx-layout-name="서비스 뒷면 띠">
+<rect width="1280" height="720" fill="#F7F7FC" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="170" width="1136" height="120" fill="#E5E0F6"/>
+<text x="92" y="238" fill="#232035" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">이용자</text>
+<rect x="260" y="190" width="220" height="80" fill="#F7F7FC"/>
+<text x="276" y="238" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">알림 문자 열기</text>
+<rect x="500" y="190" width="220" height="80" fill="#F7F7FC"/>
+<text x="516" y="238" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">날짜 고르기</text>
+<rect x="740" y="190" width="220" height="80" fill="#F7F7FC"/>
+<text x="756" y="238" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">문진표 작성</text>
+<rect x="980" y="190" width="220" height="80" fill="#F7F7FC"/>
+<text x="996" y="238" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">방문 접수</text>
+<rect x="72" y="300" width="1136" height="120" fill="#D9EFE5"/>
+<text x="92" y="368" fill="#232035" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">화면</text>
+<rect x="260" y="320" width="220" height="80" fill="#F7F7FC"/>
+<text x="276" y="368" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">예약 링크</text>
+<rect x="500" y="320" width="220" height="80" fill="#F7F7FC"/>
+<text x="516" y="368" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">빈 시간 표시</text>
+<rect x="740" y="320" width="220" height="80" fill="#F7F7FC"/>
+<text x="756" y="368" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">문진 저장</text>
+<rect x="980" y="320" width="220" height="80" fill="#F7F7FC"/>
+<text x="996" y="368" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">QR 확인</text>
+<rect x="72" y="430" width="1136" height="120" fill="#FADFD2"/>
+<text x="92" y="498" fill="#232035" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">보건소 직원</text>
+<rect x="260" y="450" width="220" height="80" fill="#F7F7FC"/>
+<text x="276" y="498" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">대상자 명단 발송</text>
+<rect x="500" y="450" width="220" height="80" fill="#F7F7FC"/>
+<text x="516" y="498" fill="#B23E2A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">백신 수량 반영</text>
+<rect x="740" y="450" width="220" height="80" fill="#F7F7FC"/>
+<text x="756" y="498" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">문진 검토</text>
+<rect x="980" y="450" width="220" height="80" fill="#F7F7FC"/>
+<text x="996" y="498" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">접종 기록</text>
+<path d="M370 270V320M370 400V450" fill="none" stroke="#7A3B95" stroke-width="3"/>
+<path d="M610 270V320M610 400V450" fill="none" stroke="#7A3B95" stroke-width="3"/>
+<path d="M850 270V320M850 400V450" fill="none" stroke="#7A3B95" stroke-width="3"/>
+<path d="M1090 270V320M1090 400V450" fill="none" stroke="#7A3B95" stroke-width="3"/>
+<text x="72" y="620" fill="#B23E2A" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">백신 수량이 하루 두 번만 반영되어 빈 시간이 늦게 보입니다.</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 80 643 65"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#232035" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

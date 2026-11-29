@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="kiln-mark-master" data-pptx-master-name="가마 자국" data-pptx-layout="04_figure" data-pptx-layout-name="말리기부터 측정까지">
+<rect width="1280" height="720" fill="#2F1C20" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<path d="M85 370l207 -38 39 30 -207 38Z" fill="#774336" stroke="none" stroke-width="0"/>
+<path d="M85 370l39 30 207 -38v30l-207 38 -39 -30Z" fill="#AB6957" stroke="none" stroke-width="0"/>
+<text x="85" y="282" fill="#F99972" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">01</text>
+<text x="159" y="280" fill="#FFEFE0" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">재단</text>
+<text x="158" y="322" fill="#F4D0BB" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">100 mm</text>
+<path d="M367 432l207 -38 39 30 -207 38Z" fill="#774336" stroke="none" stroke-width="0"/>
+<path d="M367 432l39 30 207 -38v30l-207 38 -39 -30Z" fill="#AB6957" stroke="none" stroke-width="0"/>
+<text x="367" y="344" fill="#F99972" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">02</text>
+<text x="441" y="342" fill="#FFEFE0" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">건조</text>
+<text x="440" y="384" fill="#F4D0BB" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">24시간</text>
+<path d="M650 494l207 -38 39 30 -207 38Z" fill="#774336" stroke="none" stroke-width="0"/>
+<path d="M650 494l39 30 207 -38v30l-207 38 -39 -30Z" fill="#AB6957" stroke="none" stroke-width="0"/>
+<text x="650" y="406" fill="#F99972" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">03</text>
+<text x="724" y="404" fill="#FFEFE0" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">소성</text>
+<text x="723" y="446" fill="#F4D0BB" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">30분 유지</text>
+<path d="M934 556l207 -38 39 30 -207 38Z" fill="#774336" stroke="none" stroke-width="0"/>
+<path d="M934 556l39 30 207 -38v30l-207 38 -39 -30Z" fill="#AB6957" stroke="none" stroke-width="0"/>
+<text x="934" y="468" fill="#F99972" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">04</text>
+<text x="1008" y="466" fill="#FFEFE0" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">침수</text>
+<text x="1007" y="508" fill="#F4D0BB" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">2시간</text>
+<path d="M94 642H1182" fill="none" stroke="#F99972" stroke-width="3"/>
+<text x="94" y="684" fill="#F4D0BB" font-family="Pretendard" font-size="23" font-weight="700" text-anchor="start">건조 무게와 침수 후 무게를 같은 저울로 기록합니다.</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 74 499 68"><text data-pptx-placeholder-carrier="true" x="72" y="128" fill="#FFEFE0" font-family="Pretendard" font-size="54" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

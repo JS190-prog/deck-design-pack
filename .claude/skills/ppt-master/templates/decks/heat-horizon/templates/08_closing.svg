@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="heat-horizon-master" data-pptx-master-name="열의 지평선" data-pptx-layout="08_closing" data-pptx-layout-name="다음 현장으로 넘어가는 끝장">
+<rect width="1280" height="720" fill="#1E1645" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<defs><linearGradient id="heat" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#1E1645"/><stop offset="57%" stop-color="#5A2048"/><stop offset="100%" stop-color="#863328"/></linearGradient><linearGradient id="range" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#C14773"/><stop offset="57%" stop-color="#F58D53"/><stop offset="100%" stop-color="#FFD578"/></linearGradient></defs><rect id="slide-background" x="0" y="0" width="1280" height="720" fill="url(#heat)"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="69 196 718 150"><text data-pptx-placeholder-carrier="true" x="69" y="311" fill="#FFF5EC" font-family="Pretendard" font-size="115" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="72" y="147" fill="#FFD578" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">다음 설치 전 마지막 조건</text>
+<text x="73" y="392" fill="#FFF5EC" font-family="Pretendard" font-size="32" font-weight="700" text-anchor="start">새 정비자와 배수열 교환기를 함께 세척합니다.</text>
+<path d="M0 646L414 589L1280 534V720H0Z" fill="url(#range)" stroke="none" stroke-width="0"/>
+<text x="75" y="508" fill="#FFF5EC" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">준비가 끝나면 두 번째 장비를 연결합니다.</text>
+</svg>

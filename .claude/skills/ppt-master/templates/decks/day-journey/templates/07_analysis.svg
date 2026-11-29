@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="day-journey-master" data-pptx-master-name="하루 여정" data-pptx-layout="07_analysis" data-pptx-layout-name="고칠 순서표">
+<rect width="1280" height="720" fill="#F7F7FC" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="table-72-170" data-pptx-native="table" data-pptx-fallback-sha256="636ea5aefefbe17785dff143cba2f216fc5f60bda416d7d531ddeec5e72c7736"><metadata data-pptx-native="table">{"x":72,"y":170,"width":1136,"height":340,"strict_grid":true,"column_widths":[1.6,0.9,0.9,1.6],"columns":[{"text":"불편","fill":"#EEEDF6","color":"#232035","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"이탈 (명)","fill":"#EEEDF6","color":"#232035","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"민원 (건)","fill":"#EEEDF6","color":"#232035","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"고칠 방법","fill":"#EEEDF6","color":"#232035","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"빈 시간이 늦게 보임","fill":"#F7F7FC","color":"#232035","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"112","fill":"#7A3B95","color":"#F7F7FC","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"34","fill":"#F7F7FC","color":"#232035","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"수량을 바로 반영","fill":"#F7F7FC","color":"#232035","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"문진표가 길다","fill":"#EEEDF6","color":"#232035","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"46","fill":"#EEEDF6","color":"#232035","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"19","fill":"#EEEDF6","color":"#232035","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"항목 23개를 12개로","fill":"#EEEDF6","color":"#232035","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"최종 확인이 어렵다","fill":"#F7F7FC","color":"#232035","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"40","fill":"#F7F7FC","color":"#232035","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"12","fill":"#F7F7FC","color":"#232035","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"확인 버튼 하나로","fill":"#F7F7FC","color":"#232035","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"예약 화면 메뉴가 많다","fill":"#EEEDF6","color":"#232035","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"38","fill":"#EEEDF6","color":"#232035","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"8","fill":"#EEEDF6","color":"#232035","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"첫 화면 메뉴 6개를 3개로","fill":"#EEEDF6","color":"#232035","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#CFCBDD","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="72" y="170" width="363.52000000000004" height="68" fill="#EEEDF6" />
+<path d="M72 170h363.52000000000004" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="90" y="213" fill="#232035" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">불편</text>
+<rect x="435.52000000000004" y="170" width="204.48" height="68" fill="#EEEDF6" />
+<path d="M435.52000000000004 170h204.48" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="622" y="213" fill="#232035" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">이탈 (명)</text>
+<rect x="640" y="170" width="204.48" height="68" fill="#EEEDF6" />
+<path d="M640 170h204.48" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="826.48" y="213" fill="#232035" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">민원 (건)</text>
+<rect x="844.48" y="170" width="363.52000000000004" height="68" fill="#EEEDF6" />
+<path d="M844.48 170h363.52000000000004" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="862.48" y="213" fill="#232035" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">고칠 방법</text>
+<rect x="72" y="238" width="363.52000000000004" height="68" fill="#F7F7FC" />
+<path d="M72 238h363.52000000000004" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="90" y="281" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">빈 시간이 늦게 보임</text>
+<rect x="435.52000000000004" y="238" width="204.48" height="68" fill="#7A3B95" />
+<path d="M435.52000000000004 238h204.48" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="622" y="281" fill="#F7F7FC" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">112</text>
+<rect x="640" y="238" width="204.48" height="68" fill="#F7F7FC" />
+<path d="M640 238h204.48" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="826.48" y="281" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">34</text>
+<rect x="844.48" y="238" width="363.52000000000004" height="68" fill="#F7F7FC" />
+<path d="M844.48 238h363.52000000000004" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="862.48" y="281" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">수량을 바로 반영</text>
+<rect x="72" y="306" width="363.52000000000004" height="68" fill="#EEEDF6" />
+<path d="M72 306h363.52000000000004" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="90" y="349" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">문진표가 길다</text>
+<rect x="435.52000000000004" y="306" width="204.48" height="68" fill="#EEEDF6" />
+<path d="M435.52000000000004 306h204.48" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="622" y="349" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">46</text>
+<rect x="640" y="306" width="204.48" height="68" fill="#EEEDF6" />
+<path d="M640 306h204.48" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="826.48" y="349" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">19</text>
+<rect x="844.48" y="306" width="363.52000000000004" height="68" fill="#EEEDF6" />
+<path d="M844.48 306h363.52000000000004" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="862.48" y="349" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">항목 23개를 12개로</text>
+<rect x="72" y="374" width="363.52000000000004" height="68" fill="#F7F7FC" />
+<path d="M72 374h363.52000000000004" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="90" y="417" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">최종 확인이 어렵다</text>
+<rect x="435.52000000000004" y="374" width="204.48" height="68" fill="#F7F7FC" />
+<path d="M435.52000000000004 374h204.48" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="622" y="417" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">40</text>
+<rect x="640" y="374" width="204.48" height="68" fill="#F7F7FC" />
+<path d="M640 374h204.48" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="826.48" y="417" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">12</text>
+<rect x="844.48" y="374" width="363.52000000000004" height="68" fill="#F7F7FC" />
+<path d="M844.48 374h363.52000000000004" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="862.48" y="417" fill="#232035" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">확인 버튼 하나로</text>
+<rect x="72" y="442" width="363.52000000000004" height="68" fill="#EEEDF6" />
+<path d="M72 442h363.52000000000004" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="90" y="485" fill="#232035" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">예약 화면 메뉴가 많다</text>
+<rect x="435.52000000000004" y="442" width="204.48" height="68" fill="#EEEDF6" />
+<path d="M435.52000000000004 442h204.48" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="622" y="485" fill="#232035" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">38</text>
+<rect x="640" y="442" width="204.48" height="68" fill="#EEEDF6" />
+<path d="M640 442h204.48" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="826.48" y="485" fill="#232035" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">8</text>
+<rect x="844.48" y="442" width="363.52000000000004" height="68" fill="#EEEDF6" />
+<path d="M844.48 442h363.52000000000004" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="862.48" y="485" fill="#232035" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">첫 화면 메뉴 6개를 3개로</text>
+</g><rect x="72" y="540" width="280" height="14" fill="#E5E0F6" />
+<rect x="356" y="540" width="280" height="14" fill="#D9EFE5" />
+<rect x="640" y="540" width="280" height="14" fill="#FADFD2" />
+<rect x="924" y="540" width="280" height="14" fill="#D8E7F7" />
+<text x="72" y="600" fill="#47435C" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">1순위부터 차례로 2027년 1분기 안에 고칩니다.</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 80 281 65"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#232035" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

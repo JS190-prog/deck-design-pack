@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="pencil-field-master" data-pptx-master-name="연필 자국" data-pptx-layout="01_cover" data-pptx-layout-name="노트 표지와 큰 접힌 보">
+<rect width="1280" height="720" fill="#FAF5DF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="60" y="68" fill="#6B580A" font-family="Pretendard" font-size="25" font-weight="900" text-anchor="start">생활과학 실습 노트</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="55 80 824 120"><text data-pptx-placeholder-carrier="true" x="54" y="187" fill="#292C1B" font-family="Pretendard" font-size="100" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M56 209Q287 215 596 211M62 215Q329 223 594 215" fill="none" stroke="#6B580A" stroke-width="4"/>
+<path d="M122 463l43 -2 -7 90 -57 0 21 -88M1049 463l47 0 15 90 -70 0 8 -90" fill="none" stroke="#292C1B" stroke-width="3"/>
+<path d="M111 547l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M123 547l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M135 547l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M147 547l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1047 547l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1059 547l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1071 547l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1083 547l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M110 460L172 350 253 462 335 353 413 462 495 351 571 461 654 352 730 460 812 351 892 460 974 355 1056 460 1119 355" fill="none" stroke="#292C1B" stroke-width="7"/>
+<path d="M118 461L174 362 256 469 337 360 415 468 496 359 574 469 655 362 730 465 813 362 894 469 975 362 1060 469 1125 360" fill="none" stroke="#6B580A" stroke-width="2"/>
+<path d="M1025 305Q964.5 278 904 388m-17 -3l17 3 -8 15" fill="none" stroke="#6B580A" stroke-width="3"/>
+<text x="935" y="290" fill="#3F4430" font-family="Pretendard" font-size="27" font-weight="800" text-anchor="start">접힌 종이 한 장</text>
+<text x="63" y="646" fill="#3F4430" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">평판, 세 번 접기, 지그재그의 하중을 비교합니다.</text>
+</svg>

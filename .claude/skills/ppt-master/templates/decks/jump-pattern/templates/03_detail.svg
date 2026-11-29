@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="jump-pattern-master" data-pptx-master-name="튀는 무늬" data-pptx-layout="03_detail" data-pptx-layout-name="비워 둔 두 번째 박">
+<rect width="1280" height="720" fill="#FFF3FB" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="63 47 546 77"><text data-pptx-placeholder-carrier="true" x="63" y="106" fill="#331D44" font-family="Pretendard" font-size="59" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M0 284H213L348 366H496L627 448H798L927 530H1280" fill="none" stroke="#FFC145" stroke-width="52"/>
+<circle cx="115" cy="284" r="48.300000000000004" fill="#8C205F"/>
+<text x="77" y="230" fill="#331D44" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">1</text>
+<rect x="376.9" y="356.55" width="88.2" height="18.900000000000002" fill="#331D44"/>
+<text x="383" y="312" fill="#331D44" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">2</text>
+<path d="M660.55 490l51.45 -89.25 51.45 89.25Z" fill="#FFC145" stroke="#331D44" stroke-width="4.2"/>
+<text x="674" y="394" fill="#331D44" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">3</text>
+<circle cx="1069" cy="530" r="48.300000000000004" fill="#8C205F"/>
+<text x="1031" y="476" fill="#331D44" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">4</text>
+<text x="61" y="659" fill="#533A64" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">손뼉, 쉼, 발구름, 손뼉을 네 번 반복합니다.</text>
+</svg>

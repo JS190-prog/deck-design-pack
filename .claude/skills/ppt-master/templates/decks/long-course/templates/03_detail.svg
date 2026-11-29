@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="long-course-master" data-pptx-master-name="긴 항로" data-pptx-layout="03_detail" data-pptx-layout-name="사업 위치 거품판">
+<rect width="1280" height="720" fill="#0E1A30" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<path d="M150 170V620H830" fill="none" stroke="#3B4F70" stroke-width="2"/>
+<path d="M490.05 170V620M150 395H830" fill="none" stroke="#3B4F70" stroke-width="1"/>
+<text x="150" y="648" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">-5%</text>
+<text x="263.35" y="648" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">0%</text>
+<text x="376.70000000000005" y="648" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">5%</text>
+<text x="490.05" y="648" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">10%</text>
+<text x="603.4000000000001" y="648" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">15%</text>
+<text x="716.75" y="648" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">20%</text>
+<text x="830.1" y="648" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">25%</text>
+<text x="136" y="627" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">0%</text>
+<text x="136" y="514.5" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">5%</text>
+<text x="136" y="402" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">10%</text>
+<text x="136" y="289.5" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">15%</text>
+<text x="136" y="177" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">20%</text>
+<text x="490" y="690" fill="#9FB0C8" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="middle">연평균 매출 성장률 →</text>
+<text x="150" y="160" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">↑ 영업이익률</text>
+<circle cx="354.03000000000003" cy="305" r="45.086583370222236" fill="#7CC3D6"/>
+<text x="409.11658337022226" y="313" fill="#F3F5F9" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">냉장 창고</text>
+<circle cx="739.4200000000001" cy="552.5" r="35.473934092513616" fill="#E9B65C"/>
+<text x="691.9460659074864" y="560.5" fill="#F3F5F9" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="end">새벽 배송</text>
+<circle cx="467.38" cy="440" r="38.734997095649824" fill="#7CC3D6"/>
+<text x="516.1149970956499" y="448" fill="#F3F5F9" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">가공 공장</text>
+<circle cx="603.4000000000001" cy="350" r="20.871032557111306" fill="#7CC3D6"/>
+<text x="634.2710325571114" y="358" fill="#F3F5F9" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">수출 중개</text>
+<path d="M739.4200000000001 552.5L671.4100000000001 417.5" fill="none" stroke="#E9B65C" stroke-width="3"/>
+<circle cx="671.4100000000001" cy="417.5" r="7" fill="#E9B65C"/>
+<text x="685.4100000000001" y="409.5" fill="#E9B65C" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="start">2031 목표</text>
+<text x="870" y="230" fill="#F3F5F9" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">원 크기 = 2026 매출</text>
+<text x="870" y="290" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">냉장 창고 · 420억 · 14%</text>
+<text x="870" y="330" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">새벽 배송 · 260억 · 3%</text>
+<text x="870" y="370" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">가공 공장 · 310억 · 8%</text>
+<text x="870" y="410" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">수출 중개 · 90억 · 12%</text>
+<text x="870" y="500" fill="#E9B65C" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">2031 목표</text>
+<text x="870" y="540" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">새벽 배송 이익률 9%</text>
+<text x="870" y="576" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">성장률 18% 유지</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 74 851 60"><text data-pptx-placeholder-carrier="true" x="72" y="120" fill="#F3F5F9" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

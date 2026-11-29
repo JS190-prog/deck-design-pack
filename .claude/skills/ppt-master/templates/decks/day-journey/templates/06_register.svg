@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="day-journey-master" data-pptx-master-name="하루 여정" data-pptx-layout="06_register" data-pptx-layout-name="이탈 막대">
+<rect width="1280" height="720" fill="#F7F7FC" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="chart-72-166" data-pptx-native="chart" data-pptx-fallback-sha256="6a36edfb55c8236f1f33871937b03cf80e978f12e78fb6b8af0982b78dde4bbf"><metadata data-pptx-native="chart">{"x":72,"y":166,"width":800,"height":490,"type":"column","categories":["예약 화면","시간 선택","문진표","최종 확인"],"series":[{"name":"단계별 이탈 (명)","values":[38,112,46,40]}],"style":{"font_family":"Pretendard","color":"#232035","background_color":"#EEEDF6","colors":["#7A3B95"]},"axes":{"value":{"minimum":0,"maximum":120,"major_unit":30}},"show_legend":true,"legend_position":"top","data_labels":{"show_value":true,"font_family":"Pretendard","color":"#232035"}}</metadata><rect x="72" y="166" width="800" height="490" fill="#EEEDF6" />
+<path d="M134 598h701" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="122" y="604" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M134 501.75h701" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="122" y="507.75" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">30</text>
+<path d="M134 405.5h701" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="122" y="411.5" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">60</text>
+<path d="M134 309.25h701" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="122" y="315.25" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">90</text>
+<path d="M134 213h701" fill="none" stroke="#CFCBDD" stroke-width="1" />
+<text x="122" y="219" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">120</text>
+<text x="221.625" y="634" fill="#232035" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">예약 화면</text>
+<text x="396.875" y="634" fill="#232035" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">시간 선택</text>
+<text x="572.125" y="634" fill="#232035" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">문진표</text>
+<text x="747.375" y="634" fill="#232035" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">최종 확인</text>
+<rect x="182.625" y="476.0833333333333" width="78" height="121.91666666666669" fill="#7A3B95" />
+<text x="221.625" y="466.0833333333333" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">38</text>
+<rect x="357.875" y="238.66666666666666" width="78" height="359.33333333333337" fill="#7A3B95" />
+<text x="396.875" y="228.66666666666666" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">112</text>
+<rect x="533.125" y="450.4166666666667" width="78" height="147.58333333333331" fill="#7A3B95" />
+<text x="572.125" y="440.4166666666667" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">46</text>
+<rect x="708.375" y="469.6666666666667" width="78" height="128.33333333333331" fill="#7A3B95" />
+<text x="747.375" y="459.6666666666667" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">40</text>
+<rect x="154" y="187" width="25" height="5" fill="#7A3B95" />
+<text x="190" y="197" fill="#232035" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">단계별 이탈 (명)</text>
+</g><rect x="912" y="166" width="296" height="490" fill="#FADFD2" />
+<text x="936" y="300" fill="#B23E2A" font-family="Pretendard" font-size="96" font-weight="900" text-anchor="start">112명</text>
+<text x="938" y="350" fill="#232035" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">시간 선택에서 나감</text>
+<text x="938" y="390" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">전체 이탈 236명의 47%</text>
+<text x="938" y="560" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">빈 시간이 늦게 보임</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 80 874 65"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#232035" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

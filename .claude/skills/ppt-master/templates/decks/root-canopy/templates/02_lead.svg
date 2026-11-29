@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="root-canopy-master" data-pptx-master-name="뿌리와 그늘" data-pptx-layout="02_lead" data-pptx-layout-name="세 구획을 잇는 곡선 지도">
+<rect width="1280" height="720" fill="#F4F2D9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="59" y="60" fill="#34612D" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">동네 정원 조성안   /   구획</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="59 68 615 92"><text data-pptx-placeholder-carrier="true" x="56" y="138" fill="#243627" font-family="Pretendard" font-size="60" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M93 493Q69 336 185 248Q295 174 417 250Q451 341 385 421Q262 524 93 493Z" fill="#DFEDD0" stroke="none" stroke-width="1"/>
+<path d="M423 473Q434 294 563 242Q681 178 812 274Q837 374 742 458Q617 551 423 473Z" fill="#95B963" stroke="none" stroke-width="1"/>
+<path d="M775 514Q824 338 938 292Q1086 210 1184 333Q1230 462 1120 554Q976 632 775 514Z" fill="#DFEDD0" stroke="none" stroke-width="1"/>
+<path d="M64 583C186 485 219 391 350 383S518 501 641 474S843 367 989 392S1132 480 1210 540" fill="none" stroke="#34612D" stroke-width="6"/>
+<text x="198" y="327" fill="#243627" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">입구 그늘</text>
+<text x="198" y="368" fill="#243627" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">18㎡</text>
+<text x="556" y="325" fill="#243627" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">향기 화단</text>
+<text x="556" y="366" fill="#243627" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">26㎡</text>
+<text x="963" y="470" fill="#243627" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">빗물 화단</text>
+<text x="963" y="511" fill="#243627" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">34㎡</text>
+<text x="65" y="654" fill="#364B36" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">입구에서 돌고 나오는 길로 설계해 중앙 화단을 가로지르는 통행을 줄입니다.</text>
+</svg>

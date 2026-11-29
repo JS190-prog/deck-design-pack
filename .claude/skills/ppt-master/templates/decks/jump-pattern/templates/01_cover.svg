@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="jump-pattern-master" data-pptx-master-name="튀는 무늬" data-pptx-layout="01_cover" data-pptx-layout-name="리듬 포스터 표지">
+<rect width="1280" height="720" fill="#FFF3FB" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="61 122 880 133"><text data-pptx-placeholder-carrier="true" x="61" y="224" fill="#331D44" font-family="Pretendard" font-size="102" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="65" y="106" fill="#8C205F" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">방과 후 리듬 교실</text>
+<text x="65" y="294" fill="#533A64" font-family="Pretendard" font-size="29" font-weight="600" text-anchor="start">손뼉과 발구름으로 만드는 네 박자 합주</text>
+<path d="M0 580H135L315 420L532 575L753 410L1027 568L1279 421" fill="none" stroke="#FFC145" stroke-width="73"/>
+<circle cx="310" cy="418" r="69.92" fill="#8C205F"/>
+<path d="M474.3 617l63.7 -110.5 63.7 110.5Z" fill="#FFC145" stroke="#331D44" stroke-width="5.2"/>
+<rect x="703.6" y="397.2" width="100.8" height="21.599999999999998" fill="#331D44"/>
+<circle cx="1027" cy="568" r="69" fill="#8C205F"/>
+</svg>

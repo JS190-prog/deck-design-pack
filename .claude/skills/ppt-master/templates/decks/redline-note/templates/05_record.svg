@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="redline-note-master" data-pptx-master-name="고침 노트" data-pptx-layout="05_record" data-pptx-layout-name="근거 막대">
+<rect width="1280" height="720" fill="#F8F8F6" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="52" y="88" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">81</text>
+<text x="52" y="128" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">82</text>
+<text x="52" y="168" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">83</text>
+<text x="52" y="208" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">84</text>
+<text x="52" y="248" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">85</text>
+<text x="52" y="288" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">86</text>
+<text x="52" y="328" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">87</text>
+<text x="52" y="368" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">88</text>
+<text x="52" y="408" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">89</text>
+<text x="52" y="448" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">90</text>
+<text x="52" y="488" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">91</text>
+<text x="52" y="528" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">92</text>
+<text x="52" y="568" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">93</text>
+<text x="52" y="608" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">94</text>
+<text x="52" y="648" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">95</text>
+<g id="chart-96-166" data-pptx-native="chart" data-pptx-fallback-sha256="dd3133caf56c19c7b33a4b270f898166b784b72e41dc0fa106d914566e250976"><metadata data-pptx-native="chart">{"x":96,"y":166,"width":780,"height":490,"type":"column","categories":["7–9시","9–12시","12–15시","15–18시","18–21시","21–23시"],"series":[{"name":"연락 없는 빈 예약 (건)","values":[6,4,5,9,23,17]}],"style":{"font_family":"Pretendard","color":"#141414","background_color":"#ECECE8","colors":["#1F56C9"]},"axes":{"value":{"minimum":0,"maximum":24,"major_unit":6}},"show_legend":true,"legend_position":"top","data_labels":{"show_value":true,"font_family":"Pretendard","color":"#141414"}}</metadata><rect x="96" y="166" width="780" height="490" fill="#ECECE8" />
+<path d="M158 598h681" fill="none" stroke="#C9C9C4" stroke-width="1" />
+<text x="146" y="604" fill="#353535" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M158 501.75h681" fill="none" stroke="#C9C9C4" stroke-width="1" />
+<text x="146" y="507.75" fill="#353535" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">6</text>
+<path d="M158 405.5h681" fill="none" stroke="#C9C9C4" stroke-width="1" />
+<text x="146" y="411.5" fill="#353535" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">12</text>
+<path d="M158 309.25h681" fill="none" stroke="#C9C9C4" stroke-width="1" />
+<text x="146" y="315.25" fill="#353535" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">18</text>
+<path d="M158 213h681" fill="none" stroke="#C9C9C4" stroke-width="1" />
+<text x="146" y="219" fill="#353535" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">24</text>
+<text x="214.75" y="634" fill="#141414" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">7–9시</text>
+<text x="328.25" y="634" fill="#141414" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">9–12시</text>
+<text x="441.75" y="634" fill="#141414" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">12–15시</text>
+<text x="555.25" y="634" fill="#141414" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">15–18시</text>
+<text x="668.75" y="634" fill="#141414" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">18–21시</text>
+<text x="782.25" y="634" fill="#141414" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">21–23시</text>
+<rect x="175.75" y="501.75" width="78" height="96.25" fill="#1F56C9" />
+<text x="214.75" y="491.75" fill="#141414" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">6</text>
+<rect x="289.25" y="533.8333333333334" width="78" height="64.16666666666663" fill="#1F56C9" />
+<text x="328.25" y="523.8333333333334" fill="#141414" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">4</text>
+<rect x="402.75" y="517.7916666666666" width="78" height="80.20833333333337" fill="#1F56C9" />
+<text x="441.75" y="507.79166666666663" fill="#141414" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">5</text>
+<rect x="516.25" y="453.625" width="78" height="144.375" fill="#1F56C9" />
+<text x="555.25" y="443.625" fill="#141414" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">9</text>
+<rect x="629.75" y="229.04166666666666" width="78" height="368.95833333333337" fill="#1F56C9" />
+<text x="668.75" y="219.04166666666666" fill="#141414" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">23</text>
+<rect x="743.25" y="325.29166666666663" width="78" height="272.70833333333337" fill="#1F56C9" />
+<text x="782.25" y="315.29166666666663" fill="#141414" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">17</text>
+<rect x="178" y="187" width="25" height="5" fill="#1F56C9" />
+<text x="214" y="197" fill="#141414" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">연락 없는 빈 예약 (건)</text>
+</g><text x="920" y="300" fill="#B3261E" font-family="Pretendard" font-size="96" font-weight="900" text-anchor="start">64건</text>
+<text x="924" y="350" fill="#141414" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">석 달 동안 빈 예약</text>
+<text x="924" y="390" fill="#353535" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">9–11월 · 세탁기 6대</text>
+<text x="920" y="500" fill="#1F56C9" font-family="Pretendard" font-size="60" font-weight="900" text-anchor="start">63%</text>
+<text x="924" y="540" fill="#353535" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">18–23시 비중 (40/64)</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="96 80 693 65"><text data-pptx-placeholder-carrier="true" x="96" y="130" fill="#141414" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

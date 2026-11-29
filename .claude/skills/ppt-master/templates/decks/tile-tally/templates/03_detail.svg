@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="tile-tally-master" data-pptx-master-name="칸 셈판" data-pptx-layout="03_detail" data-pptx-layout-name="지점별 칸 줄">
+<rect width="1280" height="720" fill="#FFE14A" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="72" y="248" fill="#17150E" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">중앙관</text>
+<rect x="250" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="306" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="362" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="418" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="474" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="530" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="586" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="642" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="698" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="754" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="810" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="866" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="922" y="210" width="48" height="48" fill="#1F3FB0"/>
+<rect x="978" y="210" width="48" height="48" fill="#1F3FB0"/>
+<text x="1048" y="248" fill="#1F3FB0" font-family="Pretendard" font-size="30" font-weight="900" text-anchor="start">14.2만</text>
+<text x="72" y="352" fill="#17150E" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">강변관</text>
+<rect x="250" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="306" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="362" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="418" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="474" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="530" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="586" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="642" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="698" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="754" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="810" y="314" width="48" height="48" fill="#B0271A"/>
+<rect x="866" y="314" width="48" height="48" fill="#B0271A"/>
+<text x="936" y="352" fill="#B0271A" font-family="Pretendard" font-size="30" font-weight="900" text-anchor="start">11.6만</text>
+<text x="72" y="456" fill="#17150E" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">언덕관</text>
+<rect x="250" y="418" width="48" height="48" fill="#0D6340"/>
+<rect x="306" y="418" width="48" height="48" fill="#0D6340"/>
+<rect x="362" y="418" width="48" height="48" fill="#0D6340"/>
+<rect x="418" y="418" width="48" height="48" fill="#0D6340"/>
+<rect x="474" y="418" width="48" height="48" fill="#0D6340"/>
+<rect x="530" y="418" width="48" height="48" fill="#0D6340"/>
+<rect x="586" y="418" width="48" height="48" fill="#0D6340"/>
+<rect x="642" y="418" width="48" height="48" fill="#0D6340"/>
+<rect x="698" y="418" width="48" height="48" fill="#0D6340"/>
+<text x="768" y="456" fill="#0D6340" font-family="Pretendard" font-size="30" font-weight="900" text-anchor="start">8.9만</text>
+<text x="72" y="560" fill="#17150E" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">시장관</text>
+<rect x="250" y="522" width="48" height="48" fill="#17150E"/>
+<rect x="306" y="522" width="48" height="48" fill="#17150E"/>
+<rect x="362" y="522" width="48" height="48" fill="#17150E"/>
+<rect x="418" y="522" width="48" height="48" fill="#17150E"/>
+<rect x="474" y="522" width="48" height="48" fill="#17150E"/>
+<rect x="530" y="522" width="48" height="48" fill="#17150E"/>
+<text x="600" y="560" fill="#17150E" font-family="Pretendard" font-size="30" font-weight="900" text-anchor="start">6.4만</text>
+<path d="M250 640H1208" fill="none" stroke="#17150E" stroke-width="2"/>
+<text x="72" y="676" fill="#3A3524" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">한 칸 = 1만 권 · 소수점 아래 반올림</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 78 825 68"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#17150E" font-family="Pretendard" font-size="52" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

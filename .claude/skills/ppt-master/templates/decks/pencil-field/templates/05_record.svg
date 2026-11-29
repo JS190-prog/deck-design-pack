@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="pencil-field-master" data-pptx-master-name="연필 자국" data-pptx-layout="05_record" data-pptx-layout-name="결과 기록 표">
+<rect width="1280" height="720" fill="#FAF5DF" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="60" y="56" fill="#6B580A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">생활과학 실습   /   기록</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="57 74 452 82"><text data-pptx-placeholder-carrier="true" x="57" y="128" fill="#292C1B" font-family="Pretendard" font-size="51" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M123 172l-4 476M131 175l-5 474" fill="none" stroke="#C9C49E" stroke-width="3" />
+<g id="table-177-194" data-pptx-native="table" data-pptx-fallback-sha256="ce12d868188cc2529e70ebd0b4356dcbbffc98c3c514b90e60f89588a75cabbc"><metadata data-pptx-native="table">{"x":177,"y":194,"width":1039,"height":419,"strict_grid":true,"column_widths":[1.65,0.94,1.05,1],"columns":[{"text":"접는 법","fill":"#EDE7CB","color":"#292C1B","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"1회 (g)","fill":"#EDE7CB","color":"#292C1B","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"2회 (g)","fill":"#EDE7CB","color":"#292C1B","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"평균 (g)","fill":"#EDE7CB","color":"#292C1B","align":"r","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"평판","fill":"#FAF5DF","color":"#292C1B","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"14","fill":"#FAF5DF","color":"#292C1B","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"14","fill":"#FAF5DF","color":"#292C1B","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"14","fill":"#FAF5DF","color":"#292C1B","align":"r","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"세 번 접기","fill":"#EDE7CB","color":"#292C1B","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"44","fill":"#EDE7CB","color":"#292C1B","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"48","fill":"#EDE7CB","color":"#292C1B","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"46","fill":"#EDE7CB","color":"#292C1B","align":"r","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"지그재그","fill":"#FAF5DF","color":"#292C1B","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"76","fill":"#6B580A","color":"#FAF5DF","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"80","fill":"#6B580A","color":"#FAF5DF","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"78","fill":"#6B580A","color":"#FAF5DF","align":"r","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#C9C49E","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="177" y="194" width="369.4719827586207" height="104.75" fill="#EDE7CB" />
+<path d="M177 194h369.4719827586207" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="195" y="255.375" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">접는 법</text>
+<rect x="546.4719827586207" y="194" width="210.48706896551724" height="104.75" fill="#EDE7CB" />
+<path d="M546.4719827586207 194h210.48706896551724" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="738.9590517241379" y="255.375" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">1회 (g)</text>
+<rect x="756.9590517241379" y="194" width="235.11853448275863" height="104.75" fill="#EDE7CB" />
+<path d="M756.9590517241379 194h235.11853448275863" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="974.0775862068965" y="255.375" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">2회 (g)</text>
+<rect x="992.0775862068965" y="194" width="223.92241379310346" height="104.75" fill="#EDE7CB" />
+<path d="M992.0775862068965 194h223.92241379310346" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="1198" y="255.375" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">평균 (g)</text>
+<rect x="177" y="298.75" width="369.4719827586207" height="104.75" fill="#FAF5DF" />
+<path d="M177 298.75h369.4719827586207" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="195" y="360.125" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">평판</text>
+<rect x="546.4719827586207" y="298.75" width="210.48706896551724" height="104.75" fill="#FAF5DF" />
+<path d="M546.4719827586207 298.75h210.48706896551724" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="738.9590517241379" y="360.125" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">14</text>
+<rect x="756.9590517241379" y="298.75" width="235.11853448275863" height="104.75" fill="#FAF5DF" />
+<path d="M756.9590517241379 298.75h235.11853448275863" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="974.0775862068965" y="360.125" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">14</text>
+<rect x="992.0775862068965" y="298.75" width="223.92241379310346" height="104.75" fill="#FAF5DF" />
+<path d="M992.0775862068965 298.75h223.92241379310346" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="1198" y="360.125" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">14</text>
+<rect x="177" y="403.5" width="369.4719827586207" height="104.75" fill="#EDE7CB" />
+<path d="M177 403.5h369.4719827586207" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="195" y="464.875" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">세 번 접기</text>
+<rect x="546.4719827586207" y="403.5" width="210.48706896551724" height="104.75" fill="#EDE7CB" />
+<path d="M546.4719827586207 403.5h210.48706896551724" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="738.9590517241379" y="464.875" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">44</text>
+<rect x="756.9590517241379" y="403.5" width="235.11853448275863" height="104.75" fill="#EDE7CB" />
+<path d="M756.9590517241379 403.5h235.11853448275863" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="974.0775862068965" y="464.875" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">48</text>
+<rect x="992.0775862068965" y="403.5" width="223.92241379310346" height="104.75" fill="#EDE7CB" />
+<path d="M992.0775862068965 403.5h223.92241379310346" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="1198" y="464.875" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">46</text>
+<rect x="177" y="508.25" width="369.4719827586207" height="104.75" fill="#FAF5DF" />
+<path d="M177 508.25h369.4719827586207" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="195" y="569.625" fill="#292C1B" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">지그재그</text>
+<rect x="546.4719827586207" y="508.25" width="210.48706896551724" height="104.75" fill="#6B580A" />
+<path d="M546.4719827586207 508.25h210.48706896551724" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="738.9590517241379" y="569.625" fill="#FAF5DF" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">76</text>
+<rect x="756.9590517241379" y="508.25" width="235.11853448275863" height="104.75" fill="#6B580A" />
+<path d="M756.9590517241379 508.25h235.11853448275863" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="974.0775862068965" y="569.625" fill="#FAF5DF" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">80</text>
+<rect x="992.0775862068965" y="508.25" width="223.92241379310346" height="104.75" fill="#6B580A" />
+<path d="M992.0775862068965 508.25h223.92241379310346" fill="none" stroke="#C9C49E" stroke-width="1" />
+<text x="1198" y="569.625" fill="#FAF5DF" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">78</text>
+</g><text x="179" y="661" fill="#3F4430" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">접시 무게를 빼고 더한 하중만 비교합니다.</text>
+</svg>

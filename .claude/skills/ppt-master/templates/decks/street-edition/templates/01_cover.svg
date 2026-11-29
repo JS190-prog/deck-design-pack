@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="street-edition-master" data-pptx-master-name="골목판" data-pptx-layout="01_cover" data-pptx-layout-name="신문 1면">
+<rect width="1280" height="720" fill="#F7F0DB" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="54" y="59" fill="#884322" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">제01호   ·   토요일 현장판</text>
+<text x="1226" y="59" fill="#4C4033" font-family="Pretendard" font-size="21" font-weight="500" text-anchor="end">가상 취재 기록</text>
+
+<rect x="54" y="78" width="1172" height="2" fill="#884322"/>
+<text x="640" y="208" fill="#322920" font-family="Pretendard" font-size="130" font-weight="900" text-anchor="middle">골목판</text>
+<rect x="54" y="236" width="1172" height="8" fill="#884322"/>
+
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="53 257 801 110"><text data-pptx-placeholder-carrier="true" x="54" y="344" fill="#322920" font-family="Pretendard" font-size="81" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="1226" y="335" fill="#884322" font-family="Pretendard" font-size="43" font-weight="800" text-anchor="end">63건 수리</text>
+<rect x="54" y="378" width="1172" height="1" fill="#C4B08E"/>
+
+<path d="M418 400V652M817 400V652" fill="none" stroke="#C4B08E" stroke-width="2"/>
+
+<text x="54" y="433" fill="#884322" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">01  자전거</text>
+<text x="54" y="493" fill="#322920" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">브레이크부터 봤다</text>
+
+<text x="54" y="535" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">수리 21건. 타이어와 케이블은</text>
+<text x="54" y="568" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">접수대 옆에서 바로 교체했다.</text>
+
+<text x="450" y="433" fill="#884322" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">02  생활 소품</text>
+<text x="450" y="493" fill="#322920" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">바늘이 제일 바빴다</text>
+
+<text x="450" y="535" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">수리 27건. 가방 지퍼와 옷의</text>
+<text x="450" y="568" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">솔기를 고쳐 다시 돌려줬다.</text>
+
+<text x="849" y="433" fill="#884322" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">03  소형 가전</text>
+<text x="849" y="493" fill="#322920" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">전원부터 확인했다</text>
+
+<text x="849" y="535" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">수리 15건. 전원 점검 뒤</text>
+<text x="849" y="568" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">현장에서 작동을 확인했다.</text>
+
+<rect x="54" y="652" width="1172" height="2" fill="#884322"/>
+<text x="54" y="688" fill="#4C4033" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">수리 장터  /  개장과 첫 주 운영</text>
+</svg>

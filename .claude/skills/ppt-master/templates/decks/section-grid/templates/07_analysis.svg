@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="section-grid-master" data-pptx-master-name="단면 격자" data-pptx-layout="07_analysis" data-pptx-layout-name="수위 판독">
+<rect width="1280" height="720" fill="#132847" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#203D60"/>
+<path d="M39 38v644M79 38v644M119 38v644M159 38v644M199 38v644M239 38v644M279 38v644M319 38v644M359 38v644M399 38v644M439 38v644M479 38v644M519 38v644M559 38v644M599 38v644M639 38v644M679 38v644M719 38v644M759 38v644M799 38v644M839 38v644M879 38v644M919 38v644M959 38v644M999 38v644M1039 38v644M1079 38v644M1119 38v644M1159 38v644M1199 38v644M1239 38v644M39 38h1202M39 78h1202M39 118h1202M39 158h1202M39 198h1202M39 238h1202M39 278h1202M39 318h1202M39 358h1202M39 398h1202M39 438h1202M39 478h1202M39 518h1202M39 558h1202M39 598h1202M39 638h1202M39 678h1202" fill="none" stroke="#355679" stroke-width="1"/>
+<path d="M39 38h1202v644h-1202Z" fill="none" stroke="#4D93B2" stroke-width="2"/>
+
+<text x="67" y="87" fill="#73CFED" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">단면 격자     L–07   /   정원 공급 기준</text>
+
+<text x="60" y="409" fill="#73CFED" font-family="Pretendard" font-size="210" font-weight="900" text-anchor="start">180</text>
+<text x="491" y="404" fill="#F0F5FF" font-family="Pretendard" font-size="66" font-weight="900" text-anchor="start">L</text>
+
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="70 448 565 55"><text data-pptx-placeholder-carrier="true" x="70" y="490" fill="#F0F5FF" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+
+<path d="M737 197V603H1121V197M737 315H1121M737 452H1121M783 581H1076" fill="none" stroke="#73CFED" stroke-width="4"/>
+
+<text x="1104" y="298" fill="#F0F5FF" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="end">240 L  최대</text>
+<text x="1104" y="437" fill="#F0F5FF" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="end">180 L  사용 기준</text>
+<text x="1104" y="564" fill="#D7E4F4" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="end">출수구</text>
+
+<text x="70" y="625" fill="#D7E4F4" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">가상 시운전 값 · 03번 탱크 기준</text>
+</svg>

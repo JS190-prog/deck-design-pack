@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="street-edition-master" data-pptx-master-name="골목판" data-pptx-layout="05_record" data-pptx-layout-name="품목 시세표">
+<rect width="1280" height="720" fill="#F7F0DB" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="54" y="58" fill="#884322" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">골목판   /   품목별 마감</text>
+<rect x="54" y="78" width="1172" height="3" fill="#884322" />
+
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 98 1172 81"><text data-pptx-placeholder-carrier="true" x="54" y="165" fill="#322920" font-family="Pretendard" font-size="60" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+
+<g id="table-54-221" data-pptx-native="table" data-pptx-fallback-sha256="6f4b30cd4debdbf35b409bee3afd27ad41c32e645c17394da021da8713773737"><metadata data-pptx-native="table">{"x":54,"y":221,"width":1172,"height":345,"strict_grid":true,"column_widths":[340,170,170,170,322],"columns":[{"text":"품목","fill":"#EAE0C5","color":"#322920","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"접수","fill":"#EAE0C5","color":"#322920","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"완료","fill":"#EAE0C5","color":"#322920","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"대기","fill":"#EAE0C5","color":"#322920","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"대표 작업","fill":"#EAE0C5","color":"#322920","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"자전거","fill":"#F7F0DB","color":"#322920","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"24","fill":"#F7F0DB","color":"#322920","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"21","fill":"#F7F0DB","color":"#322920","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"3","fill":"#F7F0DB","color":"#322920","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"브레이크 정비","fill":"#F7F0DB","color":"#322920","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"생활 소품","fill":"#EAE0C5","color":"#322920","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"30","fill":"#EAE0C5","color":"#322920","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"27","fill":"#EAE0C5","color":"#322920","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"3","fill":"#EAE0C5","color":"#322920","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"가방 지퍼 교체","fill":"#EAE0C5","color":"#322920","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"소형 가전","fill":"#F7F0DB","color":"#322920","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"21","fill":"#F7F0DB","color":"#322920","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"15","fill":"#F7F0DB","color":"#322920","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"6","fill":"#F7F0DB","color":"#322920","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"전원 점검","fill":"#F7F0DB","color":"#322920","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"합계","fill":"#EAE0C5","color":"#322920","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"75","fill":"#EAE0C5","color":"#322920","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"63","fill":"#EAE0C5","color":"#322920","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"12","fill":"#EAE0C5","color":"#322920","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"단위 · 건","fill":"#EAE0C5","color":"#322920","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#C4B08E","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="54" y="221" width="340" height="69" fill="#EAE0C5" />
+<path d="M54 221h340" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="72" y="264.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">품목</text>
+<rect x="394" y="221" width="170" height="69" fill="#EAE0C5" />
+<path d="M394 221h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="546" y="264.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">접수</text>
+<rect x="564" y="221" width="170" height="69" fill="#EAE0C5" />
+<path d="M564 221h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="716" y="264.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">완료</text>
+<rect x="734" y="221" width="170" height="69" fill="#EAE0C5" />
+<path d="M734 221h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="886" y="264.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">대기</text>
+<rect x="904" y="221" width="322" height="69" fill="#EAE0C5" />
+<path d="M904 221h322" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="922" y="264.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">대표 작업</text>
+<rect x="54" y="290" width="340" height="69" fill="#F7F0DB" />
+<path d="M54 290h340" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="72" y="333.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">자전거</text>
+<rect x="394" y="290" width="170" height="69" fill="#F7F0DB" />
+<path d="M394 290h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="546" y="333.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">24</text>
+<rect x="564" y="290" width="170" height="69" fill="#F7F0DB" />
+<path d="M564 290h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="716" y="333.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">21</text>
+<rect x="734" y="290" width="170" height="69" fill="#F7F0DB" />
+<path d="M734 290h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="886" y="333.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">3</text>
+<rect x="904" y="290" width="322" height="69" fill="#F7F0DB" />
+<path d="M904 290h322" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="922" y="333.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">브레이크 정비</text>
+<rect x="54" y="359" width="340" height="69" fill="#EAE0C5" />
+<path d="M54 359h340" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="72" y="402.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">생활 소품</text>
+<rect x="394" y="359" width="170" height="69" fill="#EAE0C5" />
+<path d="M394 359h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="546" y="402.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">30</text>
+<rect x="564" y="359" width="170" height="69" fill="#EAE0C5" />
+<path d="M564 359h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="716" y="402.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">27</text>
+<rect x="734" y="359" width="170" height="69" fill="#EAE0C5" />
+<path d="M734 359h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="886" y="402.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">3</text>
+<rect x="904" y="359" width="322" height="69" fill="#EAE0C5" />
+<path d="M904 359h322" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="922" y="402.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">가방 지퍼 교체</text>
+<rect x="54" y="428" width="340" height="69" fill="#F7F0DB" />
+<path d="M54 428h340" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="72" y="471.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">소형 가전</text>
+<rect x="394" y="428" width="170" height="69" fill="#F7F0DB" />
+<path d="M394 428h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="546" y="471.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">21</text>
+<rect x="564" y="428" width="170" height="69" fill="#F7F0DB" />
+<path d="M564 428h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="716" y="471.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">15</text>
+<rect x="734" y="428" width="170" height="69" fill="#F7F0DB" />
+<path d="M734 428h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="886" y="471.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">6</text>
+<rect x="904" y="428" width="322" height="69" fill="#F7F0DB" />
+<path d="M904 428h322" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="922" y="471.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">전원 점검</text>
+<rect x="54" y="497" width="340" height="69" fill="#EAE0C5" />
+<path d="M54 497h340" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="72" y="540.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">합계</text>
+<rect x="394" y="497" width="170" height="69" fill="#EAE0C5" />
+<path d="M394 497h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="546" y="540.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">75</text>
+<rect x="564" y="497" width="170" height="69" fill="#EAE0C5" />
+<path d="M564 497h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="716" y="540.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">63</text>
+<rect x="734" y="497" width="170" height="69" fill="#EAE0C5" />
+<path d="M734 497h170" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="886" y="540.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">12</text>
+<rect x="904" y="497" width="322" height="69" fill="#EAE0C5" />
+<path d="M904 497h322" fill="none" stroke="#C4B08E" stroke-width="1" />
+<text x="922" y="540.5" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">단위 · 건</text>
+</g>
+<rect x="54" y="606" width="1172" height="2" fill="#884322" />
+<text x="54" y="655" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">가전 대기 6건 가운데 전원 어댑터 수급이 필요한 4건부터 연락한다.</text>
+</svg>

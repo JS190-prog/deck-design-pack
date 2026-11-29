@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="long-course-master" data-pptx-master-name="긴 항로" data-pptx-layout="02_lead" data-pptx-layout-name="세 부 전면 목차">
+<rect width="1280" height="720" fill="#0E1A30" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="0" y="0" width="560" height="720" fill="#1D3963"/>
+<text x="64" y="400" fill="#D2DBE8" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">지금의 자리 · 돈의 배분 · 다섯 해 일정</text>
+<text x="64" y="640" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">바다빛 수산물류협동조합</text>
+<path d="M660 180V600" fill="none" stroke="#E9B65C" stroke-width="2"/>
+<circle cx="660" cy="180" r="12" fill="#E9B65C"/>
+<text x="700" y="192" fill="#F3F5F9" font-family="Pretendard" font-size="44" font-weight="900" text-anchor="start">1부  지금의 자리</text>
+<text x="702" y="232" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">사업 위치와 세 전략 축 · 3–4쪽</text>
+<circle cx="660" cy="390" r="12" fill="#E9B65C"/>
+<text x="700" y="402" fill="#F3F5F9" font-family="Pretendard" font-size="44" font-weight="900" text-anchor="start">2부  돈의 배분</text>
+<text x="702" y="442" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">연도별 투자와 사업별 배분 · 5–6쪽</text>
+<circle cx="660" cy="600" r="12" fill="#E9B65C"/>
+<text x="700" y="612" fill="#F3F5F9" font-family="Pretendard" font-size="44" font-weight="900" text-anchor="start">3부  다섯 해 일정</text>
+<text x="702" y="652" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">일정표와 의결 요청 · 7–8쪽</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="60 210 629 156"><text data-pptx-placeholder-carrier="true" x="60" y="330" fill="#F3F5F9" font-family="Pretendard" font-size="120" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

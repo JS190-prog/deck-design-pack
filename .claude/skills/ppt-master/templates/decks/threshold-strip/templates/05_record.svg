@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="threshold-strip-master" data-pptx-master-name="경계띠" data-pptx-layout="05_record" data-pptx-layout-name="현장 조치 전후 흐름">
+<rect width="1280" height="720" fill="#F3F2EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="55" y="54" fill="#9F2636" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">보관 환경 점검   /   05</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="53 65 429 79"><text data-pptx-placeholder-carrier="true" x="53" y="122" fill="#262226" font-family="Pretendard" font-size="52" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<text x="61" y="255" fill="#9F2636" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">변경 전</text>
+<text x="61" y="474" fill="#262226" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">변경 후</text>
+<rect x="240" y="223" width="222" height="62" fill="#E6E3E0"/>
+<text x="351" y="265" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="middle">문 열기</text>
+<path d="M462 254h24" fill="none" stroke="#262226" stroke-width="2"/>
+<rect x="486" y="223" width="222" height="62" fill="#E6E3E0"/>
+<text x="597" y="265" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="middle">검수·반출</text>
+<path d="M708 254h24" fill="none" stroke="#262226" stroke-width="2"/>
+<rect x="732" y="223" width="222" height="62" fill="#9F2636"/>
+<text x="843" y="265" fill="#F3F2EF" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="middle">수레 대기</text>
+<path d="M954 254h24" fill="none" stroke="#262226" stroke-width="2"/>
+<rect x="978" y="223" width="222" height="62" fill="#E6E3E0"/>
+<text x="1089" y="265" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="middle">문 닫기</text>
+<rect x="240" y="441" width="222" height="62" fill="#E6E3E0"/>
+<text x="351" y="483" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="middle">수레 준비</text>
+<path d="M462 472h24" fill="none" stroke="#262226" stroke-width="2"/>
+<rect x="486" y="441" width="222" height="62" fill="#E6E3E0"/>
+<text x="597" y="483" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="middle">문 열기</text>
+<path d="M708 472h24" fill="none" stroke="#262226" stroke-width="2"/>
+<rect x="732" y="441" width="222" height="62" fill="#E6E3E0"/>
+<text x="843" y="483" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="middle">검수·반출</text>
+<path d="M954 472h24" fill="none" stroke="#262226" stroke-width="2"/>
+<rect x="978" y="441" width="222" height="62" fill="#E6E3E0"/>
+<text x="1089" y="483" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="middle">문 닫기</text>
+<text x="60" y="623" fill="#423D3E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">수레 준비를 문을 열기 전으로 옮기고, 입고 담당자가 준비 여부를 확인합니다.</text>
+</svg>

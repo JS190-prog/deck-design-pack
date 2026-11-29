@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="platform-steps-master" data-pptx-master-name="입체 작업장" data-pptx-layout="02_lead" data-pptx-layout-name="작업대 높이 비교">
+<rect width="1280" height="720" fill="#EFF7F3" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="54" y="57" fill="#14647C" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">공동 선별장   /   02</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 67 374 74"><text data-pptx-placeholder-carrier="true" x="54" y="122" fill="#193641" font-family="Pretendard" font-size="49" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<path d="M54 550H1226" fill="none" stroke="#ACC9CD" stroke-width="6"/>
+<path d="M90 365l82 -41 183 91.5 -82 41Z" fill="#DAE9ED" stroke="#193641" stroke-width="2"/>
+<path d="M90 365l183 91.5v65l-183 -91.5Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M273 456.5l82 -41v65l-82 41Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<text x="90" y="233" fill="#14647C" font-family="Pretendard" font-size="61" font-weight="900" text-anchor="start">720</text>
+<text x="224" y="233" fill="#294955" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">mm</text>
+<text x="90" y="603" fill="#193641" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">접수</text>
+<path d="M458 333l82 -41 183 91.5 -82 41Z" fill="#DAE9ED" stroke="#193641" stroke-width="2"/>
+<path d="M458 333l183 91.5v97l-183 -91.5Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M641 424.5l82 -41v97l-82 41Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<text x="458" y="233" fill="#14647C" font-family="Pretendard" font-size="61" font-weight="900" text-anchor="start">900</text>
+<text x="592" y="233" fill="#294955" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">mm</text>
+<text x="458" y="603" fill="#193641" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">선별</text>
+<path d="M826 382l82 -41 183 91.5 -82 41Z" fill="#DAE9ED" stroke="#193641" stroke-width="2"/>
+<path d="M826 382l183 91.5v48l-183 -91.5Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M1009 473.5l82 -41v48l-82 41Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<text x="826" y="233" fill="#14647C" font-family="Pretendard" font-size="61" font-weight="900" text-anchor="start">610</text>
+<text x="960" y="233" fill="#294955" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">mm</text>
+<text x="826" y="603" fill="#193641" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">출고</text>
+<text x="54" y="671" fill="#294955" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">선별 작업대에서 분류함을 세우고, 출고대에서 수레로 바로 밀어 넣습니다.</text>
+</svg>

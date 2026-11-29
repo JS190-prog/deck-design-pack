@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="tile-tally-master" data-pptx-master-name="칸 셈판" data-pptx-layout="08_closing" data-pptx-layout-name="목표 칸 끝장">
+<rect width="1280" height="720" fill="#FFE14A" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#1F3FB0"/>
+<text x="72" y="150" fill="#FFE14A" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">2027년 목표</text>
+<text x="74" y="480" fill="#FFE14A" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">41칸에서 45칸으로, 네 칸을 더 채웁니다.</text>
+<rect x="760" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="790" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="820" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="850" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="880" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="910" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="940" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="970" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="1000" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="1030" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="1060" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="1090" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="1120" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="1150" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="1180" y="560" width="24" height="24" fill="#FFE14A"/>
+<rect x="760" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="790" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="820" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="850" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="880" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="910" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="940" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="970" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="1000" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="1030" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="1060" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="1090" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="1120" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="1150" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="1180" y="590" width="24" height="24" fill="#FFE14A"/>
+<rect x="760" y="620" width="24" height="24" fill="#FFE14A"/>
+<rect x="790" y="620" width="24" height="24" fill="#FFE14A"/>
+<rect x="820" y="620" width="24" height="24" fill="#FFE14A"/>
+<rect x="850" y="620" width="24" height="24" fill="#FFE14A"/>
+<rect x="880" y="620" width="24" height="24" fill="#FFE14A"/>
+<rect x="910" y="620" width="24" height="24" fill="#FFE14A"/>
+<rect x="940" y="620" width="24" height="24" fill="#FFE14A"/>
+<rect x="970" y="620" width="24" height="24" fill="#FFE14A"/>
+<rect x="1000" y="620" width="24" height="24" fill="#FFE14A"/>
+<rect x="1030" y="620" width="24" height="24" fill="#FFE14A"/>
+<rect x="1060" y="620" width="24" height="24" fill="#FFE14A"/>
+<path d="M1091 621h22v22h-22Z" fill="none" stroke="#FFE14A" stroke-width="2"/>
+<path d="M1121 621h22v22h-22Z" fill="none" stroke="#FFE14A" stroke-width="2"/>
+<path d="M1151 621h22v22h-22Z" fill="none" stroke="#FFE14A" stroke-width="2"/>
+<path d="M1181 621h22v22h-22Z" fill="none" stroke="#FFE14A" stroke-width="2"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="66 210 875 234"><text data-pptx-placeholder-carrier="true" x="66" y="390" fill="#FFE14A" font-family="Pretendard" font-size="180" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

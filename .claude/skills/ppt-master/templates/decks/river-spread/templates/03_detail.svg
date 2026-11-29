@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="river-spread-master" data-pptx-master-name="물가의 지면" data-pptx-layout="03_detail" data-pptx-layout-name="난간 가까이 세 컷">
+<rect width="1280" height="720" fill="#F1F5FD" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="65 52 413 74"><text data-pptx-placeholder-carrier="true" x="65" y="109" fill="#152849" font-family="Pretendard" font-size="57" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<rect x="65" y="175" width="343" height="365" fill="#FFDBAA"/>
+<rect x="426" y="240" width="466" height="300" fill="#DFEDFB"/>
+<rect x="911" y="307" width="313" height="233" fill="#103165"/>
+<path d="M88 478L362 278M105 486L380 286" fill="none" stroke="#152849" stroke-width="13"/>
+<path d="M498 470L746 304M600 496L845 331" fill="none" stroke="#152849" stroke-width="7"/>
+<path d="M911 360h85.96000000000001v36h73.67999999999999v36h73.67999999999999v36h73.67999999999999v54h-307Z" fill="#FFDBAA" stroke="#FFDBAA" stroke-width="1"/>
+<path d="M416 157v468" fill="none" stroke="#4D6589" stroke-width="2"/>
+<path d="M901 224v403" fill="none" stroke="#4D6589" stroke-width="2"/>
+<text x="66" y="587" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">01  손잡이 끝은 아래로 굽습니다.</text>
+<text x="430" y="587" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">02  난간 사이로 물이 보입니다.</text>
+<text x="915" y="587" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">03  첫 단의 모서리입니다.</text>
+</svg>

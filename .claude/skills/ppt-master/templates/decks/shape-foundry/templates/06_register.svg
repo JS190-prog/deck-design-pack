@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="shape-foundry-master" data-pptx-master-name="도형 공방" data-pptx-layout="06_register" data-pptx-layout-name="구성별 부품 대조표">
+<rect width="1280" height="720" fill="#EDF2F9" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="58" y="58" fill="#1453A8" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">모듈 조명   /   구성표</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="55 66 543 82"><text data-pptx-placeholder-carrier="true" x="55" y="132" fill="#212C44" font-family="Pretendard" font-size="53" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<rect x="308" y="177" width="68" height="20" fill="#E98C55" />
+<rect x="541" y="168" width="25" height="44" fill="#212C44" />
+<path d="M765.5 170L790 209H741Z" fill="#1453A8" stroke="none" stroke-width="1" />
+<g id="table-57-241" data-pptx-native="table" data-pptx-fallback-sha256="d768d3b807741131f87e301e27047575cf2444e58b5e2656caed51336fdd8541"><metadata data-pptx-native="table">{"x":57,"y":241,"width":1165,"height":344,"strict_grid":true,"column_widths":[0.8,1.05,1.14,0.99,1.02],"columns":[{"text":"구성","fill":"#D9E8F8","color":"#212C44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"받침","fill":"#D9E8F8","color":"#212C44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"기둥","fill":"#D9E8F8","color":"#212C44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"빛갓 각도","fill":"#D9E8F8","color":"#212C44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"조도 (lx)","fill":"#D9E8F8","color":"#212C44","align":"r","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"가","fill":"#EDF2F9","color":"#212C44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"정사각","fill":"#EDF2F9","color":"#212C44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"낮음","fill":"#EDF2F9","color":"#212C44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"60°","fill":"#EDF2F9","color":"#212C44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"28","fill":"#EDF2F9","color":"#212C44","align":"r","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"나","fill":"#D9E8F8","color":"#212C44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"정사각","fill":"#D9E8F8","color":"#212C44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"중간","fill":"#D9E8F8","color":"#212C44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"30°","fill":"#D9E8F8","color":"#212C44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"36","fill":"#D9E8F8","color":"#212C44","align":"r","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"다","fill":"#EDF2F9","color":"#212C44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"정사각","fill":"#EDF2F9","color":"#212C44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"높음","fill":"#EDF2F9","color":"#212C44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"0°","fill":"#EDF2F9","color":"#212C44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"42","fill":"#1453A8","color":"#EDF2F9","align":"r","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#A8B8D2","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="57" y="241" width="186.4" height="86" fill="#D9E8F8" />
+<path d="M57 241h186.4" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="75" y="293" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">구성</text>
+<rect x="243.4" y="241" width="244.65" height="86" fill="#D9E8F8" />
+<path d="M243.4 241h244.65" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="261.4" y="293" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">받침</text>
+<rect x="488.05" y="241" width="265.62" height="86" fill="#D9E8F8" />
+<path d="M488.05 241h265.62" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="506.05" y="293" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">기둥</text>
+<rect x="753.6700000000001" y="241" width="230.67" height="86" fill="#D9E8F8" />
+<path d="M753.6700000000001 241h230.67" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="771.6700000000001" y="293" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">빛갓 각도</text>
+<rect x="984.3400000000001" y="241" width="237.66" height="86" fill="#D9E8F8" />
+<path d="M984.3400000000001 241h237.66" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="1204.0000000000002" y="293" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">조도 (lx)</text>
+<rect x="57" y="327" width="186.4" height="86" fill="#EDF2F9" />
+<path d="M57 327h186.4" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="75" y="379" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">가</text>
+<rect x="243.4" y="327" width="244.65" height="86" fill="#EDF2F9" />
+<path d="M243.4 327h244.65" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="261.4" y="379" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">정사각</text>
+<rect x="488.05" y="327" width="265.62" height="86" fill="#EDF2F9" />
+<path d="M488.05 327h265.62" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="506.05" y="379" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">낮음</text>
+<rect x="753.6700000000001" y="327" width="230.67" height="86" fill="#EDF2F9" />
+<path d="M753.6700000000001 327h230.67" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="771.6700000000001" y="379" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">60°</text>
+<rect x="984.3400000000001" y="327" width="237.66" height="86" fill="#EDF2F9" />
+<path d="M984.3400000000001 327h237.66" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="1204.0000000000002" y="379" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">28</text>
+<rect x="57" y="413" width="186.4" height="86" fill="#D9E8F8" />
+<path d="M57 413h186.4" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="75" y="465" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">나</text>
+<rect x="243.4" y="413" width="244.65" height="86" fill="#D9E8F8" />
+<path d="M243.4 413h244.65" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="261.4" y="465" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">정사각</text>
+<rect x="488.05" y="413" width="265.62" height="86" fill="#D9E8F8" />
+<path d="M488.05 413h265.62" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="506.05" y="465" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">중간</text>
+<rect x="753.6700000000001" y="413" width="230.67" height="86" fill="#D9E8F8" />
+<path d="M753.6700000000001 413h230.67" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="771.6700000000001" y="465" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">30°</text>
+<rect x="984.3400000000001" y="413" width="237.66" height="86" fill="#D9E8F8" />
+<path d="M984.3400000000001 413h237.66" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="1204.0000000000002" y="465" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">36</text>
+<rect x="57" y="499" width="186.4" height="86" fill="#EDF2F9" />
+<path d="M57 499h186.4" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="75" y="551" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">다</text>
+<rect x="243.4" y="499" width="244.65" height="86" fill="#EDF2F9" />
+<path d="M243.4 499h244.65" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="261.4" y="551" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">정사각</text>
+<rect x="488.05" y="499" width="265.62" height="86" fill="#EDF2F9" />
+<path d="M488.05 499h265.62" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="506.05" y="551" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">높음</text>
+<rect x="753.6700000000001" y="499" width="230.67" height="86" fill="#EDF2F9" />
+<path d="M753.6700000000001 499h230.67" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="771.6700000000001" y="551" fill="#212C44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">0°</text>
+<rect x="984.3400000000001" y="499" width="237.66" height="86" fill="#1453A8" />
+<path d="M984.3400000000001 499h237.66" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="1204.0000000000002" y="551" fill="#EDF2F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">42</text>
+</g><text x="58" y="658" fill="#31435D" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">세 구성의 빛갓과 받침은 공용이며, 기둥 높이와 각도를 바꿉니다.</text>
+</svg>

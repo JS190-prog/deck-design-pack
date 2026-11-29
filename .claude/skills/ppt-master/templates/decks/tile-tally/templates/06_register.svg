@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="tile-tally-master" data-pptx-master-name="칸 셈판" data-pptx-layout="06_register" data-pptx-layout-name="방문 꺾은선과 칸 주석">
+<rect width="1280" height="720" fill="#FFE14A" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="chart-72-166" data-pptx-native="chart" data-pptx-fallback-sha256="3fb951051547ca0e27ed99ae88836b7bcddd15f8067cbf49ea1f524850a3ed76"><metadata data-pptx-native="chart">{"x":72,"y":166,"width":860,"height":490,"type":"line","categories":["1월","2월","3월","4월","5월","6월","7월","8월","9월","10월","11월","12월"],"series":[{"name":"월 방문 (천 명)","values":[28,26,31,33,35,30,41,44,34,33,31,37]}],"style":{"font_family":"Pretendard","color":"#17150E","background_color":"#FFF2A6","colors":["#1F3FB0"]},"axes":{"value":{"minimum":0,"maximum":50,"major_unit":12.5}},"show_legend":true,"legend_position":"top"}</metadata><rect x="72" y="166" width="860" height="490" fill="#FFF2A6" />
+<path d="M134 598h761" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="122" y="604" fill="#3A3524" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M134 501.75h761" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="122" y="507.75" fill="#3A3524" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">12.5</text>
+<path d="M134 405.5h761" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="122" y="411.5" fill="#3A3524" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">25</text>
+<path d="M134 309.25h761" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="122" y="315.25" fill="#3A3524" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">37.5</text>
+<path d="M134 213h761" fill="none" stroke="#B8A240" stroke-width="1" />
+<text x="122" y="219" fill="#3A3524" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">50</text>
+<text x="134" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">1월</text>
+<text x="203.1818181818182" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">2월</text>
+<text x="272.3636363636364" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">3월</text>
+<text x="341.54545454545456" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">4월</text>
+<text x="410.72727272727275" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">5월</text>
+<text x="479.90909090909093" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">6월</text>
+<text x="549.0909090909091" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">7월</text>
+<text x="618.2727272727273" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">8월</text>
+<text x="687.4545454545455" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">9월</text>
+<text x="756.6363636363637" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">10월</text>
+<text x="825.8181818181819" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">11월</text>
+<text x="895" y="634" fill="#17150E" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">12월</text>
+<path d="M134 382.4L203.1818181818182 397.79999999999995L272.3636363636364 359.3L341.54545454545456 343.9L410.72727272727275 328.5L479.90909090909093 367L549.0909090909091 282.3L618.2727272727273 259.2L687.4545454545455 336.2L756.6363636363637 343.9L825.8181818181819 359.3L895 313.1" fill="none" stroke="#1F3FB0" stroke-width="4" />
+<circle cx="134" cy="382.4" r="6" fill="#1F3FB0" />
+<circle cx="203.1818181818182" cy="397.79999999999995" r="6" fill="#1F3FB0" />
+<circle cx="272.3636363636364" cy="359.3" r="6" fill="#1F3FB0" />
+<circle cx="341.54545454545456" cy="343.9" r="6" fill="#1F3FB0" />
+<circle cx="410.72727272727275" cy="328.5" r="6" fill="#1F3FB0" />
+<circle cx="479.90909090909093" cy="367" r="6" fill="#1F3FB0" />
+<circle cx="549.0909090909091" cy="282.3" r="6" fill="#1F3FB0" />
+<circle cx="618.2727272727273" cy="259.2" r="6" fill="#1F3FB0" />
+<circle cx="687.4545454545455" cy="336.2" r="6" fill="#1F3FB0" />
+<circle cx="756.6363636363637" cy="343.9" r="6" fill="#1F3FB0" />
+<circle cx="825.8181818181819" cy="359.3" r="6" fill="#1F3FB0" />
+<circle cx="895" cy="313.1" r="6" fill="#1F3FB0" />
+<rect x="154" y="187" width="25" height="5" fill="#1F3FB0" />
+<text x="190" y="197" fill="#17150E" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">월 방문 (천 명)</text>
+</g><rect x="964" y="166" width="244" height="232" fill="#1F3FB0" />
+<text x="986" y="262" fill="#FFE14A" font-family="Pretendard" font-size="80" font-weight="900" text-anchor="start">44</text>
+<text x="988" y="310" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">8월 방문 (천 명)</text>
+<text x="988" y="346" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">방학 독서 교실 운영</text>
+<rect x="964" y="424" width="244" height="232" fill="#B0271A" />
+<text x="986" y="520" fill="#FFE14A" font-family="Pretendard" font-size="80" font-weight="900" text-anchor="start">26</text>
+<text x="988" y="568" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">2월 방문 (천 명)</text>
+<text x="988" y="604" fill="#FFE14A" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">서가 정비로 9일 휴관</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 80 743 65"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#17150E" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

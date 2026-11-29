@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="day-journey-master" data-pptx-master-name="하루 여정" data-pptx-layout="01_cover" data-pptx-layout-name="네 띠 여정 표지">
+<rect width="1280" height="720" fill="#F7F7FC" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="76" y="110" fill="#7A3B95" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">새솔구 보건소 · 모바일 예약 사용자 여정 분석</text>
+<text x="76" y="300" fill="#47435C" font-family="Pretendard" font-size="28" font-weight="700" text-anchor="start">예약 1,240건을 따라가 본 네 단계</text>
+<rect x="0" y="360" width="1280" height="80" fill="#E5E0F6"/>
+<text x="1208" y="410" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="end">01 알림 받기</text>
+<rect x="0" y="440" width="1280" height="80" fill="#D9EFE5"/>
+<text x="1208" y="490" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="end">02 예약하기</text>
+<rect x="0" y="520" width="1280" height="80" fill="#FADFD2"/>
+<text x="1208" y="570" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="end">03 방문하기</text>
+<rect x="0" y="600" width="1280" height="80" fill="#D8E7F7"/>
+<text x="1208" y="650" fill="#232035" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="end">04 확인하기</text>
+<path d="M0 400L180 400L520 480L820 560L1000 640" fill="none" stroke="#7A3B95" stroke-width="4"/>
+<circle cx="180" cy="400" r="11" fill="#7A3B95"/>
+<circle cx="520" cy="480" r="11" fill="#7A3B95"/>
+<circle cx="820" cy="560" r="11" fill="#7A3B95"/>
+<circle cx="1000" cy="640" r="11" fill="#7A3B95"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 142 814 114"><text data-pptx-placeholder-carrier="true" x="72" y="230" fill="#232035" font-family="Pretendard" font-size="88" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

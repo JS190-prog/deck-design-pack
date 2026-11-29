@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="section-grid-master" data-pptx-master-name="단면 격자" data-pptx-layout="02_lead" data-pptx-layout-name="평면 배관">
+<rect width="1280" height="720" fill="#132847" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="41 30 1198 42"><text data-pptx-placeholder-carrier="true" x="41" y="63" fill="#73CFED" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+
+<path d="M39 92v553M79 92v553M119 92v553M159 92v553M199 92v553M239 92v553M279 92v553M319 92v553M359 92v553M399 92v553M439 92v553M479 92v553M519 92v553M559 92v553M599 92v553M639 92v553M679 92v553M719 92v553M759 92v553M799 92v553M839 92v553M879 92v553M919 92v553M959 92v553M999 92v553M1039 92v553M1079 92v553M1119 92v553M1159 92v553M1199 92v553M1239 92v553M39 92h1202M39 132h1202M39 172h1202M39 212h1202M39 252h1202M39 292h1202M39 332h1202M39 372h1202M39 412h1202M39 452h1202M39 492h1202M39 532h1202M39 572h1202M39 612h1202" fill="none" stroke="#355679" stroke-width="1"/>
+<path d="M39 92h1202v553h-1202Z" fill="none" stroke="#4D93B2" stroke-width="2"/>
+
+<path d="M97 176H930V520H97Z M119 478H909 M165 208H359V380H165Z M404 208H599V380H404Z M644 208H861V380H644Z" fill="none" stroke="#4D93B2" stroke-width="3"/>
+
+<path d="M100 292H165M359 292H404M599 292H644M861 292H943V405H1028" fill="none" stroke="#73CFED" stroke-width="7"/>
+
+<text x="262" y="309" fill="#F0F5FF" font-family="Pretendard" font-size="34" font-weight="900" text-anchor="middle">01</text>
+<text x="500" y="309" fill="#F0F5FF" font-family="Pretendard" font-size="34" font-weight="900" text-anchor="middle">02</text>
+<text x="753" y="309" fill="#F0F5FF" font-family="Pretendard" font-size="34" font-weight="900" text-anchor="middle">03</text>
+
+<text x="120" y="450" fill="#F0F5FF" font-family="Pretendard" font-size="27" font-weight="800" text-anchor="start">점검 통로 800 mm</text>
+
+<text x="1008" y="244" fill="#73CFED" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">03 출수</text>
+<text x="1012" y="455" fill="#D7E4F4" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">정원 호스</text>
+
+<path d="M97 566H930M97 548V582M930 548V582" fill="none" stroke="#73CFED" stroke-width="2"/>
+
+<text x="514" y="553" fill="#F0F5FF" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="middle">3 600 mm</text>
+<text x="43" y="688" fill="#D7E4F4" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">01 유입통   /   02 침전통   /   03 보관통</text>
+</svg>

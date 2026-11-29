@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="pencil-field-master" data-pptx-master-name="연필 자국" data-pptx-layout="04_figure" data-pptx-layout-name="하중 올리기 연속 컷">
+<rect width="1280" height="720" fill="#FAF5DF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="60" y="56" fill="#6B580A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">생활과학 실습   /   시험</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="57 75 427 84"><text data-pptx-placeholder-carrier="true" x="57" y="128" fill="#292C1B" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M96 396l43 -2 -7 90 -57 0 21 -88M359 396l47 0 15 90 -70 0 8 -90" fill="none" stroke="#292C1B" stroke-width="3"/>
+<path d="M85 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M97 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M109 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M121 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M357 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M369 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M381 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M393 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M101 394Q240 393 395 395" fill="none" stroke="#292C1B" stroke-width="4"/>
+<rect x="207" y="342" width="75" height="49" fill="#EDE7CB"/>
+<path d="M207 342h75v49h-75Z" fill="none" stroke="#6B580A" stroke-width="3"/>
+<text x="110" y="286" fill="#6B580A" font-family="Pretendard" font-size="64" font-weight="900" text-anchor="start">12g</text>
+<text x="110" y="580" fill="#3F4430" font-family="Pretendard" font-size="25" font-weight="700" text-anchor="start">종이가 수평에 가깝다</text>
+<path d="M471 396l43 -2 -7 90 -57 0 21 -88M734 396l47 0 15 90 -70 0 8 -90" fill="none" stroke="#292C1B" stroke-width="3"/>
+<path d="M460 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M472 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M484 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M496 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M732 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M744 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M756 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M768 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M476 394Q615 451 770 395" fill="none" stroke="#292C1B" stroke-width="4"/>
+<rect x="582" y="371" width="75" height="49" fill="#EDE7CB"/>
+<path d="M582 371h75v49h-75Z" fill="none" stroke="#6B580A" stroke-width="3"/>
+<text x="485" y="286" fill="#6B580A" font-family="Pretendard" font-size="64" font-weight="900" text-anchor="start">14g</text>
+<text x="485" y="580" fill="#3F4430" font-family="Pretendard" font-size="25" font-weight="700" text-anchor="start">처지지만 통과</text>
+<path d="M847 396l43 -2 -7 90 -57 0 21 -88M1110 396l47 0 15 90 -70 0 8 -90" fill="none" stroke="#292C1B" stroke-width="3"/>
+<path d="M836 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M848 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M860 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M872 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1108 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1120 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1132 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1144 480l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M852 394Q991 605 1146 395" fill="none" stroke="#292C1B" stroke-width="4"/>
+<rect x="958" y="448" width="75" height="49" fill="#EDE7CB"/>
+<path d="M958 448h75v49h-75Z" fill="none" stroke="#6B580A" stroke-width="3"/>
+<text x="861" y="286" fill="#6B580A" font-family="Pretendard" font-size="64" font-weight="900" text-anchor="start">16g</text>
+<text x="861" y="580" fill="#3F4430" font-family="Pretendard" font-size="25" font-weight="700" text-anchor="start">접시가 받침 아래로</text>
+<text x="60" y="655" fill="#3F4430" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">평판에서 안정적으로 버틴 마지막 값 14g을 기록합니다.</text>
+</svg>

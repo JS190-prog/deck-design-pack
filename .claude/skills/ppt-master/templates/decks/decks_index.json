@@ -32,6 +32,17 @@
       "delivery_purpose": "text"
     }
   },
+  "chapter-band": {
+    "summary": "골목 공구 대여함 스타트업이 문제, 고객, 시장, 성장, 투자 조건을 장별 색으로 나눠 설명하는 시드 투자 발표 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#5B3FD6",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "choice-notch": {
     "summary": "세 대안의 비용·일정·충족도를 비교하고 위원회 결정을 요청하는 덱",
     "canvas_format": "ppt169",
@@ -43,6 +54,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "count-circuit": {
+    "summary": "큰 수치와 기준선으로 운영 상태를 읽는 데이터 덱",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#69E4BA",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "datum-columns": {
     "summary": "목표와 실적이 한눈에 비교되는 차분한 수치 보고",
     "canvas_format": "ppt169",
@@ -51,6 +73,17 @@
     "defaults": {
       "mode": "pyramid",
       "visual_style": "swiss-minimal",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "day-journey": {
+    "summary": "보건소 모바일 접종 예약을 이용자의 하루, 감정 곡선, 갈래, 서비스 뒷면, 이탈 지점으로 분석하는 사용자 여정 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#7A3B95",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
       "delivery_purpose": "presentation"
     }
   },
@@ -70,6 +103,17 @@
     "canvas_format": "ppt169",
     "page_count": 10,
     "primary_color": "#613C76",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "fine-ties": {
+    "summary": "마을 공유 부엌의 여섯 역할, 일주일 순환, 책임 분담, 참여의 겹을 가는 선의 관계도로 설명하는 운영 구조 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#A2441F",
     "defaults": {
       "mode": "pyramid",
       "visual_style": "editorial",
@@ -98,6 +142,17 @@
       "delivery_purpose": "balanced"
     }
   },
+  "heat-horizon": {
+    "summary": "공동 세탁소의 배수열 회수 기술을 시범 장비에서 구역 전체로 넓히는 로드맵 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#FFD578",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "ignition-blocks": {
     "summary": "코발트와 주황의 큰 색면으로 발표의 전환점을 짚습니다.",
     "canvas_format": "ppt169",
@@ -110,6 +165,17 @@
       "visual_style_behavior": "사선으로 맞물린 큰 색면 위에 굵고 큰 글자를 배치하고 본문 배경에는 밝은 단색을 사용한다."
     }
   },
+  "index-drawer": {
+    "summary": "기증 사진을 분류 탭과 접수 봉투에 배치하고 등록·열람 기준을 인계하는 기록물 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#3D6748",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "jangpm": {
     "summary": "Korean editorial lecture / report decks — 강의, 워크숍, 전략 브리핑, 분석 리포트",
     "canvas_format": "ppt169",
@@ -119,6 +185,28 @@
       "mode": "instructional",
       "visual_style": "editorial",
       "delivery_purpose": "balanced"
+    }
+  },
+  "jump-pattern": {
+    "summary": "청소년 방과 후 리듬 교실에서 네 박자와 합주 규칙을 큰 색면과 반복 기호로 가르치는 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#8C205F",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "kiln-mark": {
+    "summary": "공방에서 찻잔용 흙을 세 온도로 구워 수축과 흡수율을 비교하는 시편 기록 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#F99972",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
     }
   },
   "koscom-chevron": {
@@ -140,6 +228,17 @@
     "defaults": {
       "mode": "instructional",
       "visual_style": "swiss-minimal",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "long-course": {
+    "summary": "수산물류 협동조합이 네 사업의 위치를 진단하고 다섯 해 동안 1,020억 원을 배분하는 중기 전략 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#E9B65C",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
       "delivery_purpose": "presentation"
     }
   },
@@ -220,6 +319,28 @@
       "delivery_purpose": "presentation"
     }
   },
+  "pencil-field": {
+    "summary": "종이 다리의 접기·하중·변형을 실험 노트의 손그림과 관찰 기록으로 이어 갑니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#6B580A",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "platform-steps": {
+    "summary": "공동 선별장의 상자 흐름을 입체 작업대, 합류 도식, 시간대별 부하, 인계표로 설명합니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#14647C",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "polarity": {
     "summary": "흑백 극성 반전 개발자 덱 — 기술 발표, 데모데이, 개발자 컨퍼런스, 플랫폼/인프라 소개 (Vercel 계열 모노크롬 + 메시 그라디언트에서 착안)",
     "canvas_format": "ppt169",
@@ -253,6 +374,17 @@
       "delivery_purpose": "text"
     }
   },
+  "redline-note": {
+    "summary": "공동주택 세탁실 예약 규칙을 2.1판에서 2.2판으로 고치며 바뀐 줄, 의견, 근거를 행 번호와 변경 막대로 검토하는 개정안 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#1F56C9",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "relay-trace": {
     "summary": "주소와 연결선으로 시스템 흐름을 읽는 다크 테마",
     "canvas_format": "ppt169",
@@ -275,6 +407,28 @@
       "delivery_purpose": "text"
     }
   },
+  "river-spread": {
+    "summary": "닫혀 있던 수변 계단이 산책 구간으로 바뀐 과정을 큰 그림, 현장 인용과 짧은 캡션으로 엮는 매거진 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#103165",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "root-canopy": {
+    "summary": "골목 정원의 그늘·향기·빗물 구획을 잎맥과 이어지는 곡선으로 설명하는 조성 제안 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#34612D",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "scroll-rail": {
     "summary": "이어지는 서사의 라이트 페이퍼 덱 — 연혁·로드맵, 데이터 스토리, 신제품 공개, 진단 브리핑, 키노트 선언 (하단 진행 레일 + 정지점 한 곳 한 주장 + 앵커 라인 handoff)",
     "canvas_format": "ppt169",
@@ -282,6 +436,17 @@
     "primary_color": "#FF4F2E",
     "defaults": {
       "mode": "narrative",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "section-grid": {
+    "summary": "청색 격자와 치수선으로 설비의 조립 관계를 읽는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#73CFED",
+    "defaults": {
+      "mode": "pyramid",
       "visual_style": "editorial",
       "delivery_purpose": "presentation"
     }
@@ -297,6 +462,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "shape-foundry": {
+    "summary": "모듈 조명의 결합 방향을 삼각형·원·직사각형으로 분해해 보여 주는 제품 발표 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#1453A8",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "signal-green": {
     "summary": "블랙 히어로 + 시그널 그린 기술 키노트 덱 — AI·GPU·인프라 브리핑, 개발자 세션, 기술 컨퍼런스, 벤치마크 발표 (NVIDIA 계열 앵귤러 지오메트리 + 단일 그린 악센트에서 착안)",
     "canvas_format": "ppt169",
@@ -305,6 +481,50 @@
     "defaults": {
       "mode": "showcase",
       "visual_style": "dark-tech",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "signal-replay": {
+    "summary": "자전거 보관소의 잠금 확인 지연을 시간축, 설정 변경, 재현 결과로 설명하는 기술 발표 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#FFA351",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "street-edition": {
+    "summary": "제호와 가는 단 구분선으로 현장 소식을 읽히게 하는 덱",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#884322",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "threshold-strip": {
+    "summary": "보관실 문을 열어 둔 시간을 적색 기준선에 대조해 초과 구간과 시정 조치를 보고합니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#9F2636",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
+  "tile-tally": {
+    "summary": "구립도서관 네 지점의 한 해 대출과 방문을 같은 크기의 색 칸으로 세어 보여 주는 연간 현황 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#1F3FB0",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
       "delivery_purpose": "presentation"
     }
   },

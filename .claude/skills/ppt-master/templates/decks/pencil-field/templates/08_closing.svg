@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="pencil-field-master" data-pptx-master-name="연필 자국" data-pptx-layout="08_closing" data-pptx-layout-name="다음 실험 질문 여백">
+<rect width="1280" height="720" fill="#FAF5DF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="60" y="66" fill="#6B580A" font-family="Pretendard" font-size="24" font-weight="900" text-anchor="start">실습 노트   /   다음 질문</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="58 146 684 107"><text data-pptx-placeholder-carrier="true" x="57" y="232" fill="#292C1B" font-family="Pretendard" font-size="83" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M60 261Q243 273 590 253M65 267Q261 275 594 261" fill="none" stroke="#6B580A" stroke-width="3"/>
+<path d="M129 476l43 -2 -7 90 -57 0 21 -88M1088 476l47 0 15 90 -70 0 8 -90" fill="none" stroke="#292C1B" stroke-width="3"/>
+<path d="M118 560l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M130 560l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M142 560l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M154 560l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1086 560l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1098 560l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1110 560l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M1122 560l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M140 436H1104m-23 -13l23 13 -23 13M165 424l-26 12 26 13" fill="none" stroke="#6B580A" stroke-width="3"/>
+<text x="626" y="400" fill="#6B580A" font-family="Pretendard" font-size="37" font-weight="800" text-anchor="middle">20cm에서 25cm로</text>
+<text x="59" y="661" fill="#3F4430" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">접기 방식은 지그재그로 유지하고 받침 간격만 바꿉니다.</text>
+</svg>

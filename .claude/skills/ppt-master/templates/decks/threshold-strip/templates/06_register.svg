@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="threshold-strip-master" data-pptx-master-name="경계띠" data-pptx-layout="06_register" data-pptx-layout-name="교대 점검 기록지">
+<rect width="1280" height="720" fill="#F3F2EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="55" y="54" fill="#9F2636" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">보관 환경 점검   /   06</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="53 65 461 82"><text data-pptx-placeholder-carrier="true" x="53" y="122" fill="#262226" font-family="Pretendard" font-size="52" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<g id="table-70-211" data-pptx-native="table" data-pptx-fallback-sha256="a14b5e6a0505095adf49ce9f4118270cd880314ae08991a5ba1fd79e2937b769"><metadata data-pptx-native="table">{"x":70,"y":211,"width":1130,"height":356,"strict_grid":true,"column_widths":[1.28,0.93,1.05,1.46],"columns":[{"text":"점검일","fill":"#E6E3E0","color":"#262226","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"누적 (분)","fill":"#E6E3E0","color":"#262226","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"초과 (분)","fill":"#E6E3E0","color":"#262226","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"후속 조치","fill":"#E6E3E0","color":"#262226","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"11월 17일","fill":"#F3F2EF","color":"#262226","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"42","fill":"#9F2636","color":"#F3F2EF","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"12","fill":"#F3F2EF","color":"#262226","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"수레 선배치","fill":"#F3F2EF","color":"#262226","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"11월 18일","fill":"#E6E3E0","color":"#262226","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"29","fill":"#E6E3E0","color":"#262226","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"0","fill":"#E6E3E0","color":"#262226","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"동선 확인","fill":"#E6E3E0","color":"#262226","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"11월 19일","fill":"#F3F2EF","color":"#262226","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"26","fill":"#F3F2EF","color":"#262226","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"0","fill":"#F3F2EF","color":"#262226","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"교대 인계","fill":"#F3F2EF","color":"#262226","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#BCB4B6","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="70" y="211" width="306.4406779661017" height="89" fill="#E6E3E0" />
+<path d="M70 211h306.4406779661017" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="88" y="264.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">점검일</text>
+<rect x="376.4406779661017" y="211" width="222.6483050847458" height="89" fill="#E6E3E0" />
+<path d="M376.4406779661017 211h222.6483050847458" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="581.0889830508474" y="264.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">누적 (분)</text>
+<rect x="599.0889830508476" y="211" width="251.37711864406782" height="89" fill="#E6E3E0" />
+<path d="M599.0889830508476 211h251.37711864406782" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="832.4661016949153" y="264.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">초과 (분)</text>
+<rect x="850.4661016949152" y="211" width="349.53389830508473" height="89" fill="#E6E3E0" />
+<path d="M850.4661016949152 211h349.53389830508473" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="868.4661016949152" y="264.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">후속 조치</text>
+<rect x="70" y="300" width="306.4406779661017" height="89" fill="#F3F2EF" />
+<path d="M70 300h306.4406779661017" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="88" y="353.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">11월 17일</text>
+<rect x="376.4406779661017" y="300" width="222.6483050847458" height="89" fill="#9F2636" />
+<path d="M376.4406779661017 300h222.6483050847458" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="581.0889830508474" y="353.5" fill="#F3F2EF" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">42</text>
+<rect x="599.0889830508476" y="300" width="251.37711864406782" height="89" fill="#F3F2EF" />
+<path d="M599.0889830508476 300h251.37711864406782" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="832.4661016949153" y="353.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">12</text>
+<rect x="850.4661016949152" y="300" width="349.53389830508473" height="89" fill="#F3F2EF" />
+<path d="M850.4661016949152 300h349.53389830508473" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="868.4661016949152" y="353.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">수레 선배치</text>
+<rect x="70" y="389" width="306.4406779661017" height="89" fill="#E6E3E0" />
+<path d="M70 389h306.4406779661017" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="88" y="442.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">11월 18일</text>
+<rect x="376.4406779661017" y="389" width="222.6483050847458" height="89" fill="#E6E3E0" />
+<path d="M376.4406779661017 389h222.6483050847458" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="581.0889830508474" y="442.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">29</text>
+<rect x="599.0889830508476" y="389" width="251.37711864406782" height="89" fill="#E6E3E0" />
+<path d="M599.0889830508476 389h251.37711864406782" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="832.4661016949153" y="442.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">0</text>
+<rect x="850.4661016949152" y="389" width="349.53389830508473" height="89" fill="#E6E3E0" />
+<path d="M850.4661016949152 389h349.53389830508473" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="868.4661016949152" y="442.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">동선 확인</text>
+<rect x="70" y="478" width="306.4406779661017" height="89" fill="#F3F2EF" />
+<path d="M70 478h306.4406779661017" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="88" y="531.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">11월 19일</text>
+<rect x="376.4406779661017" y="478" width="222.6483050847458" height="89" fill="#F3F2EF" />
+<path d="M376.4406779661017 478h222.6483050847458" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="581.0889830508474" y="531.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">26</text>
+<rect x="599.0889830508476" y="478" width="251.37711864406782" height="89" fill="#F3F2EF" />
+<path d="M599.0889830508476 478h251.37711864406782" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="832.4661016949153" y="531.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">0</text>
+<rect x="850.4661016949152" y="478" width="349.53389830508473" height="89" fill="#F3F2EF" />
+<path d="M850.4661016949152 478h349.53389830508473" fill="none" stroke="#BCB4B6" stroke-width="1" />
+<text x="868.4661016949152" y="531.5" fill="#262226" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">교대 인계</text>
+</g><text x="65" y="630" fill="#423D3E" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">입고 담당자가 누적 시간을 기입하고, 교대자가 조치란을 확인합니다.</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="shape-foundry-master" data-pptx-master-name="도형 공방" data-pptx-layout="01_cover" data-pptx-layout-name="삼각 빛갓 전면 표지">
+<rect width="1280" height="720" fill="#EDF2F9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="653" y="0" width="627" height="720" fill="#D9E8F8"/>
+<circle cx="969" cy="416" r="239" fill="#E98C55"/>
+<path d="M966 54L1276 471H656Z" fill="#1453A8" stroke="none" stroke-width="1"/>
+<rect x="953" y="447" width="49" height="166" fill="#212C44"/>
+<rect x="858" y="612" width="239" height="47" fill="#212C44"/>
+<text x="60" y="98" fill="#1453A8" font-family="Pretendard" font-size="23" font-weight="800" text-anchor="start">모듈 조명   /   제품 제안</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="50 143 579 119"><text data-pptx-placeholder-carrier="true" x="52" y="250" fill="#212C44" font-family="Pretendard" font-size="103" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="48" y="400" fill="#212C44" font-family="Pretendard" font-size="158" font-weight="900" text-anchor="start">조명</text>
+<text x="62" y="607" fill="#31435D" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">놓는 자리마다 빛의 방향을 고릅니다.</text>
+</svg>

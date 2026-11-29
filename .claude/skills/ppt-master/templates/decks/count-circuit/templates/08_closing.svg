@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="count-circuit-master" data-pptx-master-name="수치 회로" data-pptx-layout="08_closing" data-pptx-layout-name="다음 주 설정">
+<rect width="1280" height="720" fill="#142429" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#69E4BA"/>
+<text x="55" y="73" fill="#142429" font-family="Pretendard" font-size="27" font-weight="900" text-anchor="start">수치 회로   /   다음 주 설정</text>
+
+<path d="M56 105H1224M56 568H1224" fill="none" stroke="#142429" stroke-width="2"/>
+
+<text x="48" y="489" fill="#142429" font-family="Pretendard" font-size="286" font-weight="900" text-anchor="start">150</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="634 369 590 119"><text data-pptx-placeholder-carrier="true" x="636" y="466" fill="#142429" font-family="Pretendard" font-size="77" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+
+<text x="57" y="637" fill="#142429" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">동쪽과 서쪽에 회수 차량을 한 번씩 더 보냅니다.</text>
+</svg>

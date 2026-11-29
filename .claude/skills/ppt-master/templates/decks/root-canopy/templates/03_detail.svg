@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="root-canopy-master" data-pptx-master-name="뿌리와 그늘" data-pptx-layout="03_detail" data-pptx-layout-name="수관 아래 시간대 단면">
+<rect width="1280" height="720" fill="#F4F2D9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="59" y="60" fill="#34612D" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">동네 정원 조성안   /   그늘</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="56 70 594 90"><text data-pptx-placeholder-carrier="true" x="56" y="138" fill="#243627" font-family="Pretendard" font-size="58" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M60 530Q460 490 729 510T1215 523V612H60Z" fill="#DFEDD0" stroke="none" stroke-width="1"/>
+<path d="M534 525Q550 391 517 329M523 416L451 301M532 381L602 294" fill="none" stroke="#34612D" stroke-width="10"/>
+<path d="M314 366q174.72 -223.86 384.02000000000004 -164.71q-35.49 215.67000000000002 -384.02000000000004 164.71Z" fill="#95B963" stroke="none" stroke-width="1"/>
+<path d="M314 366q150.15 -21.84 342.16 -137.41M418.65 340.52l36.4 -77.35000000000001M487.81 318.68l33.67 41.86M521.48 296.84000000000003l46.410000000000004 -59.15M571.53 273.18l36.4 40.04" fill="none" stroke="#34612D" stroke-width="2.3"/>
+<path d="M492 381q201.60000000000002 -258.3 443.1 -190.05q-40.95 248.85000000000002 -443.1 190.05Z" fill="#95B963" stroke="none" stroke-width="1"/>
+<path d="M492 381q173.25 -25.200000000000003 394.8 -158.55M612.75 351.6l42 -89.25M692.55 326.4l38.85 48.300000000000004M731.4 301.2l53.550000000000004 -68.25M789.1500000000001 273.9l42 46.2" fill="none" stroke="#34612D" stroke-width="2.3"/>
+<path d="M547 520Q721 516 926 543Q837 564 548 543Z" fill="#95B963" stroke="none" stroke-width="1"/>
+<text x="65" y="252" fill="#243627" font-family="Pretendard" font-size="36" font-weight="800" text-anchor="start">낮 12시</text>
+<text x="66" y="296" fill="#364B36" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">나무 아래 2m</text>
+<path d="M75 343Q208 394 504 517" fill="none" stroke="#34612D" stroke-width="2"/>
+<text x="909" y="270" fill="#243627" font-family="Pretendard" font-size="36" font-weight="800" text-anchor="start">오후 3시</text>
+<text x="912" y="316" fill="#364B36" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">걸터앉는 곳까지 4m</text>
+<path d="M964 359Q1033 477 860 539" fill="none" stroke="#34612D" stroke-width="2"/>
+<text x="62" y="664" fill="#364B36" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">앉는 자리는 오후 수관 그림자가 닿는 흙길 가장자리에 둡니다.</text>
+</svg>

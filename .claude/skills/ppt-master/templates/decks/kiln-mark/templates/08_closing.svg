@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="kiln-mark-master" data-pptx-master-name="가마 자국" data-pptx-layout="08_closing" data-pptx-layout-name="다음 배치 기록">
+<rect width="1280" height="720" fill="#2F1C20" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#F99972"/>
+<text x="81" y="151" fill="#2F1C20" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">다음 소성 배치</text>
+<text x="82" y="462" fill="#2F1C20" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">같은 흙으로 찻잔 6개를 굽습니다.</text>
+<text x="82" y="524" fill="#2F1C20" font-family="Pretendard" font-size="25" font-weight="700" text-anchor="start">수축률을 다시 재고 손잡이 접합부를 확인합니다.</text>
+<path d="M0 610L396 582 725 605 1280 499V720H0Z" fill="#AB6957" stroke="none" stroke-width="0"/>
+<path d="M0 690L420 639 738 661 1280 575V720H0Z" fill="#FFEFE0" stroke="none" stroke-width="0"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="78 222 690 183"><text data-pptx-placeholder-carrier="true" x="78" y="368" fill="#2F1C20" font-family="Pretendard" font-size="146" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

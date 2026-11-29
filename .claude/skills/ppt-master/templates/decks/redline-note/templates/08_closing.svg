@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="redline-note-master" data-pptx-master-name="고침 노트" data-pptx-layout="08_closing" data-pptx-layout-name="의견 마감 끝장">
+<rect width="1280" height="720" fill="#F8F8F6" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#141414"/>
+<text x="52" y="88" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">112</text>
+<text x="52" y="128" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">113</text>
+<text x="52" y="168" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">114</text>
+<text x="52" y="208" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">115</text>
+<text x="52" y="248" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">116</text>
+<text x="52" y="288" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">117</text>
+<text x="52" y="328" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">118</text>
+<rect x="62" y="306" width="6" height="30" fill="#17683B"/>
+<text x="52" y="368" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">119</text>
+<rect x="62" y="346" width="6" height="30" fill="#B3261E"/>
+<text x="52" y="408" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">120</text>
+<text x="52" y="448" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">121</text>
+<text x="52" y="488" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">122</text>
+<text x="52" y="528" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">123</text>
+<text x="52" y="568" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">124</text>
+<text x="52" y="608" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">125</text>
+<text x="52" y="648" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">126</text>
+<text x="96" y="150" fill="#F8F8F6" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">의견 마감</text>
+<text x="96" y="470" fill="#F8F8F6" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">고친 줄마다 의견을 남겨 주세요.</text>
+<text x="96" y="530" fill="#F8F8F6" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">공동주택 운영위원회 · 예약 규칙 2.2</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="92 210 1037 221"><text data-pptx-placeholder-carrier="true" x="92" y="380" fill="#F8F8F6" font-family="Pretendard" font-size="170" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

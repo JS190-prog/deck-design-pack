@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="jump-pattern-master" data-pptx-master-name="튀는 무늬" data-pptx-layout="07_analysis" data-pptx-layout-name="교실 실습 진행표">
+<rect width="1280" height="720" fill="#FFF3FB" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="62 56 493 68"><text data-pptx-placeholder-carrier="true" x="62" y="108" fill="#331D44" font-family="Pretendard" font-size="52" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<g id="table-62-160" data-pptx-native="table" data-pptx-fallback-sha256="bc927404f7c72ef0ffbeec139ddd5933a0c11624783e725468575e2652e786d3"><metadata data-pptx-native="table">{"x":62,"y":160,"width":1020,"height":444,"strict_grid":true,"column_widths":[1,0.75,1.1,1.8],"columns":[{"text":"순서","fill":"#F5DFEF","color":"#331D44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"분","fill":"#F5DFEF","color":"#331D44","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"맡은 사람","fill":"#F5DFEF","color":"#331D44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"확인 행동","fill":"#F5DFEF","color":"#331D44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"기호 읽기","fill":"#FFF3FB","color":"#331D44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"3","fill":"#FFF3FB","color":"#331D44","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"진행자","fill":"#FFF3FB","color":"#331D44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"세 기호를 한 번씩 시범","fill":"#FFF3FB","color":"#331D44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"개별 반복","fill":"#F5DFEF","color":"#331D44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"4","fill":"#F5DFEF","color":"#331D44","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"전체","fill":"#F5DFEF","color":"#331D44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"쉼에 맞추어 손 내리기","fill":"#F5DFEF","color":"#331D44","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"두 모둠 합주","fill":"#FFF3FB","color":"#331D44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"5","fill":"#8C205F","color":"#FFF3FB","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"모둠장","fill":"#FFF3FB","color":"#331D44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"둘째 마디에 모둠 합류","fill":"#FFF3FB","color":"#331D44","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#D4A8CE","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="62" y="160" width="219.3548387096774" height="111" fill="#F5DFEF" />
+<path d="M62 160h219.3548387096774" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="80" y="224.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">순서</text>
+<rect x="281.35483870967744" y="160" width="164.51612903225805" height="111" fill="#F5DFEF" />
+<path d="M281.35483870967744 160h164.51612903225805" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="427.8709677419355" y="224.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">분</text>
+<rect x="445.87096774193543" y="160" width="241.29032258064515" height="111" fill="#F5DFEF" />
+<path d="M445.87096774193543 160h241.29032258064515" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="463.87096774193543" y="224.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">맡은 사람</text>
+<rect x="687.1612903225806" y="160" width="394.83870967741933" height="111" fill="#F5DFEF" />
+<path d="M687.1612903225806 160h394.83870967741933" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="705.1612903225806" y="224.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">확인 행동</text>
+<rect x="62" y="271" width="219.3548387096774" height="111" fill="#FFF3FB" />
+<path d="M62 271h219.3548387096774" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="80" y="335.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">기호 읽기</text>
+<rect x="281.35483870967744" y="271" width="164.51612903225805" height="111" fill="#FFF3FB" />
+<path d="M281.35483870967744 271h164.51612903225805" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="427.8709677419355" y="335.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">3</text>
+<rect x="445.87096774193543" y="271" width="241.29032258064515" height="111" fill="#FFF3FB" />
+<path d="M445.87096774193543 271h241.29032258064515" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="463.87096774193543" y="335.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">진행자</text>
+<rect x="687.1612903225806" y="271" width="394.83870967741933" height="111" fill="#FFF3FB" />
+<path d="M687.1612903225806 271h394.83870967741933" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="705.1612903225806" y="335.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">세 기호를 한 번씩 시범</text>
+<rect x="62" y="382" width="219.3548387096774" height="111" fill="#F5DFEF" />
+<path d="M62 382h219.3548387096774" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="80" y="446.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">개별 반복</text>
+<rect x="281.35483870967744" y="382" width="164.51612903225805" height="111" fill="#F5DFEF" />
+<path d="M281.35483870967744 382h164.51612903225805" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="427.8709677419355" y="446.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">4</text>
+<rect x="445.87096774193543" y="382" width="241.29032258064515" height="111" fill="#F5DFEF" />
+<path d="M445.87096774193543 382h241.29032258064515" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="463.87096774193543" y="446.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">전체</text>
+<rect x="687.1612903225806" y="382" width="394.83870967741933" height="111" fill="#F5DFEF" />
+<path d="M687.1612903225806 382h394.83870967741933" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="705.1612903225806" y="446.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">쉼에 맞추어 손 내리기</text>
+<rect x="62" y="493" width="219.3548387096774" height="111" fill="#FFF3FB" />
+<path d="M62 493h219.3548387096774" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="80" y="557.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">두 모둠 합주</text>
+<rect x="281.35483870967744" y="493" width="164.51612903225805" height="111" fill="#8C205F" />
+<path d="M281.35483870967744 493h164.51612903225805" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="427.8709677419355" y="557.5" fill="#FFF3FB" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">5</text>
+<rect x="445.87096774193543" y="493" width="241.29032258064515" height="111" fill="#FFF3FB" />
+<path d="M445.87096774193543 493h241.29032258064515" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="463.87096774193543" y="557.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">모둠장</text>
+<rect x="687.1612903225806" y="493" width="394.83870967741933" height="111" fill="#FFF3FB" />
+<path d="M687.1612903225806 493h394.83870967741933" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="705.1612903225806" y="557.5" fill="#331D44" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">둘째 마디에 모둠 합류</text>
+</g><path d="M1142 159L1215 247L1137 385L1215 516L1144 613" fill="none" stroke="#FFC145" stroke-width="37" />
+<text x="62" y="665" fill="#533A64" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">준비물은 네 박자 판과 매트를 씁니다.</text>
+</svg>

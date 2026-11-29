@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="signal-replay-master" data-pptx-master-name="신호 재생" data-pptx-layout="05_record" data-pptx-layout-name="응답 개선 수치 전면">
+<rect width="1280" height="720" fill="#151419" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="74 230 377 218"><text data-pptx-placeholder-carrier="true" x="74" y="398" fill="#FFA351" font-family="Pretendard" font-size="168" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="294" y="411" fill="#F4F0F8" font-family="Pretendard" font-size="75" font-weight="800" text-anchor="start">ms</text>
+<text x="76" y="165" fill="#A6D5B2" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">한 건 재생에서 줄어든 응답 시간</text>
+<path d="M665 0V720" fill="none" stroke="#4E4658" stroke-width="100"/>
+<path d="M665 85v546" fill="none" stroke="#FFA351" stroke-width="3"/>
+<path d="M656 85h18l-9 12Z" fill="#FFA351" stroke="#FFA351" stroke-width="1"/>
+<text x="756" y="298" fill="#F4F0F8" font-family="Pretendard" font-size="43" font-weight="800" text-anchor="start">180  →  132</text>
+<text x="756" y="365" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">잠금 확인까지 걸린 시간은 동일</text>
+<text x="756" y="416" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">이력 저장만 응답 뒤로 이동</text>
+<text x="76" y="628" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">132 ms에 화면이 열리고, 180 ms에 이력이 남습니다.</text>
+</svg>

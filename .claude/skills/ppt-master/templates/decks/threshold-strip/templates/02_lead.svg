@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="threshold-strip-master" data-pptx-master-name="경계띠" data-pptx-layout="02_lead" data-pptx-layout-name="판정 정의와 기산점">
+<rect width="1280" height="720" fill="#F3F2EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="55" y="54" fill="#9F2636" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">보관 환경 점검   /   02</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="53 65 545 73"><text data-pptx-placeholder-carrier="true" x="53" y="122" fill="#262226" font-family="Pretendard" font-size="52" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<rect x="55" y="249" width="1171" height="192" fill="#E6E3E0"/>
+<rect x="109" y="344" width="1050" height="4" fill="#262226"/>
+<rect x="365" y="341" width="479" height="11" fill="#9F2636"/>
+<circle cx="109" cy="346" r="8" fill="#262226"/>
+<circle cx="365" cy="346" r="8" fill="#262226"/>
+<circle cx="844" cy="346" r="8" fill="#262226"/>
+<circle cx="1159" cy="346" r="8" fill="#262226"/>
+<text x="111" y="307" fill="#423D3E" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">문 닫힘</text>
+<text x="365" y="307" fill="#262226" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">문 열림</text>
+<text x="844" y="307" fill="#262226" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">다시 닫힘</text>
+<text x="603" y="404" fill="#9F2636" font-family="Pretendard" font-size="39" font-weight="800" text-anchor="middle">측정 구간</text>
+<text x="56" y="554" fill="#262226" font-family="Pretendard" font-size="35" font-weight="800" text-anchor="start">개방 시간만 누적</text>
+<text x="56" y="615" fill="#423D3E" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">같은 날 여러 차례 문을 열면 구간을 더합니다. 30분을 넘긴 날은 시정 대상입니다.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="signal-replay-master" data-pptx-master-name="신호 재생" data-pptx-layout="03_detail" data-pptx-layout-name="요청 한 건의 지연 분해">
+<rect width="1280" height="720" fill="#151419" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="66 57 502 73"><text data-pptx-placeholder-carrier="true" x="66" y="113" fill="#F4F0F8" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M310 250H1170" fill="none" stroke="#4E4658" stroke-width="2"/>
+<text x="67" y="261" fill="#F4F0F8" font-family="Pretendard" font-size="29" font-weight="700" text-anchor="start">인증 48 ms</text>
+<rect x="310" y="227" width="206.39999999999998" height="46" fill="#A6D5B2"/>
+<path d="M310 363H1170" fill="none" stroke="#4E4658" stroke-width="2"/>
+<text x="67" y="374" fill="#F4F0F8" font-family="Pretendard" font-size="29" font-weight="700" text-anchor="start">잠금 84 ms</text>
+<rect x="516.4" y="340" width="361.2" height="46" fill="#FFA351"/>
+<path d="M310 476H1170" fill="none" stroke="#4E4658" stroke-width="2"/>
+<text x="67" y="487" fill="#F4F0F8" font-family="Pretendard" font-size="29" font-weight="700" text-anchor="start">기록 48 ms</text>
+<rect x="877.6" y="453" width="206.39999999999998" height="46" fill="#A6D5B2"/>
+<path d="M878 192v370" fill="none" stroke="#FFA351" stroke-width="3"/>
+<path d="M869 192h18l-9 12Z" fill="#FFA351" stroke="#FFA351" stroke-width="1"/>
+<path d="M310 571h860" fill="none" stroke="#4E4658" stroke-width="2"/>
+<path d="M310 571v12" fill="none" stroke="#ABA2B4" stroke-width="2"/>
+<text x="310" y="612" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">0</text>
+<path d="M525 571v12" fill="none" stroke="#ABA2B4" stroke-width="2"/>
+<text x="525" y="612" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">50</text>
+<path d="M740 571v12" fill="none" stroke="#ABA2B4" stroke-width="2"/>
+<text x="740" y="612" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">100</text>
+<path d="M955 571v12" fill="none" stroke="#ABA2B4" stroke-width="2"/>
+<text x="955" y="612" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">150</text>
+<path d="M1170 571v12" fill="none" stroke="#ABA2B4" stroke-width="2"/>
+<text x="1170" y="612" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">200</text>
+<text x="66" y="672" fill="#DFD8E5" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">커서는 잠금 완료 시점인 132 ms를 표시합니다.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="river-spread-master" data-pptx-master-name="물가의 지면" data-pptx-layout="05_record" data-pptx-layout-name="오후 산책의 방향 지도">
+<rect width="1280" height="720" fill="#F1F5FD" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="66 55 518 73"><text data-pptx-placeholder-carrier="true" x="66" y="111" fill="#152849" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<rect x="470" y="0" width="810" height="720" fill="#DFEDFB"/>
+<path d="M470 0v720" fill="none" stroke="#4D6589" stroke-width="2"/>
+<path d="M1114 0L1001 192L1153 336L1000 487L1101 720H1280V0Z" fill="#103165" stroke="#103165" stroke-width="1"/>
+<path d="M535 481L727 367L907 355L994 222M726 367L723 204L794 130M907 355L928 560" fill="none" stroke="#4D6589" stroke-width="16"/>
+<circle cx="794" cy="130" r="34" fill="#FFDBAA"/>
+<text x="794" y="139" fill="#152849" font-family="Pretendard" font-size="23" font-weight="900" text-anchor="middle">01</text>
+<circle cx="994" cy="222" r="34" fill="#FFDBAA"/>
+<text x="994" y="231" fill="#152849" font-family="Pretendard" font-size="23" font-weight="900" text-anchor="middle">02</text>
+<circle cx="928" cy="560" r="34" fill="#FFDBAA"/>
+<text x="928" y="569" fill="#152849" font-family="Pretendard" font-size="23" font-weight="900" text-anchor="middle">03</text>
+<text x="65" y="237" fill="#103165" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">01  버드나무 쪽</text>
+<text x="66" y="282" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">바람이 가장 약합니다.</text>
+<text x="65" y="376" fill="#103165" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">02  계단 앞</text>
+<text x="66" y="421" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">걸음을 멈추는 곳입니다.</text>
+<text x="65" y="515" fill="#103165" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">03  하류 방향</text>
+<text x="66" y="560" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">저녁 조도가 낮습니다.</text>
+</svg>

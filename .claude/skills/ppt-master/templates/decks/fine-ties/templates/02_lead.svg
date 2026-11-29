@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="fine-ties-master" data-pptx-master-name="가는 이음" data-pptx-layout="02_lead" data-pptx-layout-name="여섯 역할 관계도">
+<rect width="1280" height="720" fill="#F6F3EE" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<path d="M640 410L640 200" fill="none" stroke="#D3CBC0" stroke-width="2"/>
+<circle cx="640" cy="200" r="14.5" fill="#A2441F"/>
+<circle cx="640" cy="200" r="11.5" fill="#F6F3EE"/>
+<text x="640" y="172" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">운영 간사</text>
+<text x="656" y="285" fill="#A2441F" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="start">일정</text>
+<path d="M640 410L1004 305" fill="none" stroke="#D3CBC0" stroke-width="2"/>
+<circle cx="1004" cy="305" r="14.5" fill="#A2441F"/>
+<circle cx="1004" cy="305" r="11.5" fill="#F6F3EE"/>
+<text x="1030" y="313" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">요리 봉사</text>
+<text x="840" y="342" fill="#A2441F" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">조리</text>
+<path d="M640 410L1004 515" fill="none" stroke="#D3CBC0" stroke-width="2"/>
+<circle cx="1004" cy="515" r="14.5" fill="#A2441F"/>
+<circle cx="1004" cy="515" r="11.5" fill="#F6F3EE"/>
+<text x="1030" y="523" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">재료 기부처</text>
+<text x="840" y="458" fill="#A2441F" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">재료</text>
+<path d="M640 410L640 620" fill="none" stroke="#D3CBC0" stroke-width="2"/>
+<circle cx="640" cy="620" r="14.5" fill="#A2441F"/>
+<circle cx="640" cy="620" r="11.5" fill="#F6F3EE"/>
+<text x="640" y="664" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">이용 가구</text>
+<text x="656" y="516" fill="#A2441F" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="start">식사</text>
+<path d="M640 410L276 515" fill="none" stroke="#D3CBC0" stroke-width="2"/>
+<circle cx="276" cy="515" r="14.5" fill="#A2441F"/>
+<circle cx="276" cy="515" r="11.5" fill="#F6F3EE"/>
+<text x="250" y="523" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="end">회계 담당</text>
+<text x="440" y="458" fill="#A2441F" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">정산</text>
+<path d="M640 410L276 305" fill="none" stroke="#D3CBC0" stroke-width="2"/>
+<circle cx="276" cy="305" r="14.5" fill="#A2441F"/>
+<circle cx="276" cy="305" r="11.5" fill="#F6F3EE"/>
+<text x="250" y="313" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="end">동 주민센터</text>
+<text x="440" y="342" fill="#A2441F" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">공간</text>
+<circle cx="640" cy="410" r="61.5" fill="#A2441F"/>
+<circle cx="640" cy="410" r="58.5" fill="#F6F3EE"/>
+<text x="640" y="418" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="middle">공유 부엌</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 60 824 65"><text data-pptx-placeholder-carrier="true" x="72" y="110" fill="#2A2420" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

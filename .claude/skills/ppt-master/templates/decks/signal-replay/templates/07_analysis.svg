@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="signal-replay-master" data-pptx-master-name="신호 재생" data-pptx-layout="07_analysis" data-pptx-layout-name="경계 조건 재현표">
+<rect width="1280" height="720" fill="#151419" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="66 57 676 66"><text data-pptx-placeholder-carrier="true" x="66" y="108" fill="#F4F0F8" font-family="Pretendard" font-size="51" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M68 165v393" fill="none" stroke="#FFA351" stroke-width="3" />
+<path d="M59 165h18l-9 12Z" fill="#FFA351" stroke="#FFA351" stroke-width="1" />
+<g id="table-112-177" data-pptx-native="table" data-pptx-fallback-sha256="a25814310ca1d39992ea80c4e286a3c8e92bfd6c4b87fc45a3d3c9e257f5a2eb"><metadata data-pptx-native="table">{"x":112,"y":177,"width":1098,"height":377,"strict_grid":true,"column_widths":[1.52,1.2,1.05,0.9],"columns":[{"text":"확인 항목","fill":"#24212A","color":"#F4F0F8","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"통과 기준","fill":"#24212A","color":"#F4F0F8","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"측정","fill":"#24212A","color":"#F4F0F8","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"판정","fill":"#24212A","color":"#F4F0F8","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"응답 p95","fill":"#151419","color":"#F4F0F8","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"200 ms 이하","fill":"#151419","color":"#F4F0F8","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"193 ms","fill":"#151419","color":"#F4F0F8","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"통과","fill":"#151419","color":"#F4F0F8","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"이력 누락","fill":"#24212A","color":"#F4F0F8","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"0건","fill":"#24212A","color":"#F4F0F8","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"0건","fill":"#24212A","color":"#F4F0F8","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"통과","fill":"#24212A","color":"#F4F0F8","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"이력 소진","fill":"#151419","color":"#F4F0F8","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"60초 이내","fill":"#151419","color":"#F4F0F8","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"43초","fill":"#151419","color":"#F4F0F8","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"통과","fill":"#151419","color":"#F4F0F8","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#4E4658","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="112" y="177" width="357.37901498929335" height="94.25" fill="#24212A" />
+<path d="M112 177h357.37901498929335" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="130" y="233.125" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">확인 항목</text>
+<rect x="469.37901498929335" y="177" width="282.1413276231263" height="94.25" fill="#24212A" />
+<path d="M469.37901498929335 177h282.1413276231263" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="487.37901498929335" y="233.125" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">통과 기준</text>
+<rect x="751.5203426124197" y="177" width="246.87366167023558" height="94.25" fill="#24212A" />
+<path d="M751.5203426124197 177h246.87366167023558" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="980.3940042826553" y="233.125" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">측정</text>
+<rect x="998.394004282655" y="177" width="211.60599571734477" height="94.25" fill="#24212A" />
+<path d="M998.394004282655 177h211.60599571734477" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="1016.394004282655" y="233.125" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">판정</text>
+<rect x="112" y="271.25" width="357.37901498929335" height="94.25" fill="#151419" />
+<path d="M112 271.25h357.37901498929335" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="130" y="327.375" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">응답 p95</text>
+<rect x="469.37901498929335" y="271.25" width="282.1413276231263" height="94.25" fill="#151419" />
+<path d="M469.37901498929335 271.25h282.1413276231263" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="487.37901498929335" y="327.375" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">200 ms 이하</text>
+<rect x="751.5203426124197" y="271.25" width="246.87366167023558" height="94.25" fill="#151419" />
+<path d="M751.5203426124197 271.25h246.87366167023558" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="980.3940042826553" y="327.375" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">193 ms</text>
+<rect x="998.394004282655" y="271.25" width="211.60599571734477" height="94.25" fill="#151419" />
+<path d="M998.394004282655 271.25h211.60599571734477" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="1016.394004282655" y="327.375" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">통과</text>
+<rect x="112" y="365.5" width="357.37901498929335" height="94.25" fill="#24212A" />
+<path d="M112 365.5h357.37901498929335" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="130" y="421.625" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">이력 누락</text>
+<rect x="469.37901498929335" y="365.5" width="282.1413276231263" height="94.25" fill="#24212A" />
+<path d="M469.37901498929335 365.5h282.1413276231263" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="487.37901498929335" y="421.625" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">0건</text>
+<rect x="751.5203426124197" y="365.5" width="246.87366167023558" height="94.25" fill="#24212A" />
+<path d="M751.5203426124197 365.5h246.87366167023558" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="980.3940042826553" y="421.625" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">0건</text>
+<rect x="998.394004282655" y="365.5" width="211.60599571734477" height="94.25" fill="#24212A" />
+<path d="M998.394004282655 365.5h211.60599571734477" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="1016.394004282655" y="421.625" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">통과</text>
+<rect x="112" y="459.75" width="357.37901498929335" height="94.25" fill="#151419" />
+<path d="M112 459.75h357.37901498929335" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="130" y="515.875" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">이력 소진</text>
+<rect x="469.37901498929335" y="459.75" width="282.1413276231263" height="94.25" fill="#151419" />
+<path d="M469.37901498929335 459.75h282.1413276231263" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="487.37901498929335" y="515.875" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">60초 이내</text>
+<rect x="751.5203426124197" y="459.75" width="246.87366167023558" height="94.25" fill="#151419" />
+<path d="M751.5203426124197 459.75h246.87366167023558" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="980.3940042826553" y="515.875" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">43초</text>
+<rect x="998.394004282655" y="459.75" width="211.60599571734477" height="94.25" fill="#151419" />
+<path d="M998.394004282655 459.75h211.60599571734477" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="1016.394004282655" y="515.875" fill="#F4F0F8" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">통과</text>
+</g><text x="113" y="648" fill="#DFD8E5" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">동시 요청 40건을 10분간 반복한 결과입니다.</text>
+</svg>

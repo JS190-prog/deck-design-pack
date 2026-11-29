@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="kiln-mark-master" data-pptx-master-name="가마 자국" data-pptx-layout="03_detail" data-pptx-layout-name="기공 확대 단면">
+<rect width="1280" height="720" fill="#2F1C20" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<path d="M0 273L549 234 681 270 726 381 669 611 0 675Z" fill="#774336" stroke="none" stroke-width="0"/>
+<path d="M0 273L549 234 681 270 706 333 0 397Z" fill="#F99972" stroke="none" stroke-width="0"/>
+<circle cx="73" cy="457" r="10" fill="#FFEFE0"/>
+<circle cx="128" cy="506" r="17" fill="#FFEFE0"/>
+<circle cx="194" cy="435" r="8" fill="#FFEFE0"/>
+<circle cx="268" cy="559" r="14" fill="#FFEFE0"/>
+<circle cx="317" cy="485" r="10" fill="#FFEFE0"/>
+<circle cx="382" cy="559" r="7" fill="#FFEFE0"/>
+<circle cx="483" cy="432" r="8" fill="#FFEFE0"/>
+<circle cx="554" cy="540" r="12" fill="#FFEFE0"/>
+<circle cx="590" cy="416" r="8" fill="#FFEFE0"/>
+<path d="M658 294H822L860 256H1200" fill="none" stroke="#F99972" stroke-width="3"/>
+<path d="M590 416H786L842 468H1200" fill="none" stroke="#F99972" stroke-width="3"/>
+<text x="857" y="224" fill="#F99972" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">겉면 / 유약층</text>
+<text x="857" y="294" fill="#F4D0BB" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">표면을 얇게 덮습니다.</text>
+<text x="858" y="437" fill="#F99972" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">몸체 / 기공</text>
+<text x="857" y="506" fill="#F4D0BB" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">물을 머금을 수 있는 공간입니다.</text>
+<text x="71" y="626" fill="#FFEFE0" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">1,190 ℃ 시편 개념도</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="65 67 543 66"><text data-pptx-placeholder-carrier="true" x="65" y="120" fill="#FFEFE0" font-family="Pretendard" font-size="53" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

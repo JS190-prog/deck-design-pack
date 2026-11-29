@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="index-drawer-master" data-pptx-master-name="색인 서랍" data-pptx-layout="01_cover" data-pptx-layout-name="겹친 접수 봉투 표지">
+<rect width="1280" height="720" fill="#F7F2E3" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<path d="M505 175h585l20 -28h114v452h-719Z" fill="#A6BC86" stroke="#B9BDA8" stroke-width="2"/>
+<text x="1168" y="169" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">생 03</text>
+<path d="M395 215h610l20 -28h114v454h-744Z" fill="#E5E1D3" stroke="#B9BDA8" stroke-width="2"/>
+<text x="1083" y="209" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">상 02</text>
+<path d="M53 255h819l20 -28h114v436h-953Z" fill="#E5E1D3" stroke="#B9BDA8" stroke-width="2"/>
+<text x="950" y="249" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">거 01</text>
+<rect x="677" y="347" width="285" height="199" fill="#F7F2E3"/>
+<rect x="684.125" y="354.164" width="270.75" height="173.13" fill="#A6BC86"/>
+<path d="M684.125 527.294L813.8 440.53L839.45 440.53L954.875 527.294Z" fill="#E5E1D3" stroke="none" stroke-width="1"/>
+<path d="M684.125 386.8L748.25 400.73L748.25 482.32000000000005L684.125 510.17999999999995Z" fill="#303B33" stroke="none" stroke-width="1"/>
+<path d="M748.25 400.73L808.1 422.62L808.1 456.45L748.25 482.32000000000005Z" fill="#3D6748" stroke="none" stroke-width="1"/>
+<path d="M954.875 394.76L850.85 422.62L850.85 460.43L954.875 518.14Z" fill="#536354" stroke="none" stroke-width="1"/>
+<path d="M684.125 432.57L748.25 436.55L782.45 442.52L782.45 452.47L742.55 446.5L684.125 452.47Z" fill="#E5E1D3" stroke="none" stroke-width="1"/>
+<path d="M954.875 428.59L885.05 434.56L853.7 444.51L853.7 452.47L910.7 448.49L954.875 454.46000000000004Z" fill="#F7F2E3" stroke="none" stroke-width="1"/>
+<rect x="703.22" y="460.43" width="17.099999999999998" height="31.243" fill="#B9BDA8"/>
+<rect x="896.45" y="458.44" width="21.375" height="25.87" fill="#303B33"/>
+<rect x="924.95" y="470.38" width="13.395" height="28.656" fill="#303B33"/>
+<rect x="809.525" y="421.625" width="40.754999999999995" height="10.746" fill="#303B33"/>
+<rect x="811.8050000000001" y="432.371" width="4.2749999999999995" height="11.741" fill="#303B33"/>
+<rect x="844.01" y="432.371" width="4.2749999999999995" height="12.935" fill="#303B33"/>
+<text x="829.475" y="429.38599999999997" fill="#F7F2E3" font-family="Pretendard" font-size="6.27" font-weight="800" text-anchor="middle">시장 입구</text>
+<path d="M788.15 526.896L823.775 461.823L826.625 461.823L799.55 526.896Z" fill="#B9BDA8" stroke="none" stroke-width="1"/>
+<rect x="694" y="534" width="119.69999999999999" height="2" fill="#B9BDA8"/>
+<text x="83" y="313" fill="#3D6748" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">동네 사진 기증 기록</text>
+<text x="82" y="410" fill="#303B33" font-family="Pretendard" font-size="76" font-weight="900" text-anchor="start">오래된</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 415 568 120"><text data-pptx-placeholder-carrier="true" x="80" y="517" fill="#303B33" font-family="Pretendard" font-size="101" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="84" y="610" fill="#415046" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="start">첫 기증분 107장 · 접수에서 열람까지</text>
+</svg>

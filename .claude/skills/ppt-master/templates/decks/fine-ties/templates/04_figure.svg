@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="fine-ties-master" data-pptx-master-name="가는 이음" data-pptx-layout="04_figure" data-pptx-layout-name="책임 점 표">
+<rect width="1280" height="720" fill="#F6F3EE" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="480" y="196" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">재료 확인</text>
+<text x="640" y="196" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">메뉴</text>
+<text x="800" y="196" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">조리</text>
+<text x="960" y="196" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">식사 안내</text>
+<text x="1120" y="196" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">정산</text>
+<path d="M480 214V620M640 214V620M800 214V620M960 214V620M1120 214V620" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<text x="72" y="269" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">운영 간사</text>
+<path d="M72 295H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<circle cx="480" cy="260" r="13" fill="#A2441F"/>
+<circle cx="640" cy="260" r="13" fill="#A2441F"/>
+<circle cx="800" cy="260" r="12.5" fill="#A2441F"/>
+<circle cx="800" cy="260" r="9.5" fill="#F6F3EE"/>
+<circle cx="960" cy="260" r="13" fill="#A2441F"/>
+<circle cx="1120" cy="260" r="12.5" fill="#A2441F"/>
+<circle cx="1120" cy="260" r="9.5" fill="#F6F3EE"/>
+<text x="72" y="339" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">요리 봉사</text>
+<path d="M72 365H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<circle cx="640" cy="330" r="12.5" fill="#A2441F"/>
+<circle cx="640" cy="330" r="9.5" fill="#F6F3EE"/>
+<circle cx="800" cy="330" r="13" fill="#A2441F"/>
+<circle cx="960" cy="330" r="12.5" fill="#A2441F"/>
+<circle cx="960" cy="330" r="9.5" fill="#F6F3EE"/>
+<text x="72" y="409" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">재료 기부처</text>
+<path d="M72 435H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<circle cx="480" cy="400" r="12.5" fill="#A2441F"/>
+<circle cx="480" cy="400" r="9.5" fill="#F6F3EE"/>
+<text x="72" y="479" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">이용 가구</text>
+<path d="M72 505H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<circle cx="640" cy="470" r="12.5" fill="#A2441F"/>
+<circle cx="640" cy="470" r="9.5" fill="#F6F3EE"/>
+<circle cx="800" cy="470" r="12.5" fill="#A2441F"/>
+<circle cx="800" cy="470" r="9.5" fill="#F6F3EE"/>
+<text x="72" y="549" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">회계 담당</text>
+<path d="M72 575H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<circle cx="1120" cy="540" r="13" fill="#A2441F"/>
+<text x="72" y="619" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">동 주민센터</text>
+<path d="M72 645H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<circle cx="480" cy="610" r="12.5" fill="#A2441F"/>
+<circle cx="480" cy="610" r="9.5" fill="#F6F3EE"/>
+<circle cx="960" cy="610" r="12.5" fill="#A2441F"/>
+<circle cx="960" cy="610" r="9.5" fill="#F6F3EE"/>
+<circle cx="1120" cy="610" r="12.5" fill="#A2441F"/>
+<circle cx="1120" cy="610" r="9.5" fill="#F6F3EE"/>
+<circle cx="84" cy="676" r="11" fill="#A2441F"/>
+<text x="104" y="684" fill="#4E4640" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">책임</text>
+<circle cx="200" cy="676" r="11.5" fill="#A2441F"/>
+<circle cx="200" cy="676" r="8.5" fill="#F6F3EE"/>
+<text x="220" y="684" fill="#4E4640" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">참여</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 60 512 65"><text data-pptx-placeholder-carrier="true" x="72" y="110" fill="#2A2420" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

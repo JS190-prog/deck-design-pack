@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="long-course-master" data-pptx-master-name="긴 항로" data-pptx-layout="06_register" data-pptx-layout-name="배분 원장과 회수 항로">
+<rect width="1280" height="720" fill="#0E1A30" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="table-72-160" data-pptx-native="table" data-pptx-fallback-sha256="210cdf994f67c5c61b20baf5004cbc7704c8db2ecf74cc429a9debc70aebf3a5"><metadata data-pptx-native="table">{"x":72,"y":160,"width":1136,"height":330,"strict_grid":true,"column_widths":[1.1,1.1,0.9,1.1,1],"columns":[{"text":"사업","fill":"#182A47","color":"#F3F5F9","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"5년 투자 (억 원)","fill":"#182A47","color":"#F3F5F9","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"비중 (%)","fill":"#182A47","color":"#F3F5F9","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"기대 수익률 (%)","fill":"#182A47","color":"#F3F5F9","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"회수 시점","fill":"#182A47","color":"#F3F5F9","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"가공 공장","fill":"#0E1A30","color":"#F3F5F9","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"360","fill":"#E9B65C","color":"#0E1A30","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"35","fill":"#0E1A30","color":"#F3F5F9","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"14","fill":"#0E1A30","color":"#F3F5F9","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"2030년","fill":"#0E1A30","color":"#F3F5F9","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"새벽 배송","fill":"#182A47","color":"#F3F5F9","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"280","fill":"#182A47","color":"#F3F5F9","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"27","fill":"#182A47","color":"#F3F5F9","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"11","fill":"#182A47","color":"#F3F5F9","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"2031년","fill":"#182A47","color":"#F3F5F9","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"냉장 창고","fill":"#0E1A30","color":"#F3F5F9","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"230","fill":"#0E1A30","color":"#F3F5F9","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"23","fill":"#0E1A30","color":"#F3F5F9","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"9","fill":"#0E1A30","color":"#F3F5F9","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"2029년","fill":"#0E1A30","color":"#F3F5F9","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"수출 중개","fill":"#182A47","color":"#F3F5F9","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"150","fill":"#182A47","color":"#F3F5F9","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"15","fill":"#182A47","color":"#F3F5F9","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"18","fill":"#182A47","color":"#F3F5F9","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"2030년","fill":"#182A47","color":"#F3F5F9","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#3B4F70","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="72" y="160" width="240.30769230769232" height="66" fill="#182A47" />
+<path d="M72 160h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="90" y="202" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">사업</text>
+<rect x="312.3076923076923" y="160" width="240.30769230769232" height="66" fill="#182A47" />
+<path d="M312.3076923076923 160h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="534.6153846153846" y="202" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">5년 투자 (억 원)</text>
+<rect x="552.6153846153846" y="160" width="196.6153846153846" height="66" fill="#182A47" />
+<path d="M552.6153846153846 160h196.6153846153846" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="731.2307692307693" y="202" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">비중 (%)</text>
+<rect x="749.2307692307692" y="160" width="240.30769230769232" height="66" fill="#182A47" />
+<path d="M749.2307692307692 160h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="971.5384615384614" y="202" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">기대 수익률 (%)</text>
+<rect x="989.5384615384614" y="160" width="218.46153846153845" height="66" fill="#182A47" />
+<path d="M989.5384615384614 160h218.46153846153845" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="1007.5384615384614" y="202" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">회수 시점</text>
+<rect x="72" y="226" width="240.30769230769232" height="66" fill="#0E1A30" />
+<path d="M72 226h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="90" y="268" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">가공 공장</text>
+<rect x="312.3076923076923" y="226" width="240.30769230769232" height="66" fill="#E9B65C" />
+<path d="M312.3076923076923 226h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="534.6153846153846" y="268" fill="#0E1A30" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">360</text>
+<rect x="552.6153846153846" y="226" width="196.6153846153846" height="66" fill="#0E1A30" />
+<path d="M552.6153846153846 226h196.6153846153846" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="731.2307692307693" y="268" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">35</text>
+<rect x="749.2307692307692" y="226" width="240.30769230769232" height="66" fill="#0E1A30" />
+<path d="M749.2307692307692 226h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="971.5384615384614" y="268" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">14</text>
+<rect x="989.5384615384614" y="226" width="218.46153846153845" height="66" fill="#0E1A30" />
+<path d="M989.5384615384614 226h218.46153846153845" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="1007.5384615384614" y="268" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">2030년</text>
+<rect x="72" y="292" width="240.30769230769232" height="66" fill="#182A47" />
+<path d="M72 292h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="90" y="334" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">새벽 배송</text>
+<rect x="312.3076923076923" y="292" width="240.30769230769232" height="66" fill="#182A47" />
+<path d="M312.3076923076923 292h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="534.6153846153846" y="334" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">280</text>
+<rect x="552.6153846153846" y="292" width="196.6153846153846" height="66" fill="#182A47" />
+<path d="M552.6153846153846 292h196.6153846153846" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="731.2307692307693" y="334" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">27</text>
+<rect x="749.2307692307692" y="292" width="240.30769230769232" height="66" fill="#182A47" />
+<path d="M749.2307692307692 292h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="971.5384615384614" y="334" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">11</text>
+<rect x="989.5384615384614" y="292" width="218.46153846153845" height="66" fill="#182A47" />
+<path d="M989.5384615384614 292h218.46153846153845" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="1007.5384615384614" y="334" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">2031년</text>
+<rect x="72" y="358" width="240.30769230769232" height="66" fill="#0E1A30" />
+<path d="M72 358h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="90" y="400" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">냉장 창고</text>
+<rect x="312.3076923076923" y="358" width="240.30769230769232" height="66" fill="#0E1A30" />
+<path d="M312.3076923076923 358h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="534.6153846153846" y="400" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">230</text>
+<rect x="552.6153846153846" y="358" width="196.6153846153846" height="66" fill="#0E1A30" />
+<path d="M552.6153846153846 358h196.6153846153846" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="731.2307692307693" y="400" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">23</text>
+<rect x="749.2307692307692" y="358" width="240.30769230769232" height="66" fill="#0E1A30" />
+<path d="M749.2307692307692 358h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="971.5384615384614" y="400" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">9</text>
+<rect x="989.5384615384614" y="358" width="218.46153846153845" height="66" fill="#0E1A30" />
+<path d="M989.5384615384614 358h218.46153846153845" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="1007.5384615384614" y="400" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">2029년</text>
+<rect x="72" y="424" width="240.30769230769232" height="66" fill="#182A47" />
+<path d="M72 424h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="90" y="466" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">수출 중개</text>
+<rect x="312.3076923076923" y="424" width="240.30769230769232" height="66" fill="#182A47" />
+<path d="M312.3076923076923 424h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="534.6153846153846" y="466" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">150</text>
+<rect x="552.6153846153846" y="424" width="196.6153846153846" height="66" fill="#182A47" />
+<path d="M552.6153846153846 424h196.6153846153846" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="731.2307692307693" y="466" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">15</text>
+<rect x="749.2307692307692" y="424" width="240.30769230769232" height="66" fill="#182A47" />
+<path d="M749.2307692307692 424h240.30769230769232" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="971.5384615384614" y="466" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">18</text>
+<rect x="989.5384615384614" y="424" width="218.46153846153845" height="66" fill="#182A47" />
+<path d="M989.5384615384614 424h218.46153846153845" fill="none" stroke="#3B4F70" stroke-width="1" />
+<text x="1007.5384615384614" y="466" fill="#F3F5F9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">2030년</text>
+</g><text x="72" y="536" fill="#E9B65C" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">회수 항로</text>
+<path d="M72 590H1208" fill="none" stroke="#E9B65C" stroke-width="2" />
+<circle cx="72" cy="590" r="6" fill="#E9B65C" />
+<text x="72" y="572" fill="#D2DBE8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">착수</text>
+<text x="72" y="626" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">2027</text>
+<circle cx="640" cy="590" r="10" fill="#E9B65C" />
+<text x="640" y="572" fill="#D2DBE8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">냉장 창고</text>
+<text x="640" y="626" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">2029</text>
+<circle cx="924" cy="590" r="10" fill="#E9B65C" />
+<text x="924" y="572" fill="#D2DBE8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">가공 · 수출</text>
+<text x="924" y="626" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">2030</text>
+<circle cx="1208" cy="590" r="10" fill="#E9B65C" />
+<text x="1208" y="572" fill="#D2DBE8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="end">새벽 배송</text>
+<text x="1208" y="626" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="end">2031</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 72 671 62"><text data-pptx-placeholder-carrier="true" x="72" y="120" fill="#F3F5F9" font-family="Pretendard" font-size="48" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

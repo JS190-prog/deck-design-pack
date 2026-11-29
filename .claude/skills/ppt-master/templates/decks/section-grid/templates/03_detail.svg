@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="section-grid-master" data-pptx-master-name="단면 격자" data-pptx-layout="03_detail" data-pptx-layout-name="침전통 확대">
+<rect width="1280" height="720" fill="#132847" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="42 32 1196 40"><text data-pptx-placeholder-carrier="true" x="42" y="63" fill="#73CFED" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+
+<path d="M38 92v569M78 92v569M118 92v569M158 92v569M198 92v569M238 92v569M278 92v569M318 92v569M358 92v569M398 92v569M438 92v569M478 92v569M518 92v569M558 92v569M598 92v569M638 92v569M678 92v569M718 92v569M758 92v569M798 92v569M838 92v569M38 92h817M38 132h817M38 172h817M38 212h817M38 252h817M38 292h817M38 332h817M38 372h817M38 412h817M38 452h817M38 492h817M38 532h817M38 572h817M38 612h817M38 652h817" fill="none" stroke="#355679" stroke-width="1"/>
+<path d="M38 92h817v569h-817Z" fill="none" stroke="#4D93B2" stroke-width="2"/>
+
+<path d="M211 199H671V537Q671 559 649 559H233Q211 559 211 537ZM191 199H690M203 554L198 592H230M651 559V601H714" fill="none" stroke="#73CFED" stroke-width="6"/>
+
+<path d="M220 321H660M220 510H660L642 541H236Z" fill="none" stroke="#4D93B2" stroke-width="4"/>
+
+<path d="M657 321H762L848 235H915M657 510H786L850 416H915M715 601H915" fill="none" stroke="#73CFED" stroke-width="2"/>
+
+<circle cx="657" cy="321" r="7" fill="#73CFED"/>
+<circle cx="657" cy="510" r="7" fill="#73CFED"/>
+<circle cx="715" cy="601" r="7" fill="#73CFED"/>
+
+<text x="924" y="230" fill="#F0F5FF" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">정상 수위</text>
+<text x="924" y="273" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">유효 용량 160 L</text>
+
+<text x="924" y="413" fill="#F0F5FF" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">침전물 경계</text>
+<text x="924" y="454" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">바닥 위 60 mm</text>
+
+<text x="924" y="601" fill="#F0F5FF" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">하부 배수</text>
+<text x="924" y="639" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">서비스 밸브 DN25</text>
+</svg>

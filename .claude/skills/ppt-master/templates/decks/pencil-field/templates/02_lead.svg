@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="pencil-field-master" data-pptx-master-name="연필 자국" data-pptx-layout="02_lead" data-pptx-layout-name="준비물과 시험 간격">
+<rect width="1280" height="720" fill="#FAF5DF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="60" y="56" fill="#6B580A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">생활과학 실습   /   준비</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="57 72 543 85"><text data-pptx-placeholder-carrier="true" x="57" y="128" fill="#292C1B" font-family="Pretendard" font-size="53" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M300 449l43 -2 -7 90 -57 0 21 -88M961 449l47 0 15 90 -70 0 8 -90" fill="none" stroke="#292C1B" stroke-width="3"/>
+<path d="M289 533l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M301 533l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M313 533l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M325 533l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M959 533l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M971 533l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M983 533l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M995 533l8 -17" fill="none" stroke="#C9C49E" stroke-width="2"/>
+<path d="M291 447Q620 442 1001 447M297 451Q626 447 1005 451" fill="none" stroke="#292C1B" stroke-width="5"/>
+<rect x="582" y="372" width="113" height="71" fill="#EDE7CB"/>
+<path d="M575 370h131l-8 74h-114Z" fill="none" stroke="#292C1B" stroke-width="3"/>
+<path d="M317 570H976m-23 -14l23 14 -23 14M339 556l-22 14 22 14" fill="none" stroke="#6B580A" stroke-width="3"/>
+<text x="646" y="631" fill="#6B580A" font-family="Pretendard" font-size="35" font-weight="800" text-anchor="middle">받침 간격 20cm</text>
+<path d="M845 303Q765 276 685 375m-17 -3l17 3 -8 15" fill="none" stroke="#6B580A" stroke-width="3"/>
+<text x="850" y="285" fill="#3F4430" font-family="Pretendard" font-size="27" font-weight="700" text-anchor="start">접시를 중앙에</text>
+<text x="58" y="247" fill="#3F4430" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">종이 규격 · A4 80g/㎡</text>
+</svg>

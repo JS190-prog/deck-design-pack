@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="threshold-strip-master" data-pptx-master-name="경계띠" data-pptx-layout="04_figure" data-pptx-layout-name="초과 원인 구간 분해">
+<rect width="1280" height="720" fill="#F3F2EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="55" y="60" fill="#9F2636" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">보관 환경 점검   /   04</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 90 618 110"><text data-pptx-placeholder-carrier="true" x="52" y="179" fill="#262226" font-family="Pretendard" font-size="90" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<rect x="58" y="276" width="487" height="194" fill="#262226"/>
+<rect x="545" y="276" width="326" height="194" fill="#E6E3E0"/>
+<rect x="871" y="276" width="325" height="194" fill="#9F2636"/>
+<rect x="867" y="232" width="6" height="312" fill="#9F2636"/>
+<text x="79" y="379" fill="#F3F2EF" font-family="Pretendard" font-size="76" font-weight="900" text-anchor="start">18</text>
+<text x="79" y="435" fill="#F3F2EF" font-family="Pretendard" font-size="27" font-weight="700" text-anchor="start">입고 검수</text>
+<text x="573" y="379" fill="#262226" font-family="Pretendard" font-size="76" font-weight="900" text-anchor="start">12</text>
+<text x="573" y="435" fill="#262226" font-family="Pretendard" font-size="27" font-weight="700" text-anchor="start">포장재 반출</text>
+<text x="904" y="379" fill="#F3F2EF" font-family="Pretendard" font-size="76" font-weight="900" text-anchor="start">12</text>
+<text x="904" y="435" fill="#F3F2EF" font-family="Pretendard" font-size="27" font-weight="700" text-anchor="start">수레 대기</text>
+<text x="58" y="598" fill="#423D3E" font-family="Pretendard" font-size="28" font-weight="600" text-anchor="start">수레가 준비되기 전에 문부터 연 것이 지연 구간입니다.</text>
+</svg>

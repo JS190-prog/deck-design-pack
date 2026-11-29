@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="heat-horizon-master" data-pptx-master-name="열의 지평선" data-pptx-layout="01_cover" data-pptx-layout-name="온도 경계 전면 표지">
+<rect width="1280" height="720" fill="#1E1645" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<defs><linearGradient id="heat" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#1E1645"/><stop offset="57%" stop-color="#5A2048"/><stop offset="100%" stop-color="#863328"/></linearGradient><linearGradient id="range" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#C14773"/><stop offset="57%" stop-color="#F58D53"/><stop offset="100%" stop-color="#FFD578"/></linearGradient></defs><rect id="slide-background" x="0" y="0" width="1280" height="720" fill="url(#heat)"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="67 172 886 130"><text data-pptx-placeholder-carrier="true" x="67" y="272" fill="#FFF5EC" font-family="Pretendard" font-size="100" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="72" y="131" fill="#FFD578" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">공동 세탁소 에너지 로드맵 2027–2029</text>
+<text x="70" y="333" fill="#FFF5EC" font-family="Pretendard" font-size="28" font-weight="600" text-anchor="start">버려지는 배수열을 다음 세탁의 온수로</text>
+<path d="M0 584L263 523L723 488L1280 399V583L723 563L263 569L0 604Z" fill="url(#range)" stroke="none" stroke-width="0"/>
+<text x="71" y="661" fill="#FFF5EC" font-family="Pretendard" font-size="23" font-weight="700" text-anchor="start">한 대의 실증에서 세탁소 전체로</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="platform-steps-master" data-pptx-master-name="입체 작업장" data-pptx-layout="08_closing" data-pptx-layout-name="마감 역방향 확인">
+<rect width="1280" height="720" fill="#EFF7F3" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="54" y="57" fill="#14647C" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">공동 선별장   /   08</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 67 521 74"><text data-pptx-placeholder-carrier="true" x="54" y="122" fill="#193641" font-family="Pretendard" font-size="49" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<path d="M827 245l109 -54.5 246 123 -109 54.5Z" fill="#DAE9ED" stroke="#193641" stroke-width="2"/>
+<path d="M827 245l246 123v55l-246 -123Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M1073 368l109 -54.5v55l-109 54.5Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<text x="827" y="191" fill="#193641" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">1   출고 수레 인계</text>
+<path d="M475 360l109 -54.5 246 123 -109 54.5Z" fill="#DAE9ED" stroke="#193641" stroke-width="2"/>
+<path d="M475 360l246 123v38l-246 -123Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M721 483l109 -54.5v38l-109 54.5Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<text x="475" y="306" fill="#193641" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">2   선별 기록 마감</text>
+<path d="M122 479l109 -54.5 246 123 -109 54.5Z" fill="#DAE9ED" stroke="#193641" stroke-width="2"/>
+<path d="M122 479l246 123v24l-246 -123Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M368 602l109 -54.5v24l-109 54.5Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<text x="122" y="425" fill="#193641" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">3   접수대 비우기</text>
+<path d="M1024 262L899 312L724 363L599 415L423 473L296 518" fill="none" stroke="#14647C" stroke-width="6"/>
+<text x="55" y="671" fill="#294955" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">예비 슬롯에서 0개를 확인하면 교대를 마칩니다.</text>
+</svg>

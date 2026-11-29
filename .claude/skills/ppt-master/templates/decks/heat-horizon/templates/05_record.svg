@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="heat-horizon-master" data-pptx-master-name="열의 지평선" data-pptx-layout="05_record" data-pptx-layout-name="세척 전후의 성능 굴곡">
+<rect width="1280" height="720" fill="#1E1645" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="67 50 698 74"><text data-pptx-placeholder-carrier="true" x="67" y="107" fill="#FFF5EC" font-family="Pretendard" font-size="57" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<g id="chart-68-155" data-pptx-native="chart" data-pptx-fallback-sha256="ec9a8de18d9460b1fe33992a74cd19ef8e334a88d3eea632e8575ad45217c037"><metadata data-pptx-native="chart">{"x":68,"y":155,"width":1136,"height":418,"type":"line","categories":["1주","2주","3주","세척 후"],"series":[{"name":"회수율 (%)","values":[42,39,35,41]}],"style":{"font_family":"Pretendard","color":"#FFF5EC","background_color":"#2E235C","colors":["#FFD578"]},"axes":{"value":{"minimum":0,"maximum":60,"major_unit":15}},"show_legend":true,"legend_position":"top"}</metadata><rect x="68" y="155" width="1136" height="418" fill="#2E235C" />
+<path d="M130 515h1037" fill="none" stroke="#665778" stroke-width="1" />
+<text x="118" y="521" fill="#F7DCE9" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M130 436.75h1037" fill="none" stroke="#665778" stroke-width="1" />
+<text x="118" y="442.75" fill="#F7DCE9" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">15</text>
+<path d="M130 358.5h1037" fill="none" stroke="#665778" stroke-width="1" />
+<text x="118" y="364.5" fill="#F7DCE9" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">30</text>
+<path d="M130 280.25h1037" fill="none" stroke="#665778" stroke-width="1" />
+<text x="118" y="286.25" fill="#F7DCE9" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">45</text>
+<path d="M130 202h1037" fill="none" stroke="#665778" stroke-width="1" />
+<text x="118" y="208" fill="#F7DCE9" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">60</text>
+<text x="130" y="551" fill="#FFF5EC" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">1주</text>
+<text x="475.6666666666667" y="551" fill="#FFF5EC" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">2주</text>
+<text x="821.3333333333334" y="551" fill="#FFF5EC" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">3주</text>
+<text x="1167" y="551" fill="#FFF5EC" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">세척 후</text>
+<path d="M130 295.90000000000003L475.6666666666667 311.55L821.3333333333334 332.41666666666663L1167 301.1166666666667" fill="none" stroke="#FFD578" stroke-width="4" />
+<circle cx="130" cy="295.90000000000003" r="6" fill="#FFD578" />
+<circle cx="475.6666666666667" cy="311.55" r="6" fill="#FFD578" />
+<circle cx="821.3333333333334" cy="332.41666666666663" r="6" fill="#FFD578" />
+<circle cx="1167" cy="301.1166666666667" r="6" fill="#FFD578" />
+<rect x="150" y="176" width="25" height="5" fill="#FFD578" />
+<text x="186" y="186" fill="#FFF5EC" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">회수율 (%)</text>
+</g><text x="69" y="657" fill="#F7DCE9" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="start">3주째 회수율이 35%에 도달하면 장비를 세척합니다.</text>
+</svg>

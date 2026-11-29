@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="jump-pattern-master" data-pptx-master-name="튀는 무늬" data-pptx-layout="02_lead" data-pptx-layout-name="몸으로 읽는 기호 사전">
+<rect width="1280" height="720" fill="#FFF3FB" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="58 49 523 69"><text data-pptx-placeholder-carrier="true" x="58" y="102" fill="#331D44" font-family="Pretendard" font-size="53" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M136 483L382 270L683 506L1023 250" fill="none" stroke="#D4A8CE" stroke-width="47"/>
+<circle cx="163" cy="478" r="62.1" fill="#8C205F"/>
+<path d="M496.15 500l80.85 -140.25 80.85 140.25Z" fill="#FFC145" stroke="#331D44" stroke-width="6.6"/>
+<rect x="960.2" y="237.4" width="117.6" height="25.2" fill="#331D44"/>
+<text x="61" y="604" fill="#331D44" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">손뼉</text>
+<text x="61" y="650" fill="#533A64" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">양손을 한 번 맞춥니다</text>
+<text x="555" y="282" fill="#331D44" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">발구름</text>
+<text x="555" y="329" fill="#533A64" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">한쪽 발을 한 번 디딥니다</text>
+<text x="958" y="426" fill="#331D44" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">쉼</text>
+<text x="958" y="474" fill="#533A64" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">소리 없이 한 박 쉽니다</text>
+</svg>

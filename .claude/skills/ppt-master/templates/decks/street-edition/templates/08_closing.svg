@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="street-edition-master" data-pptx-master-name="골목판" data-pptx-layout="08_closing" data-pptx-layout-name="다음 호 예고">
+<rect width="1280" height="720" fill="#F7F0DB" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="54" y="73" fill="#322920" font-family="Pretendard" font-size="33" font-weight="900" text-anchor="start">골목판      /      다음 호</text>
+<rect x="54" y="102" width="1172" height="8" fill="#884322"/>
+
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 150 1172 147"><text data-pptx-placeholder-carrier="true" x="54" y="268" fill="#322920" font-family="Pretendard" font-size="95" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="55" y="351" fill="#884322" font-family="Pretendard" font-size="57" font-weight="800" text-anchor="start">다시 작업대를 엽니다</text>
+
+<rect x="0" y="425" width="1280" height="295" fill="#EAE0C5"/>
+<path d="M0 425H1280" fill="none" stroke="#884322" stroke-width="3"/>
+
+<text x="54" y="525" fill="#322920" font-family="Pretendard" font-size="67" font-weight="900" text-anchor="start">09:00</text>
+<text x="330" y="517" fill="#322920" font-family="Pretendard" font-size="39" font-weight="800" text-anchor="start">개장 · 첫 주와 같은 골목</text>
+
+<text x="55" y="618" fill="#4C4033" font-family="Pretendard" font-size="30" font-weight="600" text-anchor="start">대기 접수표를 가져오세요. 가전은 어댑터를 함께 챙겨 주세요.</text>
+</svg>

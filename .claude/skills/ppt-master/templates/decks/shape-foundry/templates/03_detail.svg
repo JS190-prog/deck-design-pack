@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="shape-foundry-master" data-pptx-master-name="도형 공방" data-pptx-layout="03_detail" data-pptx-layout-name="맞물림 단면과 회전">
+<rect width="1280" height="720" fill="#EDF2F9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="60" y="62" fill="#1453A8" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">모듈 조명   /   결합</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="56 81 535 95"><text data-pptx-placeholder-carrier="true" x="54" y="154" fill="#212C44" font-family="Pretendard" font-size="63" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<circle cx="605" cy="372" r="170" fill="#D9E8F8"/>
+<path d="M606 214A158 158 0 0 1 764 372" fill="none" stroke="#1453A8" stroke-width="5"/>
+<path d="M752 352L764 372 781 355" fill="none" stroke="#1453A8" stroke-width="5"/>
+<circle cx="605" cy="372" r="21" fill="#E98C55"/>
+<rect x="592" y="372" width="26" height="184" fill="#212C44"/>
+<rect x="503" y="553" width="204" height="43" fill="#E98C55"/>
+<path d="M605 223L669 327H541Z" fill="#1453A8" stroke="none" stroke-width="1"/>
+<path d="M454 375H302M749 376H928" fill="none" stroke="#212C44" stroke-width="3"/>
+<text x="60" y="385" fill="#212C44" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">기둥의 결합 축</text>
+<text x="942" y="385" fill="#212C44" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">빛갓의 회전 범위</text>
+<text x="944" y="433" fill="#31435D" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">정면을 0°로 봅니다.</text>
+</svg>
