@@ -1,54 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="heat-horizon-master" data-pptx-master-name="열의 지평선" data-pptx-layout="07_analysis" data-pptx-layout-name="도입 조건 대조표">
-<rect width="1280" height="720" fill="#1E1645" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect width="1280" height="720" fill="#1E1645" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
 <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="67 52 641 70"><text data-pptx-placeholder-carrier="true" x="67" y="106" fill="#FFF5EC" font-family="Pretendard" font-size="54" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
-<g id="table-67-166" data-pptx-native="table"><metadata data-pptx-native="table">{&quot;x&quot;:67,&quot;y&quot;:166,&quot;width&quot;:1145,&quot;height&quot;:425,&quot;strict_grid&quot;:true,&quot;column_widths&quot;:[1.2,1.55,1.3,1.35],&quot;columns&quot;:[{&quot;text&quot;:&quot;확인 항목&quot;,&quot;fill&quot;:&quot;#2E235C&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:true,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;확대 기준&quot;,&quot;fill&quot;:&quot;#2E235C&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:true,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;실증 결과&quot;,&quot;fill&quot;:&quot;#2E235C&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;r&quot;,&quot;bold&quot;:true,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;판정&quot;,&quot;fill&quot;:&quot;#2E235C&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:true,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;}],&quot;rows&quot;:[[{&quot;text&quot;:&quot;가열 전력&quot;,&quot;fill&quot;:&quot;#1E1645&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:false,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;15% 이상 절감&quot;,&quot;fill&quot;:&quot;#1E1645&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:false,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;18% 절감&quot;,&quot;fill&quot;:&quot;#1E1645&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;r&quot;,&quot;bold&quot;:false,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;충족&quot;,&quot;fill&quot;:&quot;#1E1645&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:false,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;}],[{&quot;text&quot;:&quot;세척 시간&quot;,&quot;fill&quot;:&quot;#2E235C&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:false,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;20분 이하&quot;,&quot;fill&quot;:&quot;#2E235C&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:false,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;17분&quot;,&quot;fill&quot;:&quot;#2E235C&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;r&quot;,&quot;bold&quot;:false,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;충족&quot;,&quot;fill&quot;:&quot;#2E235C&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:false,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;}],[{&quot;text&quot;:&quot;정비 교육&quot;,&quot;fill&quot;:&quot;#1E1645&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:true,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;2명 이상 수료&quot;,&quot;fill&quot;:&quot;#1E1645&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:true,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;1명&quot;,&quot;fill&quot;:&quot;#1E1645&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;r&quot;,&quot;bold&quot;:true,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;},{&quot;text&quot;:&quot;수료 추가&quot;,&quot;fill&quot;:&quot;#1E1645&quot;,&quot;color&quot;:&quot;#FFF5EC&quot;,&quot;align&quot;:&quot;l&quot;,&quot;bold&quot;:true,&quot;font_size&quot;:25,&quot;lang&quot;:&quot;ko-KR&quot;}]],&quot;style&quot;:{&quot;band_row&quot;:false,&quot;font_family&quot;:&quot;Pretendard&quot;,&quot;font_size&quot;:25,&quot;border_color&quot;:&quot;#665778&quot;,&quot;border_width&quot;:1,&quot;padding&quot;:16,&quot;lang&quot;:&quot;ko-KR&quot;}}</metadata><rect x="67" y="166" width="254.44444444444443" height="106.25" fill="#2E235C"/>
-<path d="M67 166h254.44444444444443" fill="none" stroke="#665778" stroke-width="1"/>
+<g id="table-67-166" data-pptx-native="table" data-pptx-fallback-sha256="22c6b30374a95360a4aa01d2db03a15e338cdb7547b863cefab1014387eeed35"><metadata data-pptx-native="table">{"x":67,"y":166,"width":1145,"height":425,"strict_grid":true,"column_widths":[1.2,1.55,1.3,1.35],"columns":[{"text":"확인 항목","fill":"#2E235C","color":"#FFF5EC","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"확대 기준","fill":"#2E235C","color":"#FFF5EC","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"실증 결과","fill":"#2E235C","color":"#FFF5EC","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"판정","fill":"#2E235C","color":"#FFF5EC","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"가열 전력","fill":"#1E1645","color":"#FFF5EC","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"15% 이상 절감","fill":"#1E1645","color":"#FFF5EC","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"18% 절감","fill":"#1E1645","color":"#FFF5EC","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"충족","fill":"#1E1645","color":"#FFF5EC","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"세척 시간","fill":"#2E235C","color":"#FFF5EC","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"20분 이하","fill":"#2E235C","color":"#FFF5EC","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"17분","fill":"#2E235C","color":"#FFF5EC","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"충족","fill":"#2E235C","color":"#FFF5EC","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"정비 교육","fill":"#1E1645","color":"#FFF5EC","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"2명 이상 수료","fill":"#1E1645","color":"#FFF5EC","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"1명","fill":"#1E1645","color":"#FFF5EC","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"수료 추가","fill":"#1E1645","color":"#FFF5EC","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#665778","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="67" y="166" width="254.44444444444443" height="106.25" fill="#2E235C" />
+<path d="M67 166h254.44444444444443" fill="none" stroke="#665778" stroke-width="1" />
 <text x="85" y="228.125" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">확인 항목</text>
-<rect x="321.44444444444446" y="166" width="328.6574074074074" height="106.25" fill="#2E235C"/>
-<path d="M321.44444444444446 166h328.6574074074074" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="321.44444444444446" y="166" width="328.6574074074074" height="106.25" fill="#2E235C" />
+<path d="M321.44444444444446 166h328.6574074074074" fill="none" stroke="#665778" stroke-width="1" />
 <text x="339.44444444444446" y="228.125" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">확대 기준</text>
-<rect x="650.1018518518518" y="166" width="275.64814814814815" height="106.25" fill="#2E235C"/>
-<path d="M650.1018518518518 166h275.64814814814815" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="650.1018518518518" y="166" width="275.64814814814815" height="106.25" fill="#2E235C" />
+<path d="M650.1018518518518 166h275.64814814814815" fill="none" stroke="#665778" stroke-width="1" />
 <text x="907.75" y="228.125" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">실증 결과</text>
-<rect x="925.75" y="166" width="286.25" height="106.25" fill="#2E235C"/>
-<path d="M925.75 166h286.25" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="925.75" y="166" width="286.25" height="106.25" fill="#2E235C" />
+<path d="M925.75 166h286.25" fill="none" stroke="#665778" stroke-width="1" />
 <text x="943.75" y="228.125" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">판정</text>
-<rect x="67" y="272.25" width="254.44444444444443" height="106.25" fill="#1E1645"/>
-<path d="M67 272.25h254.44444444444443" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="67" y="272.25" width="254.44444444444443" height="106.25" fill="#1E1645" />
+<path d="M67 272.25h254.44444444444443" fill="none" stroke="#665778" stroke-width="1" />
 <text x="85" y="334.375" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">가열 전력</text>
-<rect x="321.44444444444446" y="272.25" width="328.6574074074074" height="106.25" fill="#1E1645"/>
-<path d="M321.44444444444446 272.25h328.6574074074074" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="321.44444444444446" y="272.25" width="328.6574074074074" height="106.25" fill="#1E1645" />
+<path d="M321.44444444444446 272.25h328.6574074074074" fill="none" stroke="#665778" stroke-width="1" />
 <text x="339.44444444444446" y="334.375" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">15% 이상 절감</text>
-<rect x="650.1018518518518" y="272.25" width="275.64814814814815" height="106.25" fill="#1E1645"/>
-<path d="M650.1018518518518 272.25h275.64814814814815" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="650.1018518518518" y="272.25" width="275.64814814814815" height="106.25" fill="#1E1645" />
+<path d="M650.1018518518518 272.25h275.64814814814815" fill="none" stroke="#665778" stroke-width="1" />
 <text x="907.75" y="334.375" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">18% 절감</text>
-<rect x="925.75" y="272.25" width="286.25" height="106.25" fill="#1E1645"/>
-<path d="M925.75 272.25h286.25" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="925.75" y="272.25" width="286.25" height="106.25" fill="#1E1645" />
+<path d="M925.75 272.25h286.25" fill="none" stroke="#665778" stroke-width="1" />
 <text x="943.75" y="334.375" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">충족</text>
-<rect x="67" y="378.5" width="254.44444444444443" height="106.25" fill="#2E235C"/>
-<path d="M67 378.5h254.44444444444443" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="67" y="378.5" width="254.44444444444443" height="106.25" fill="#2E235C" />
+<path d="M67 378.5h254.44444444444443" fill="none" stroke="#665778" stroke-width="1" />
 <text x="85" y="440.625" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">세척 시간</text>
-<rect x="321.44444444444446" y="378.5" width="328.6574074074074" height="106.25" fill="#2E235C"/>
-<path d="M321.44444444444446 378.5h328.6574074074074" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="321.44444444444446" y="378.5" width="328.6574074074074" height="106.25" fill="#2E235C" />
+<path d="M321.44444444444446 378.5h328.6574074074074" fill="none" stroke="#665778" stroke-width="1" />
 <text x="339.44444444444446" y="440.625" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">20분 이하</text>
-<rect x="650.1018518518518" y="378.5" width="275.64814814814815" height="106.25" fill="#2E235C"/>
-<path d="M650.1018518518518 378.5h275.64814814814815" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="650.1018518518518" y="378.5" width="275.64814814814815" height="106.25" fill="#2E235C" />
+<path d="M650.1018518518518 378.5h275.64814814814815" fill="none" stroke="#665778" stroke-width="1" />
 <text x="907.75" y="440.625" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">17분</text>
-<rect x="925.75" y="378.5" width="286.25" height="106.25" fill="#2E235C"/>
-<path d="M925.75 378.5h286.25" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="925.75" y="378.5" width="286.25" height="106.25" fill="#2E235C" />
+<path d="M925.75 378.5h286.25" fill="none" stroke="#665778" stroke-width="1" />
 <text x="943.75" y="440.625" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">충족</text>
-<rect x="67" y="484.75" width="254.44444444444443" height="106.25" fill="#1E1645"/>
-<path d="M67 484.75h254.44444444444443" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="67" y="484.75" width="254.44444444444443" height="106.25" fill="#1E1645" />
+<path d="M67 484.75h254.44444444444443" fill="none" stroke="#665778" stroke-width="1" />
 <text x="85" y="546.875" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">정비 교육</text>
-<rect x="321.44444444444446" y="484.75" width="328.6574074074074" height="106.25" fill="#1E1645"/>
-<path d="M321.44444444444446 484.75h328.6574074074074" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="321.44444444444446" y="484.75" width="328.6574074074074" height="106.25" fill="#1E1645" />
+<path d="M321.44444444444446 484.75h328.6574074074074" fill="none" stroke="#665778" stroke-width="1" />
 <text x="339.44444444444446" y="546.875" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">2명 이상 수료</text>
-<rect x="650.1018518518518" y="484.75" width="275.64814814814815" height="106.25" fill="#1E1645"/>
-<path d="M650.1018518518518 484.75h275.64814814814815" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="650.1018518518518" y="484.75" width="275.64814814814815" height="106.25" fill="#1E1645" />
+<path d="M650.1018518518518 484.75h275.64814814814815" fill="none" stroke="#665778" stroke-width="1" />
 <text x="907.75" y="546.875" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">1명</text>
-<rect x="925.75" y="484.75" width="286.25" height="106.25" fill="#1E1645"/>
-<path d="M925.75 484.75h286.25" fill="none" stroke="#665778" stroke-width="1"/>
+<rect x="925.75" y="484.75" width="286.25" height="106.25" fill="#1E1645" />
+<path d="M925.75 484.75h286.25" fill="none" stroke="#665778" stroke-width="1" />
 <text x="943.75" y="546.875" fill="#FFF5EC" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">수료 추가</text>
-</g><defs><linearGradient id="heat" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#1E1645"/><stop offset="57%" stop-color="#5A2048"/><stop offset="100%" stop-color="#863328"/></linearGradient><linearGradient id="range" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#C14773"/><stop offset="57%" stop-color="#F58D53"/><stop offset="100%" stop-color="#FFD578"/></linearGradient></defs><rect x="67" y="618" width="1145" height="9" fill="url(#range)"/>
+</g><defs><linearGradient id="heat" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#1E1645" /><stop offset="57%" stop-color="#5A2048" /><stop offset="100%" stop-color="#863328" /></linearGradient><linearGradient id="range" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#C14773" /><stop offset="57%" stop-color="#F58D53" /><stop offset="100%" stop-color="#FFD578" /></linearGradient></defs><rect x="67" y="618" width="1145" height="9" fill="url(#range)" />
 <text x="68" y="674" fill="#F7DCE9" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">정비자 한 사람이 더 교육을 마친 뒤 설치 일정을 잡습니다.</text>
 </svg>
