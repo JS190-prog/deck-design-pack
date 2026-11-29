@@ -3,15 +3,15 @@
 <text x="54" y="58" fill="#884322" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">골목판   /   숫자로 읽는 골목</text>
 <rect x="54" y="78" width="1172" height="3" fill="#884322"/>
 
-<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 94 1172 96"><text data-pptx-placeholder-carrier="true" x="54" y="173" fill="#322920" font-family="Pretendard" font-size="64" font-weight="850" text-anchor="start">{{TITLE}}</text></g>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 94 1172 96"><text data-pptx-placeholder-carrier="true" x="54" y="173" fill="#322920" font-family="Pretendard" font-size="64" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
 
-<text x="54" y="226" fill="#4C4033" font-family="Pretendard" font-size="28" font-weight="550" text-anchor="start">품목별 수리 완료율   ·   완료 ÷ 접수</text>
+<text x="54" y="226" fill="#4C4033" font-family="Pretendard" font-size="28" font-weight="600" text-anchor="start">품목별 수리 완료율   ·   완료 ÷ 접수</text>
 
 <path d="M320 274V538M730 274V538M1140 274V538M320 315H1140M320 402H1140M320 489H1140" fill="none" stroke="#C4B08E" stroke-width="2"/>
 
-<text x="53" y="327" fill="#322920" font-family="Pretendard" font-size="31" font-weight="780" text-anchor="start">자전거</text>
-<text x="53" y="414" fill="#322920" font-family="Pretendard" font-size="31" font-weight="780" text-anchor="start">생활 소품</text>
-<text x="53" y="501" fill="#322920" font-family="Pretendard" font-size="31" font-weight="780" text-anchor="start">소형 가전</text>
+<text x="53" y="327" fill="#322920" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">자전거</text>
+<text x="53" y="414" fill="#322920" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">생활 소품</text>
+<text x="53" y="501" fill="#322920" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">소형 가전</text>
 
 <path d="M320 315H1037M320 402H1058M320 489H906" fill="none" stroke="#884322" stroke-width="8"/>
 
@@ -26,5 +26,5 @@
 <text x="1140" y="571" fill="#4C4033" font-family="Pretendard" font-size="21" font-weight="500" text-anchor="middle">100%</text>
 
 <rect x="54" y="610" width="1172" height="2" fill="#884322"/>
-<text x="54" y="658" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="550" text-anchor="start">다음 장터에는 전원 어댑터 규격을 접수 단계에서 기록한다.</text>
+<text x="54" y="658" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">다음 장터에는 전원 어댑터 규격을 접수 단계에서 기록한다.</text>
 </svg>

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="count-circuit-master" data-pptx-master-name="수치 회로" data-pptx-layout="04_figure" data-pptx-layout-name="상태 분해">
 <rect width="1280" height="720" fill="#142429" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
-<text x="57" y="69" fill="#69E4BA" font-family="Pretendard" font-size="27" font-weight="820" text-anchor="start">수치 회로   /   회수 후 상태</text>
+<text x="57" y="69" fill="#69E4BA" font-family="Pretendard" font-size="27" font-weight="800" text-anchor="start">수치 회로   /   회수 후 상태</text>
 
-<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="55 103 1170 90"><text data-pptx-placeholder-carrier="true" x="55" y="178" fill="#F4F7EB" font-family="Pretendard" font-size="64" font-weight="850" text-anchor="start">{{TITLE}}</text></g>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="55 103 1170 90"><text data-pptx-placeholder-carrier="true" x="55" y="178" fill="#F4F7EB" font-family="Pretendard" font-size="64" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
 
 <rect x="57" y="248" width="868" height="205" fill="#69E4BA"/>
 <rect x="928" y="248" width="198" height="205" fill="#3F9F8C"/>
@@ -12,12 +12,12 @@
 <text x="224" y="363" fill="#142429" font-family="Pretendard" font-size="37" font-weight="800" text-anchor="start">즉시 재투입</text>
 
 <text x="952" y="370" fill="#142429" font-family="Pretendard" font-size="53" font-weight="900" text-anchor="start">21</text>
-<text x="1151" y="366" fill="#F4F7EB" font-family="Pretendard" font-size="36" font-weight="890" text-anchor="start">11</text>
+<text x="1151" y="366" fill="#F4F7EB" font-family="Pretendard" font-size="36" font-weight="900" text-anchor="start">11</text>
 
 <text x="58" y="529" fill="#69E4BA" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">92  바로 배차</text>
 <text x="470" y="529" fill="#F4F7EB" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">21  세척 대기</text>
 <text x="891" y="529" fill="#F4F7EB" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">11  파손 점검</text>
 
 <path d="M58 572H1223" fill="none" stroke="#38545A" stroke-width="2"/>
-<text x="58" y="624" fill="#D7E6DE" font-family="Pretendard" font-size="26" font-weight="550" text-anchor="start">회수한 124개 중 세척 예정분까지 처리하면 113개를 다시 투입할 수 있습니다.</text>
+<text x="58" y="624" fill="#D7E6DE" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">회수한 124개 중 세척 예정분까지 처리하면 113개를 다시 투입할 수 있습니다.</text>
 </svg>

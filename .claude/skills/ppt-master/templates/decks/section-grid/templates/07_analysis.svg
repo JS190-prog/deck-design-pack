@@ -7,15 +7,15 @@
 <text x="67" y="87" fill="#73CFED" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">단면 격자     L–07   /   정원 공급 기준</text>
 
 <text x="60" y="409" fill="#73CFED" font-family="Pretendard" font-size="210" font-weight="900" text-anchor="start">180</text>
-<text x="491" y="404" fill="#F0F5FF" font-family="Pretendard" font-size="66" font-weight="850" text-anchor="start">L</text>
+<text x="491" y="404" fill="#F0F5FF" font-family="Pretendard" font-size="66" font-weight="900" text-anchor="start">L</text>
 
-<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="70 448 565 55"><text data-pptx-placeholder-carrier="true" x="70" y="490" fill="#F0F5FF" font-family="Pretendard" font-size="34" font-weight="780" text-anchor="start">{{TITLE}}</text></g>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="70 448 565 55"><text data-pptx-placeholder-carrier="true" x="70" y="490" fill="#F0F5FF" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
 
 <path d="M737 197V603H1121V197M737 315H1121M737 452H1121M783 581H1076" fill="none" stroke="#73CFED" stroke-width="4"/>
 
 <text x="1104" y="298" fill="#F0F5FF" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="end">240 L  최대</text>
 <text x="1104" y="437" fill="#F0F5FF" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="end">180 L  사용 기준</text>
-<text x="1104" y="564" fill="#D7E4F4" font-family="Pretendard" font-size="24" font-weight="650" text-anchor="end">출수구</text>
+<text x="1104" y="564" fill="#D7E4F4" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="end">출수구</text>
 
-<text x="70" y="625" fill="#D7E4F4" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">가상 시운전 값 · 03번 탱크 기준</text>
+<text x="70" y="625" fill="#D7E4F4" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">가상 시운전 값 · 03번 탱크 기준</text>
 </svg>

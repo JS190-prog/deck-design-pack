@@ -4,7 +4,7 @@
 <path d="M37 39h1206v635h-1206Z" fill="none" stroke="#4D93B2" stroke-width="2"/>
 
 <text x="63" y="88" fill="#73CFED" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">우수 저장 설비   /   개념 설계</text>
-<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="60 96 1160 110"><text data-pptx-placeholder-carrier="true" x="60" y="183" fill="#F0F5FF" font-family="Pretendard" font-size="78" font-weight="850" text-anchor="start">{{TITLE}}</text></g>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="60 96 1160 110"><text data-pptx-placeholder-carrier="true" x="60" y="183" fill="#F0F5FF" font-family="Pretendard" font-size="78" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
 
 <path d="M155 502V285H417V502ZM476 502V318H749V502ZM809 502V257H1124V502ZM417 353H476M749 391H809M155 307H81M1124 425H1199" fill="none" stroke="#73CFED" stroke-width="6"/>
 
@@ -16,10 +16,10 @@
 
 <path d="M155 519V587M1124 519V587M155 566H1124M155 566L176 556M155 566L176 576M1124 566L1103 556M1124 566L1103 576" fill="none" stroke="#73CFED" stroke-width="2"/>
 
-<text x="639" y="551" fill="#D7E4F4" font-family="Pretendard" font-size="22" font-weight="650" text-anchor="middle">3 600 mm   /   설치 전체 폭</text>
+<text x="639" y="551" fill="#D7E4F4" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="middle">3 600 mm   /   설치 전체 폭</text>
 
 <rect x="736" y="602" width="493" height="60" fill="#203D60"/>
-<text x="755" y="641" fill="#73CFED" font-family="Pretendard" font-size="23" font-weight="750" text-anchor="start">A–01    우수 계통    개념 단면 1:20</text>
+<text x="755" y="641" fill="#73CFED" font-family="Pretendard" font-size="23" font-weight="800" text-anchor="start">A–01    우수 계통    개념 단면 1:20</text>
 
-<text x="64" y="641" fill="#D7E4F4" font-family="Pretendard" font-size="21" font-weight="550" text-anchor="start">가상 사례   ·   제작 치수 사용 금지</text>
+<text x="64" y="641" fill="#D7E4F4" font-family="Pretendard" font-size="21" font-weight="600" text-anchor="start">가상 사례   ·   제작 치수 사용 금지</text>
 </svg>

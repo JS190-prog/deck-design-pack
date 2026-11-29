@@ -16,11 +16,11 @@
 <circle cx="715" cy="601" r="7" fill="#73CFED"/>
 
 <text x="924" y="230" fill="#F0F5FF" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">정상 수위</text>
-<text x="924" y="273" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="550" text-anchor="start">유효 용량 160 L</text>
+<text x="924" y="273" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">유효 용량 160 L</text>
 
 <text x="924" y="413" fill="#F0F5FF" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">침전물 경계</text>
-<text x="924" y="454" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="550" text-anchor="start">바닥 위 60 mm</text>
+<text x="924" y="454" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">바닥 위 60 mm</text>
 
 <text x="924" y="601" fill="#F0F5FF" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">하부 배수</text>
-<text x="924" y="639" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="550" text-anchor="start">서비스 밸브 DN25</text>
+<text x="924" y="639" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">서비스 밸브 DN25</text>
 </svg>

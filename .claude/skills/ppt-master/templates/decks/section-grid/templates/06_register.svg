@@ -2,7 +2,7 @@
 <rect width="1280" height="720" fill="#132847" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
 <g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="42 31 1196 56"><text data-pptx-placeholder-carrier="true" x="42" y="63" fill="#73CFED" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
 
-<g id="table-42-120" data-pptx-native="table" data-pptx-fallback-sha256="befdfdd76ca8859d0aeed513127b6685edbada5ad2bdcc63ec46e544d9a5847e"><metadata data-pptx-native="table">{"x":42,"y":120,"width":1196,"height":413,"strict_grid":true,"column_widths":[141,275,197,255,328],"columns":[{"text":"기호","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"부품","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"유효 용량","fill":"#203D60","color":"#F0F5FF","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"접속부","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"확인 항목","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"01","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"유입통","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"120 L","fill":"#132847","color":"#F0F5FF","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"DN50 유입","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"여과망 인출","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"02","fill":"#203D60","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"침전통","fill":"#203D60","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"160 L","fill":"#203D60","color":"#F0F5FF","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"DN25 배수","fill":"#203D60","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"바닥 배수","fill":"#203D60","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"03","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"보관통","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"240 L","fill":"#132847","color":"#F0F5FF","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"DN25 출수","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"호스 연결","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"합계","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"세 탱크","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"520 L","fill":"#203D60","color":"#F0F5FF","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"탱크별 최대 합","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"가상 설계값","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#355679","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="42" y="120" width="141" height="82.6" fill="#203D60" />
+<g id="table-42-120" data-pptx-native="table" data-pptx-fallback-sha256="c9a1534fc4b5c9af967f5228445f93ccf23ab05c394c3d59971d842578d57c03"><metadata data-pptx-native="table">{"x":42,"y":120,"width":1196,"height":413,"strict_grid":true,"column_widths":[141,275,197,255,328],"columns":[{"text":"기호","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"부품","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"유효 용량","fill":"#203D60","color":"#F0F5FF","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"접속부","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"확인 항목","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"01","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"유입통","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"120 L","fill":"#132847","color":"#F0F5FF","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"DN50 유입","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"여과망 인출","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"02","fill":"#203D60","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"침전통","fill":"#203D60","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"160 L","fill":"#203D60","color":"#F0F5FF","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"DN25 배수","fill":"#203D60","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"바닥 배수","fill":"#203D60","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"03","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"보관통","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"240 L","fill":"#132847","color":"#F0F5FF","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"DN25 출수","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"호스 연결","fill":"#132847","color":"#F0F5FF","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"합계","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"세 탱크","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"520 L","fill":"#203D60","color":"#F0F5FF","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"탱크별 최대 합","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"가상 설계값","fill":"#203D60","color":"#F0F5FF","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#355679","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="42" y="120" width="141" height="82.6" fill="#203D60" />
 <path d="M42 120h141" fill="none" stroke="#355679" stroke-width="1" />
 <text x="60" y="170.3" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">기호</text>
 <rect x="183" y="120" width="275" height="82.6" fill="#203D60" />
@@ -19,49 +19,49 @@
 <text x="928" y="170.3" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">확인 항목</text>
 <rect x="42" y="202.6" width="141" height="82.6" fill="#132847" />
 <path d="M42 202.6h141" fill="none" stroke="#355679" stroke-width="1" />
-<text x="60" y="252.89999999999998" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">01</text>
+<text x="60" y="252.89999999999998" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">01</text>
 <rect x="183" y="202.6" width="275" height="82.6" fill="#132847" />
 <path d="M183 202.6h275" fill="none" stroke="#355679" stroke-width="1" />
-<text x="201" y="252.89999999999998" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">유입통</text>
+<text x="201" y="252.89999999999998" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">유입통</text>
 <rect x="458" y="202.6" width="197" height="82.6" fill="#132847" />
 <path d="M458 202.6h197" fill="none" stroke="#355679" stroke-width="1" />
-<text x="637" y="252.89999999999998" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="end">120 L</text>
+<text x="637" y="252.89999999999998" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">120 L</text>
 <rect x="655" y="202.6" width="255" height="82.6" fill="#132847" />
 <path d="M655 202.6h255" fill="none" stroke="#355679" stroke-width="1" />
-<text x="673" y="252.89999999999998" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">DN50 유입</text>
+<text x="673" y="252.89999999999998" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">DN50 유입</text>
 <rect x="910" y="202.6" width="328" height="82.6" fill="#132847" />
 <path d="M910 202.6h328" fill="none" stroke="#355679" stroke-width="1" />
-<text x="928" y="252.89999999999998" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">여과망 인출</text>
+<text x="928" y="252.89999999999998" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">여과망 인출</text>
 <rect x="42" y="285.2" width="141" height="82.6" fill="#203D60" />
 <path d="M42 285.2h141" fill="none" stroke="#355679" stroke-width="1" />
-<text x="60" y="335.5" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">02</text>
+<text x="60" y="335.5" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">02</text>
 <rect x="183" y="285.2" width="275" height="82.6" fill="#203D60" />
 <path d="M183 285.2h275" fill="none" stroke="#355679" stroke-width="1" />
-<text x="201" y="335.5" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">침전통</text>
+<text x="201" y="335.5" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">침전통</text>
 <rect x="458" y="285.2" width="197" height="82.6" fill="#203D60" />
 <path d="M458 285.2h197" fill="none" stroke="#355679" stroke-width="1" />
-<text x="637" y="335.5" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="end">160 L</text>
+<text x="637" y="335.5" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">160 L</text>
 <rect x="655" y="285.2" width="255" height="82.6" fill="#203D60" />
 <path d="M655 285.2h255" fill="none" stroke="#355679" stroke-width="1" />
-<text x="673" y="335.5" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">DN25 배수</text>
+<text x="673" y="335.5" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">DN25 배수</text>
 <rect x="910" y="285.2" width="328" height="82.6" fill="#203D60" />
 <path d="M910 285.2h328" fill="none" stroke="#355679" stroke-width="1" />
-<text x="928" y="335.5" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">바닥 배수</text>
+<text x="928" y="335.5" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">바닥 배수</text>
 <rect x="42" y="367.79999999999995" width="141" height="82.6" fill="#132847" />
 <path d="M42 367.79999999999995h141" fill="none" stroke="#355679" stroke-width="1" />
-<text x="60" y="418.09999999999997" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">03</text>
+<text x="60" y="418.09999999999997" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">03</text>
 <rect x="183" y="367.79999999999995" width="275" height="82.6" fill="#132847" />
 <path d="M183 367.79999999999995h275" fill="none" stroke="#355679" stroke-width="1" />
-<text x="201" y="418.09999999999997" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">보관통</text>
+<text x="201" y="418.09999999999997" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">보관통</text>
 <rect x="458" y="367.79999999999995" width="197" height="82.6" fill="#132847" />
 <path d="M458 367.79999999999995h197" fill="none" stroke="#355679" stroke-width="1" />
-<text x="637" y="418.09999999999997" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="end">240 L</text>
+<text x="637" y="418.09999999999997" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">240 L</text>
 <rect x="655" y="367.79999999999995" width="255" height="82.6" fill="#132847" />
 <path d="M655 367.79999999999995h255" fill="none" stroke="#355679" stroke-width="1" />
-<text x="673" y="418.09999999999997" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">DN25 출수</text>
+<text x="673" y="418.09999999999997" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">DN25 출수</text>
 <rect x="910" y="367.79999999999995" width="328" height="82.6" fill="#132847" />
 <path d="M910 367.79999999999995h328" fill="none" stroke="#355679" stroke-width="1" />
-<text x="928" y="418.09999999999997" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">호스 연결</text>
+<text x="928" y="418.09999999999997" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">호스 연결</text>
 <rect x="42" y="450.4" width="141" height="82.6" fill="#203D60" />
 <path d="M42 450.4h141" fill="none" stroke="#355679" stroke-width="1" />
 <text x="60" y="500.7" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">합계</text>
@@ -79,5 +79,5 @@
 <text x="928" y="500.7" fill="#F0F5FF" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">가상 설계값</text>
 </g>
 <path d="M42 577H1238" fill="none" stroke="#73CFED" stroke-width="3" />
-<text x="44" y="629" fill="#D7E4F4" font-family="Pretendard" font-size="26" font-weight="550" text-anchor="start">520 L는 개별 유효 용량의 합입니다. 정원에서 바로 쓰는 물은 03 보관통에 저장됩니다.</text>
+<text x="44" y="629" fill="#D7E4F4" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">520 L는 개별 유효 용량의 합입니다. 정원에서 바로 쓰는 물은 03 보관통에 저장됩니다.</text>
 </svg>

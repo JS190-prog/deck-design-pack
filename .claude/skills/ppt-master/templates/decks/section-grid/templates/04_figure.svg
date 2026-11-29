@@ -16,5 +16,5 @@
 <text x="996" y="339" fill="#F0F5FF" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">02  여과망</text>
 <text x="996" y="505" fill="#F0F5FF" font-family="Pretendard" font-size="29" font-weight="800" text-anchor="start">03  유입통</text>
 
-<text x="43" y="677" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="550" text-anchor="start">여과망을 들어낼 수 있도록 덮개 위를 비웁니다.</text>
+<text x="43" y="677" fill="#D7E4F4" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">여과망을 들어낼 수 있도록 덮개 위를 비웁니다.</text>
 </svg>

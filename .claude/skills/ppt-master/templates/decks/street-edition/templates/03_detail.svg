@@ -4,11 +4,11 @@
 <text x="68" y="76" fill="#F7F0DB" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">골목판   /   수선대에서</text>
 
 <rect x="68" y="100" width="1144" height="3" fill="#F7F0DB"/>
-<text x="64" y="360" fill="#DB9B66" font-family="Pretendard" font-size="300" font-weight="850" text-anchor="start">“</text>
+<text x="64" y="360" fill="#DB9B66" font-family="Pretendard" font-size="300" font-weight="900" text-anchor="start">“</text>
 
-<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="208 241 935 119"><text data-pptx-placeholder-carrier="true" x="210" y="338" fill="#F7F0DB" font-family="Pretendard" font-size="80" font-weight="850" text-anchor="start">{{TITLE}}</text></g>
-<text x="210" y="449" fill="#F7F0DB" font-family="Pretendard" font-size="80" font-weight="850" text-anchor="start">지퍼만 바꿨어요.</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="208 241 935 119"><text data-pptx-placeholder-carrier="true" x="210" y="338" fill="#F7F0DB" font-family="Pretendard" font-size="80" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="210" y="449" fill="#F7F0DB" font-family="Pretendard" font-size="80" font-weight="900" text-anchor="start">지퍼만 바꿨어요.</text>
 
 <rect x="210" y="510" width="933" height="2" fill="#F7F0DB"/>
-<text x="210" y="567" fill="#F7F0DB" font-family="Pretendard" font-size="28" font-weight="550" text-anchor="start">장터에 처음 방문한 주민   ·   가상 인터뷰</text>
+<text x="210" y="567" fill="#F7F0DB" font-family="Pretendard" font-size="28" font-weight="600" text-anchor="start">장터에 처음 방문한 주민   ·   가상 인터뷰</text>
 </svg>

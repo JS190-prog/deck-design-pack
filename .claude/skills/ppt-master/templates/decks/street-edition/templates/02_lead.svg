@@ -3,28 +3,28 @@
 <text x="54" y="58" fill="#884322" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">골목판   /   현장 르포</text>
 <rect x="54" y="78" width="1172" height="3" fill="#884322"/>
 
-<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 97 1172 101"><text data-pptx-placeholder-carrier="true" x="54" y="177" fill="#322920" font-family="Pretendard" font-size="74" font-weight="850" text-anchor="start">{{TITLE}}</text></g>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 97 1172 101"><text data-pptx-placeholder-carrier="true" x="54" y="177" fill="#322920" font-family="Pretendard" font-size="74" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
 
-<text x="56" y="224" fill="#4C4033" font-family="Pretendard" font-size="28" font-weight="550" text-anchor="start">작업대 세 개를 펼치자 골목 안쪽에서 손수레 한 대가 들어왔다.</text>
+<text x="56" y="224" fill="#4C4033" font-family="Pretendard" font-size="28" font-weight="600" text-anchor="start">작업대 세 개를 펼치자 골목 안쪽에서 손수레 한 대가 들어왔다.</text>
 
 <rect x="54" y="262" width="1172" height="1" fill="#C4B08E"/>
 <path d="M486 285V666M795 285V666" fill="none" stroke="#C4B08E" stroke-width="2"/>
 
-<text x="54" y="329" fill="#884322" font-family="Pretendard" font-size="54" font-weight="850" text-anchor="start">오전 9시</text>
+<text x="54" y="329" fill="#884322" font-family="Pretendard" font-size="54" font-weight="900" text-anchor="start">오전 9시</text>
 <text x="54" y="384" fill="#322920" font-family="Pretendard" font-size="27" font-weight="700" text-anchor="start">접수표를 나눠 주기 시작했다.</text>
 
-<text x="54" y="434" fill="#4C4033" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">먼저 온 사람은 뒷바퀴가 흔들리는</text>
-<text x="54" y="470" fill="#4C4033" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">자전거를 맡겼다. 접수표에 번호를</text>
-<text x="54" y="506" fill="#4C4033" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">쓴 뒤 자전거 손잡이에 묶었다.</text>
+<text x="54" y="434" fill="#4C4033" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">먼저 온 사람은 뒷바퀴가 흔들리는</text>
+<text x="54" y="470" fill="#4C4033" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">자전거를 맡겼다. 접수표에 번호를</text>
+<text x="54" y="506" fill="#4C4033" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">쓴 뒤 자전거 손잡이에 묶었다.</text>
 
 <text x="514" y="328" fill="#322920" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">공구를 빌려 온 날</text>
-<text x="514" y="379" fill="#4C4033" font-family="Pretendard" font-size="24" font-weight="550" text-anchor="start">펌프는 두 대, 공용</text>
-<text x="514" y="415" fill="#4C4033" font-family="Pretendard" font-size="24" font-weight="550" text-anchor="start">멀티미터는 한 대로</text>
-<text x="514" y="451" fill="#4C4033" font-family="Pretendard" font-size="24" font-weight="550" text-anchor="start">문을 열었다.</text>
+<text x="514" y="379" fill="#4C4033" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">펌프는 두 대, 공용</text>
+<text x="514" y="415" fill="#4C4033" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">멀티미터는 한 대로</text>
+<text x="514" y="451" fill="#4C4033" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">문을 열었다.</text>
 
 <rect x="823" y="290" width="401" height="269" fill="#EAE0C5"/>
 <path d="M866 492H1180M883 397H1159V474H883ZM918 474V510M1123 474V510M930 397V354H1003V397M1060 397V367H1114V397" fill="none" stroke="#884322" stroke-width="7"/>
 
-<text x="823" y="608" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="550" text-anchor="start">개장 전 작업대 배치 스케치</text>
+<text x="823" y="608" fill="#4C4033" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">개장 전 작업대 배치 스케치</text>
 <rect x="54" y="666" width="1172" height="2" fill="#884322"/>
 </svg>

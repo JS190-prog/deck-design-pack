@@ -3,25 +3,25 @@
 <text x="54" y="58" fill="#884322" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">골목판   /   재구성</text>
 <rect x="54" y="78" width="1172" height="3" fill="#884322"/>
 
-<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 101 1172 87"><text data-pptx-placeholder-carrier="true" x="54" y="170" fill="#322920" font-family="Pretendard" font-size="56" font-weight="850" text-anchor="start">{{TITLE}}</text></g>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 101 1172 87"><text data-pptx-placeholder-carrier="true" x="54" y="170" fill="#322920" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
 <path d="M272 219V638" fill="none" stroke="#884322" stroke-width="4"/>
 
-<text x="54" y="279" fill="#884322" font-family="Pretendard" font-size="46" font-weight="850" text-anchor="start">09:00</text>
+<text x="54" y="279" fill="#884322" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">09:00</text>
 <text x="311" y="279" fill="#322920" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">현장 접수 시작</text>
 
-<text x="54" y="379" fill="#884322" font-family="Pretendard" font-size="46" font-weight="850" text-anchor="start">10:15</text>
+<text x="54" y="379" fill="#884322" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">10:15</text>
 <text x="311" y="379" fill="#322920" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">첫 수리품 인도</text>
 
-<text x="54" y="479" fill="#884322" font-family="Pretendard" font-size="46" font-weight="850" text-anchor="start">12:30</text>
+<text x="54" y="479" fill="#884322" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">12:30</text>
 <text x="311" y="479" fill="#322920" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">소형 가전 접수 잠정 마감</text>
 
-<text x="54" y="579" fill="#884322" font-family="Pretendard" font-size="46" font-weight="850" text-anchor="start">14:00</text>
+<text x="54" y="579" fill="#884322" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">14:00</text>
 <text x="311" y="579" fill="#322920" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">대기품에 연락표 부착</text>
 
 <rect x="863" y="223" width="363" height="385" fill="#EAE0C5"/>
 <text x="905" y="299" fill="#884322" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">마감 쪽지</text>
 
 <text x="905" y="405" fill="#322920" font-family="Pretendard" font-size="90" font-weight="900" text-anchor="start">12건</text>
-<text x="905" y="489" fill="#4C4033" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">부품 목록을 확인한 뒤</text>
-<text x="905" y="529" fill="#4C4033" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">각자에게 전화하기.</text>
+<text x="905" y="489" fill="#4C4033" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">부품 목록을 확인한 뒤</text>
+<text x="905" y="529" fill="#4C4033" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">각자에게 전화하기.</text>
 </svg>
