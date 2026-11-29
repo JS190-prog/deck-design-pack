@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="chapter-band-master" data-pptx-master-name="장의 색띠" data-pptx-layout="05_record" data-pptx-layout-name="큰 배수 성장 장">
+<rect width="1280" height="720" fill="#FAFAFD" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<rect x="72" y="72" width="156" height="44" fill="#5B3FD6" />
+<text x="92" y="103" fill="#FAFAFD" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">04  성장</text>
+<text x="72" y="364" fill="#1A1733" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">3월 대비 8월 월간 대여 건수</text>
+<text x="72" y="440" fill="#3D3A58" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">시범 단지 4곳 · 함 22개</text>
+<text x="72" y="476" fill="#3D3A58" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">재대여 비율 61%</text>
+<text x="72" y="512" fill="#3D3A58" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">고장 신고 0.8% 이하</text>
+<g id="chart-540-72" data-pptx-native="chart" data-pptx-fallback-sha256="9ee170360a1d8be2ef8e82e5b2b3037fcb7542f55b61aaabdfc4570df4216573"><metadata data-pptx-native="chart">{"x":540,"y":72,"width":668,"height":580,"type":"column","categories":["3월","4월","5월","6월","7월","8월"],"series":[{"name":"월 대여 건수","values":[120,210,340,520,760,1040]}],"style":{"font_family":"Pretendard","color":"#1A1733","background_color":"#EEEDF7","colors":["#5B3FD6"]},"axes":{"value":{"minimum":0,"maximum":1200,"major_unit":300}},"show_legend":true,"legend_position":"top","data_labels":{"show_value":true,"font_family":"Pretendard","color":"#1A1733"}}</metadata><rect x="540" y="72" width="668" height="580" fill="#EEEDF7" />
+<path d="M602 594h569" fill="none" stroke="#C9C7DA" stroke-width="1" />
+<text x="590" y="600" fill="#3D3A58" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M602 475.25h569" fill="none" stroke="#C9C7DA" stroke-width="1" />
+<text x="590" y="481.25" fill="#3D3A58" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">300</text>
+<path d="M602 356.5h569" fill="none" stroke="#C9C7DA" stroke-width="1" />
+<text x="590" y="362.5" fill="#3D3A58" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">600</text>
+<path d="M602 237.75h569" fill="none" stroke="#C9C7DA" stroke-width="1" />
+<text x="590" y="243.75" fill="#3D3A58" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">900</text>
+<path d="M602 119h569" fill="none" stroke="#C9C7DA" stroke-width="1" />
+<text x="590" y="125" fill="#3D3A58" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">1200</text>
+<text x="649.4166666666666" y="630" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">3월</text>
+<text x="744.25" y="630" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">4월</text>
+<text x="839.0833333333333" y="630" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">5월</text>
+<text x="933.9166666666666" y="630" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">6월</text>
+<text x="1028.75" y="630" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">7월</text>
+<text x="1123.5833333333333" y="630" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">8월</text>
+<rect x="610.4166666666666" y="546.5" width="78" height="47.5" fill="#5B3FD6" />
+<text x="649.4166666666666" y="536.5" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">120</text>
+<rect x="705.25" y="510.875" width="78" height="83.125" fill="#5B3FD6" />
+<text x="744.25" y="500.875" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">210</text>
+<rect x="800.0833333333333" y="459.4166666666667" width="78" height="134.58333333333331" fill="#5B3FD6" />
+<text x="839.0833333333333" y="449.4166666666667" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">340</text>
+<rect x="894.9166666666666" y="388.1666666666667" width="78" height="205.83333333333331" fill="#5B3FD6" />
+<text x="933.9166666666666" y="378.1666666666667" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">520</text>
+<rect x="989.75" y="293.1666666666667" width="78" height="300.8333333333333" fill="#5B3FD6" />
+<text x="1028.75" y="283.1666666666667" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">760</text>
+<rect x="1084.5833333333333" y="182.33333333333331" width="78" height="411.6666666666667" fill="#5B3FD6" />
+<text x="1123.5833333333333" y="172.33333333333331" fill="#1A1733" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">1040</text>
+<rect x="622" y="93" width="25" height="5" fill="#5B3FD6" />
+<text x="658" y="103" fill="#1A1733" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">월 대여 건수</text>
+</g><rect x="728" y="694" width="92" height="6" fill="#C23D14" />
+<rect x="824" y="694" width="92" height="6" fill="#0B7268" />
+<rect x="920" y="694" width="92" height="6" fill="#1F5FBF" />
+<rect x="1016" y="686" width="92" height="14" fill="#5B3FD6" />
+<text x="1016" y="672" fill="#1A1733" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="start">04 성장</text>
+<rect x="1112" y="694" width="92" height="6" fill="#8E2867" />
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="66 150 579 195"><text data-pptx-placeholder-carrier="true" x="66" y="300" fill="#5B3FD6" font-family="Pretendard" font-size="150" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

@@ -32,6 +32,17 @@
       "delivery_purpose": "text"
     }
   },
+  "chapter-band": {
+    "summary": "골목 공구 대여함 스타트업이 문제, 고객, 시장, 성장, 투자 조건을 장별 색으로 나눠 설명하는 시드 투자 발표 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#5B3FD6",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "choice-notch": {
     "summary": "세 대안의 비용·일정·충족도를 비교하고 위원회 결정을 요청하는 덱",
     "canvas_format": "ppt169",

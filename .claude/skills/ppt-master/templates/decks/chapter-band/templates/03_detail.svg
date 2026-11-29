@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="chapter-band-master" data-pptx-master-name="장의 색띠" data-pptx-layout="03_detail" data-pptx-layout-name="고객 응답 띠">
+<rect width="1280" height="720" fill="#FAFAFD" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="0" y="0" width="1280" height="250" fill="#0B7268"/>
+<text x="72" y="116" fill="#FAFAFD" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">02  고객</text>
+<text x="72" y="348" fill="#1A1733" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">바로 빌리고 싶다</text>
+<rect x="430" y="310" width="503.20000000000005" height="48" fill="#0B7268"/>
+<text x="915.2" y="344" fill="#FAFAFD" font-family="Pretendard" font-size="26" font-weight="900" text-anchor="end">68%</text>
+<text x="72" y="438" fill="#1A1733" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">보관할 곳이 없다</text>
+<rect x="430" y="400" width="399.6" height="48" fill="#0B7268"/>
+<text x="811.6" y="434" fill="#FAFAFD" font-family="Pretendard" font-size="26" font-weight="900" text-anchor="end">54%</text>
+<text x="72" y="528" fill="#1A1733" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">한두 번 쓰고 끝난다</text>
+<rect x="430" y="490" width="347.8" height="48" fill="#0B7268"/>
+<text x="759.8" y="524" fill="#FAFAFD" font-family="Pretendard" font-size="26" font-weight="900" text-anchor="end">47%</text>
+<text x="72" y="612" fill="#3D3A58" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">심층 인터뷰 36명 · 복수 응답</text>
+<rect x="728" y="694" width="92" height="6" fill="#C23D14"/>
+<rect x="824" y="686" width="92" height="14" fill="#0B7268"/>
+<text x="824" y="672" fill="#1A1733" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="start">02 고객</text>
+<rect x="920" y="694" width="92" height="6" fill="#1F5FBF"/>
+<rect x="1016" y="694" width="92" height="6" fill="#5B3FD6"/>
+<rect x="1112" y="694" width="92" height="6" fill="#8E2867"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 148 838 68"><text data-pptx-placeholder-carrier="true" x="72" y="200" fill="#FAFAFD" font-family="Pretendard" font-size="52" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

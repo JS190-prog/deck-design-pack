@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="chapter-band-master" data-pptx-master-name="장의 색띠" data-pptx-layout="02_lead" data-pptx-layout-name="문제 색면 장">
+<rect width="1280" height="720" fill="#FAFAFD" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="0" y="0" width="430" height="720" fill="#C23D14"/>
+<text x="56" y="260" fill="#FAFAFD" font-family="Pretendard" font-size="220" font-weight="900" text-anchor="start">01</text>
+<text x="66" y="336" fill="#FAFAFD" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">문제</text>
+<text x="66" y="620" fill="#FAFAFD" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">412가구 설문 · 2026.11</text>
+<text x="480" y="290" fill="#C23D14" font-family="Pretendard" font-size="84" font-weight="900" text-anchor="start">7.4개</text>
+<text x="760" y="246" fill="#1A1733" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">가구당 가진 전동·수공구</text>
+<text x="760" y="284" fill="#3D3A58" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">대부분 상자에 넣어 둡니다.</text>
+<rect x="480" y="324" width="728" height="1" fill="#C9C7DA"/>
+<text x="480" y="420" fill="#C23D14" font-family="Pretendard" font-size="84" font-weight="900" text-anchor="start">13분</text>
+<text x="760" y="376" fill="#1A1733" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">드릴 한 대의 연간 사용 시간</text>
+<text x="760" y="414" fill="#3D3A58" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">나머지 시간은 자리만 차지합니다.</text>
+<rect x="480" y="454" width="728" height="1" fill="#C9C7DA"/>
+<text x="480" y="550" fill="#C23D14" font-family="Pretendard" font-size="84" font-weight="900" text-anchor="start">0.3㎡</text>
+<text x="760" y="506" fill="#1A1733" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">공구 보관에 쓰는 바닥 면적</text>
+<text x="760" y="544" fill="#3D3A58" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">좁은 집일수록 부담이 큽니다.</text>
+<rect x="480" y="584" width="728" height="1" fill="#C9C7DA"/>
+<rect x="728" y="686" width="92" height="14" fill="#C23D14"/>
+<text x="728" y="672" fill="#1A1733" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="start">01 문제</text>
+<rect x="824" y="694" width="92" height="6" fill="#0B7268"/>
+<rect x="920" y="694" width="92" height="6" fill="#1F5FBF"/>
+<rect x="1016" y="694" width="92" height="6" fill="#5B3FD6"/>
+<rect x="1112" y="694" width="92" height="6" fill="#8E2867"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="480 100 686 65"><text data-pptx-placeholder-carrier="true" x="480" y="150" fill="#1A1733" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

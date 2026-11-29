@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="chapter-band-master" data-pptx-master-name="장의 색띠" data-pptx-layout="08_closing" data-pptx-layout-name="제안 금액 끝장">
+<rect width="1280" height="720" fill="#FAFAFD" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#8E2867"/>
+<text x="76" y="150" fill="#FAFAFD" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">시드 라운드 제안</text>
+<text x="78" y="470" fill="#FAFAFD" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">함 300개, 이웃 6만 가구의 공구함</text>
+<text x="78" y="530" fill="#FAFAFD" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">2027년 4월 마감 · 최소 참여 5,000만 원</text>
+<rect x="728" y="694" width="92" height="6" fill="#FAFAFD"/>
+<rect x="824" y="694" width="92" height="6" fill="#FAFAFD"/>
+<rect x="920" y="694" width="92" height="6" fill="#FAFAFD"/>
+<rect x="1016" y="694" width="92" height="6" fill="#FAFAFD"/>
+<rect x="1112" y="686" width="92" height="14" fill="#FAFAFD"/>
+<text x="1112" y="672" fill="#FAFAFD" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="start">05 투자</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="66 190 924 247"><text data-pptx-placeholder-carrier="true" x="66" y="380" fill="#FAFAFD" font-family="Pretendard" font-size="190" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>
