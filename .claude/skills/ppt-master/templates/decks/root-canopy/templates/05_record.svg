@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="root-canopy-master" data-pptx-master-name="뿌리와 그늘" data-pptx-layout="05_record" data-pptx-layout-name="빗물 화단의 토양 단면">
+<rect width="1280" height="720" fill="#F4F2D9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="59" y="60" fill="#34612D" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">동네 정원 조성안   /   침투</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="56 70 569 98"><text data-pptx-placeholder-carrier="true" x="56" y="138" fill="#243627" font-family="Pretendard" font-size="66" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M47 345Q259 276 465 386Q708 492 928 381Q1060 300 1231 351V633H47Z" fill="#DFEDD0" stroke="none" stroke-width="1"/>
+<path d="M47 484Q242 406 464 516Q706 616 933 507Q1085 430 1231 476V635H47Z" fill="#95B963" stroke="none" stroke-width="1"/>
+<path d="M48 336Q262 271 465 376Q704 479 929 372Q1081 297 1231 341" fill="none" stroke="#34612D" stroke-width="6"/>
+<path d="M238 277Q271 326 341 330M505 365q35 26 88 30M698 431q-19 60 -4 142m-14 -17l14 17 12 -18" fill="none" stroke="#34612D" stroke-width="6"/>
+<path d="M773 422q-15 62 3 149m-12 -19l12 19 10 -20" fill="none" stroke="#34612D" stroke-width="6"/>
+<text x="72" y="295" fill="#34612D" font-family="Pretendard" font-size="27" font-weight="800" text-anchor="start">골목에서 유입</text>
+<text x="920" y="266" fill="#243627" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">높은 쪽에 통행로</text>
+<text x="78" y="441" fill="#243627" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">표층 식재토</text>
+<text x="78" y="573" fill="#243627" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">아래층 배수 자갈</text>
+<text x="957" y="573" fill="#243627" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">물은 흙 속으로 스밉니다.</text>
+</svg>

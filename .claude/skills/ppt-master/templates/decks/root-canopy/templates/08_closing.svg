@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="root-canopy-master" data-pptx-master-name="뿌리와 그늘" data-pptx-layout="08_closing" data-pptx-layout-name="식재 뒤 순회 동선">
+<rect width="1280" height="720" fill="#F4F2D9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="60" y="63" fill="#34612D" font-family="Pretendard" font-size="23" font-weight="800" text-anchor="start">동네 정원 조성안   /   첫 관리</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="56 108 826 103"><text data-pptx-placeholder-carrier="true" x="55" y="194" fill="#243627" font-family="Pretendard" font-size="76" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M44 498Q263 259 503 335Q685 394 873 318Q1060 255 1223 369V614Q1074 570 933 615Q678 689 428 595Q229 532 44 660Z" fill="#DFEDD0" stroke="none" stroke-width="1"/>
+<path d="M72 564Q267 357 455 443Q646 529 867 420Q1031 342 1194 446" fill="none" stroke="#34612D" stroke-width="4"/>
+<circle cx="196" cy="475" r="10" fill="#34612D"/>
+<text x="107" y="420" fill="#243627" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">① 물 유입 확인</text>
+<circle cx="604" cy="478" r="10" fill="#34612D"/>
+<text x="496" y="553" fill="#243627" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">② 통행로 쓸기</text>
+<circle cx="1003" cy="390" r="10" fill="#34612D"/>
+<text x="919" y="498" fill="#243627" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">③ 낮은 자리 기록</text>
+</svg>

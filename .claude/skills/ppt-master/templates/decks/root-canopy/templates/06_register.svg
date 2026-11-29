@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="root-canopy-master" data-pptx-master-name="뿌리와 그늘" data-pptx-layout="06_register" data-pptx-layout-name="구획별 면적과 역할표">
+<rect width="1280" height="720" fill="#F4F2D9" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="59" y="60" fill="#34612D" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">동네 정원 조성안   /   수량</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="57 70 438 80"><text data-pptx-placeholder-carrier="true" x="56" y="138" fill="#243627" font-family="Pretendard" font-size="54" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M64 537q207.36 -265.68 455.76000000000005 -195.48000000000002q-42.120000000000005 255.96 -455.76000000000005 195.48000000000002Z" fill="#95B963" stroke="none" stroke-width="1" />
+<path d="M64 537q178.20000000000002 -25.92 406.08000000000004 -163.08M188.2 506.76l43.2 -91.80000000000001M270.28 480.84l39.96 49.68000000000001M310.24 454.91999999999996l55.080000000000005 -70.2M369.64000000000004 426.84l43.2 47.52" fill="none" stroke="#34612D" stroke-width="2.3" />
+<g id="table-460-198" data-pptx-native="table" data-pptx-fallback-sha256="8349830a713f413ccfa98fe65bc67a2a687213b873bb6e43bed7a09d9d332de4"><metadata data-pptx-native="table">{"x":460,"y":198,"width":748,"height":363,"strict_grid":true,"column_widths":[1.25,0.77,1.86],"columns":[{"text":"구획","fill":"#DFEDD0","color":"#243627","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"면적 (㎡)","fill":"#DFEDD0","color":"#243627","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"기능","fill":"#DFEDD0","color":"#243627","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"입구 그늘","fill":"#F4F2D9","color":"#243627","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"18","fill":"#F4F2D9","color":"#243627","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"기다리고 앉기","fill":"#F4F2D9","color":"#243627","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"향기 화단","fill":"#DFEDD0","color":"#243627","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"26","fill":"#DFEDD0","color":"#243627","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"걷는 길의 향기","fill":"#DFEDD0","color":"#243627","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"빗물 화단","fill":"#F4F2D9","color":"#243627","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"34","fill":"#34612D","color":"#F4F2D9","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"우수 유입과 침투","fill":"#F4F2D9","color":"#243627","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#B1CA9B","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="460" y="198" width="240.97938144329896" height="90.75" fill="#DFEDD0" />
+<path d="M460 198h240.97938144329896" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="478" y="252.375" fill="#243627" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">구획</text>
+<rect x="700.979381443299" y="198" width="148.44329896907217" height="90.75" fill="#DFEDD0" />
+<path d="M700.979381443299 198h148.44329896907217" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="831.4226804123712" y="252.375" fill="#243627" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">면적 (㎡)</text>
+<rect x="849.4226804123712" y="198" width="358.5773195876289" height="90.75" fill="#DFEDD0" />
+<path d="M849.4226804123712 198h358.5773195876289" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="867.4226804123712" y="252.375" fill="#243627" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">기능</text>
+<rect x="460" y="288.75" width="240.97938144329896" height="90.75" fill="#F4F2D9" />
+<path d="M460 288.75h240.97938144329896" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="478" y="343.125" fill="#243627" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">입구 그늘</text>
+<rect x="700.979381443299" y="288.75" width="148.44329896907217" height="90.75" fill="#F4F2D9" />
+<path d="M700.979381443299 288.75h148.44329896907217" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="831.4226804123712" y="343.125" fill="#243627" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">18</text>
+<rect x="849.4226804123712" y="288.75" width="358.5773195876289" height="90.75" fill="#F4F2D9" />
+<path d="M849.4226804123712 288.75h358.5773195876289" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="867.4226804123712" y="343.125" fill="#243627" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">기다리고 앉기</text>
+<rect x="460" y="379.5" width="240.97938144329896" height="90.75" fill="#DFEDD0" />
+<path d="M460 379.5h240.97938144329896" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="478" y="433.875" fill="#243627" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">향기 화단</text>
+<rect x="700.979381443299" y="379.5" width="148.44329896907217" height="90.75" fill="#DFEDD0" />
+<path d="M700.979381443299 379.5h148.44329896907217" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="831.4226804123712" y="433.875" fill="#243627" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">26</text>
+<rect x="849.4226804123712" y="379.5" width="358.5773195876289" height="90.75" fill="#DFEDD0" />
+<path d="M849.4226804123712 379.5h358.5773195876289" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="867.4226804123712" y="433.875" fill="#243627" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">걷는 길의 향기</text>
+<rect x="460" y="470.25" width="240.97938144329896" height="90.75" fill="#F4F2D9" />
+<path d="M460 470.25h240.97938144329896" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="478" y="524.625" fill="#243627" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">빗물 화단</text>
+<rect x="700.979381443299" y="470.25" width="148.44329896907217" height="90.75" fill="#34612D" />
+<path d="M700.979381443299 470.25h148.44329896907217" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="831.4226804123712" y="524.625" fill="#F4F2D9" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">34</text>
+<rect x="849.4226804123712" y="470.25" width="358.5773195876289" height="90.75" fill="#F4F2D9" />
+<path d="M849.4226804123712 470.25h358.5773195876289" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="867.4226804123712" y="524.625" fill="#243627" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">우수 유입과 침투</text>
+</g><text x="59" y="656" fill="#364B36" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">통행로와 의자 바닥 면적은 식재 면적 합계에서 뺐습니다.</text>
+</svg>

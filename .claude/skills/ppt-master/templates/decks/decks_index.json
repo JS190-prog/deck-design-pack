@@ -319,6 +319,17 @@
       "delivery_purpose": "text"
     }
   },
+  "root-canopy": {
+    "summary": "골목 정원의 그늘·향기·빗물 구획을 잎맥과 이어지는 곡선으로 설명하는 조성 제안 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#34612D",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "scroll-rail": {
     "summary": "이어지는 서사의 라이트 페이퍼 덱 — 연혁·로드맵, 데이터 스토리, 신제품 공개, 진단 브리핑, 키노트 선언 (하단 진행 레일 + 정지점 한 곳 한 주장 + 앵커 라인 handoff)",
     "canvas_format": "ppt169",

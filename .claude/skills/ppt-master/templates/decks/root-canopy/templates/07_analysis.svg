@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="root-canopy-master" data-pptx-master-name="뿌리와 그늘" data-pptx-layout="07_analysis" data-pptx-layout-name="강우 후 침투 관찰 차트">
+<rect width="1280" height="720" fill="#F4F2D9" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="59" y="60" fill="#34612D" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">동네 정원 조성안   /   관찰</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="55 66 454 81"><text data-pptx-placeholder-carrier="true" x="56" y="138" fill="#243627" font-family="Pretendard" font-size="52" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M47 231Q244 143 355 265Q412 413 307 525Q193 616 47 628Z" fill="#DFEDD0" stroke="none" stroke-width="1" />
+<text x="87" y="425" fill="#34612D" font-family="Pretendard" font-size="120" font-weight="900" text-anchor="start">9</text>
+<text x="176" y="424" fill="#243627" font-family="Pretendard" font-size="36" font-weight="900" text-anchor="start">mm</text>
+<text x="90" y="493" fill="#243627" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">강우 60분 후 수위</text>
+<g id="chart-427-174" data-pptx-native="chart" data-pptx-fallback-sha256="96e5160fd1e9f1c10c195dcc32de447b7697862bb9d133153a72b84b164d63f8"><metadata data-pptx-native="chart">{"x":427,"y":174,"width":783,"height":479,"type":"line","categories":["직후","30분","60분","90분"],"series":[{"name":"남은 수위 (mm)","values":[36,21,9,2]}],"style":{"font_family":"Pretendard","color":"#243627","background_color":"#DFEDD0","colors":["#34612D"]},"axes":{"value":{"minimum":0,"maximum":40,"major_unit":10}},"show_legend":true,"legend_position":"top"}</metadata><rect x="427" y="174" width="783" height="479" fill="#DFEDD0" />
+<path d="M489 595h684" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="477" y="601" fill="#364B36" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M489 501.5h684" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="477" y="507.5" fill="#364B36" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">10</text>
+<path d="M489 408h684" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="477" y="414" fill="#364B36" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">20</text>
+<path d="M489 314.5h684" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="477" y="320.5" fill="#364B36" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">30</text>
+<path d="M489 221h684" fill="none" stroke="#B1CA9B" stroke-width="1" />
+<text x="477" y="227" fill="#364B36" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">40</text>
+<text x="489" y="631" fill="#243627" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">직후</text>
+<text x="717" y="631" fill="#243627" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">30분</text>
+<text x="945" y="631" fill="#243627" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">60분</text>
+<text x="1173" y="631" fill="#243627" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">90분</text>
+<path d="M489 258.4L717 398.65L945 510.85L1173 576.3" fill="none" stroke="#34612D" stroke-width="4" />
+<circle cx="489" cy="258.4" r="6" fill="#34612D" />
+<circle cx="717" cy="398.65" r="6" fill="#34612D" />
+<circle cx="945" cy="510.85" r="6" fill="#34612D" />
+<circle cx="1173" cy="576.3" r="6" fill="#34612D" />
+<rect x="509" y="195" width="25" height="5" fill="#34612D" />
+<text x="545" y="205" fill="#243627" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">남은 수위 (mm)</text>
+</g>
+</svg>

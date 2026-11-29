@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="root-canopy-master" data-pptx-master-name="뿌리와 그늘" data-pptx-layout="04_figure" data-pptx-layout-name="향기 식재 층위">
+<rect width="1280" height="720" fill="#F4F2D9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="58" y="69" fill="#34612D" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">동네 정원 조성안   /   향기</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="53 181 633 112"><text data-pptx-placeholder-carrier="true" x="53" y="274" fill="#243627" font-family="Pretendard" font-size="83" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="58" y="339" fill="#364B36" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">보행로부터 낮게 시작하고</text>
+<text x="58" y="381" fill="#364B36" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">중심부에서 높이를 올립니다.</text>
+<path d="M680 531q97.92 -125.46000000000001 215.22 -92.31q-19.89 120.87 -215.22 92.31Z" fill="#95B963" stroke="none" stroke-width="1"/>
+<path d="M680 531q84.15 -12.24 191.76 -77.01M738.65 516.72l20.4 -43.35M777.41 504.48l18.87 23.46M796.28 492.24l26.01 -33.15M824.33 478.98l20.4 22.44" fill="none" stroke="#34612D" stroke-width="2.3"/>
+<path d="M836 432q99.84 -127.92 219.44 -94.12q-20.28 123.24000000000001 -219.44 94.12Z" fill="#95B963" stroke="none" stroke-width="1"/>
+<path d="M836 432q85.8 -12.48 195.52 -78.52M895.8 417.44l20.8 -44.2M935.32 404.96l19.240000000000002 23.92M954.56 392.48l26.52 -33.800000000000004M983.16 378.96l20.8 22.880000000000003" fill="none" stroke="#34612D" stroke-width="2.3"/>
+<path d="M1002 335q101.76 -130.38 223.66000000000003 -95.93q-20.67 125.61 -223.66000000000003 95.93Z" fill="#95B963" stroke="none" stroke-width="1"/>
+<path d="M1002 335q87.45 -12.72 199.28 -80.03M1062.95 320.16l21.200000000000003 -45.050000000000004M1103.23 307.44l19.61 24.380000000000003M1122.84 294.72l27.03 -34.45M1151.99 280.94l21.200000000000003 23.32" fill="none" stroke="#34612D" stroke-width="2.3"/>
+<text x="684" y="582" fill="#243627" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">20cm · 지피</text>
+<text x="838" y="494" fill="#243627" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">45cm · 초본</text>
+<text x="1015" y="399" fill="#243627" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">75cm · 관목</text>
+<path d="M679 626Q946 590 1212 460" fill="none" stroke="#34612D" stroke-width="3"/>
+</svg>

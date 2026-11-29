@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="root-canopy-master" data-pptx-master-name="뿌리와 그늘" data-pptx-layout="01_cover" data-pptx-layout-name="큰 잎맥과 넓은 그늘 표지">
+<rect width="1280" height="720" fill="#F4F2D9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<path d="M563 620Q573 314 869 150Q1058 49 1252 98Q1261 498 913 633Q761 688 563 620Z" fill="#DFEDD0" stroke="none" stroke-width="1"/>
+<path d="M559 615q297.6 -381.3 654.1 -280.55q-60.45 367.35 -654.1 280.55Z" fill="#95B963" stroke="none" stroke-width="1"/>
+<path d="M559 615q255.75 -37.2 582.8000000000001 -234.05M737.25 571.6l62 -131.75M855.05 534.4l57.35 71.3M912.4000000000001 497.2l79.05 -100.75M997.6500000000001 456.9l62 68.2" fill="none" stroke="#34612D" stroke-width="2.3"/>
+<path d="M556 617Q803 502 960 323Q1062 200 1173 144" fill="none" stroke="#34612D" stroke-width="4"/>
+<text x="61" y="103" fill="#34612D" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">골목 끝 빈 땅을 정원으로</text>
+<text x="58" y="240" fill="#243627" font-family="Pretendard" font-size="79" font-weight="900" text-anchor="start">작은</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="55 251 624 135"><text data-pptx-placeholder-carrier="true" x="54" y="364" fill="#243627" font-family="Pretendard" font-size="111" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="61" y="513" fill="#364B36" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">쉬는 자리, 향기 화단, 빗물을 받는 낮은 땅</text>
+<text x="60" y="623" fill="#34612D" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">식재 계획 78㎡</text>
+</svg>
