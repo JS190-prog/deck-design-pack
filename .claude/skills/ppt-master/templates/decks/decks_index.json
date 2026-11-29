@@ -209,6 +209,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "long-course": {
+    "summary": "수산물류 협동조합이 네 사업의 위치를 진단하고 다섯 해 동안 1,020억 원을 배분하는 중기 전략 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#E9B65C",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "margin-folio": {
     "summary": "넓은 여백에 인용과 그림 설명을 담는 편집형 테마",
     "canvas_format": "ppt169",

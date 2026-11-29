@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="long-course-master" data-pptx-master-name="긴 항로" data-pptx-layout="04_figure" data-pptx-layout-name="전략 축 출발·도착">
+<rect width="1280" height="720" fill="#0E1A30" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="72" y="240" fill="#F3F5F9" font-family="Pretendard" font-size="30" font-weight="900" text-anchor="start">01 배송 흑자 전환</text>
+<text x="72" y="280" fill="#9FB0C8" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">영업이익률</text>
+<path d="M480 240H1100" fill="none" stroke="#E9B65C" stroke-width="2"/>
+<circle cx="480" cy="240" r="10" fill="#9FB0C8"/>
+<circle cx="790" cy="240" r="6" fill="#E9B65C"/>
+<circle cx="1100" cy="240" r="14" fill="#E9B65C"/>
+<text x="480" y="214" fill="#D2DBE8" font-family="Pretendard" font-size="36" font-weight="900" text-anchor="middle">3%</text>
+<text x="790" y="280" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">2029 · 6%</text>
+<text x="1100" y="212" fill="#E9B65C" font-family="Pretendard" font-size="52" font-weight="900" text-anchor="middle">9%</text>
+<text x="72" y="390" fill="#F3F5F9" font-family="Pretendard" font-size="30" font-weight="900" text-anchor="start">02 가공 비중 확대</text>
+<text x="72" y="430" fill="#9FB0C8" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">매출 비중</text>
+<path d="M480 390H1100" fill="none" stroke="#E9B65C" stroke-width="2"/>
+<circle cx="480" cy="390" r="10" fill="#9FB0C8"/>
+<circle cx="790" cy="390" r="6" fill="#E9B65C"/>
+<circle cx="1100" cy="390" r="14" fill="#E9B65C"/>
+<text x="480" y="364" fill="#D2DBE8" font-family="Pretendard" font-size="36" font-weight="900" text-anchor="middle">29%</text>
+<text x="790" y="430" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">2029 · 34%</text>
+<text x="1100" y="362" fill="#E9B65C" font-family="Pretendard" font-size="52" font-weight="900" text-anchor="middle">40%</text>
+<text x="72" y="540" fill="#F3F5F9" font-family="Pretendard" font-size="30" font-weight="900" text-anchor="start">03 수출 개척</text>
+<text x="72" y="580" fill="#9FB0C8" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">수출 국가</text>
+<path d="M480 540H1100" fill="none" stroke="#E9B65C" stroke-width="2"/>
+<circle cx="480" cy="540" r="10" fill="#9FB0C8"/>
+<circle cx="790" cy="540" r="6" fill="#E9B65C"/>
+<circle cx="1100" cy="540" r="14" fill="#E9B65C"/>
+<text x="480" y="514" fill="#D2DBE8" font-family="Pretendard" font-size="36" font-weight="900" text-anchor="middle">2개국</text>
+<text x="790" y="580" fill="#9FB0C8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">2029 · 4개국</text>
+<text x="1100" y="512" fill="#E9B65C" font-family="Pretendard" font-size="52" font-weight="900" text-anchor="middle">6개국</text>
+<text x="72" y="660" fill="#D2DBE8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">2026년 실적에서 2031년 목표까지 · 가운데 점은 2029년 점검값</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 72 648 62"><text data-pptx-placeholder-carrier="true" x="72" y="120" fill="#F3F5F9" font-family="Pretendard" font-size="48" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>
