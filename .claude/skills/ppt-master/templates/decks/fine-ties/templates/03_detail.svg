@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="fine-ties-master" data-pptx-master-name="가는 이음" data-pptx-layout="03_detail" data-pptx-layout-name="일주일 순환 고리">
+<rect width="1280" height="720" fill="#F6F3EE" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<circle cx="400" cy="410" r="201" fill="#A2441F"/>
+<circle cx="400" cy="410" r="199" fill="#F6F3EE"/>
+<circle cx="400" cy="210" r="13" fill="#A2441F"/>
+<text x="400" y="184" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">월 · 재료 확인</text>
+<circle cx="590" cy="348" r="13" fill="#A2441F"/>
+<text x="616" y="356" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">화 · 메뉴 정하기</text>
+<circle cx="518" cy="572" r="13" fill="#A2441F"/>
+<text x="518" y="618" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">목 · 함께 조리</text>
+<circle cx="282" cy="572" r="13" fill="#A2441F"/>
+<text x="282" y="618" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">금 · 나눔 식사</text>
+<circle cx="210" cy="348" r="13" fill="#A2441F"/>
+<text x="184" y="356" fill="#2A2420" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="end">일 · 정산과 기록</text>
+<text x="400" y="404" fill="#A2441F" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="middle">7일</text>
+<text x="400" y="446" fill="#4E4640" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="middle">한 바퀴</text>
+<text x="870" y="226" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">월  재료 확인</text>
+<text x="870" y="260" fill="#4E4640" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">기부처 3곳 · 오후 2시</text>
+<path d="M870 280H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<text x="870" y="314" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">화  메뉴 정하기</text>
+<text x="870" y="348" fill="#4E4640" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">간사와 봉사자 · 30분</text>
+<path d="M870 368H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<text x="870" y="402" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">목  함께 조리</text>
+<text x="870" y="436" fill="#4E4640" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">봉사자 6명 · 3시간</text>
+<path d="M870 456H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<text x="870" y="490" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">금  나눔 식사</text>
+<text x="870" y="524" fill="#4E4640" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">평균 62끼 · 저녁 6시</text>
+<path d="M870 544H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<text x="870" y="578" fill="#2A2420" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">일  정산과 기록</text>
+<text x="870" y="612" fill="#4E4640" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">회계 담당 · 1시간</text>
+<path d="M870 632H1208" fill="none" stroke="#D3CBC0" stroke-width="1"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 60 612 65"><text data-pptx-placeholder-carrier="true" x="72" y="110" fill="#2A2420" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

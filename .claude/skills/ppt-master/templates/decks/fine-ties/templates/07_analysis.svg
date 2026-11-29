@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="fine-ties-master" data-pptx-master-name="가는 이음" data-pptx-layout="07_analysis" data-pptx-layout-name="역할 부담표">
+<rect width="1280" height="720" fill="#F6F3EE" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="table-72-150" data-pptx-native="table" data-pptx-fallback-sha256="e924594414913e88d2803e9ffa39488bb935eaf9cd421f117a429fe8ef661932"><metadata data-pptx-native="table">{"x":72,"y":150,"width":1136,"height":380,"strict_grid":true,"column_widths":[1.3,0.8,1,0.9,1.6],"columns":[{"text":"역할","fill":"#ECE6DD","color":"#2A2420","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"인원","fill":"#ECE6DD","color":"#2A2420","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"주당 시간","fill":"#ECE6DD","color":"#2A2420","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"맡은 일","fill":"#ECE6DD","color":"#2A2420","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"다음 해 변화","fill":"#ECE6DD","color":"#2A2420","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"운영 간사","fill":"#F6F3EE","color":"#2A2420","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"2","fill":"#F6F3EE","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"12","fill":"#A2441F","color":"#F6F3EE","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"5","fill":"#F6F3EE","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"간사 한 명 추가","fill":"#F6F3EE","color":"#2A2420","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"요리 봉사","fill":"#ECE6DD","color":"#2A2420","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"9","fill":"#ECE6DD","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"4","fill":"#ECE6DD","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"3","fill":"#ECE6DD","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"조리 교육 월 1회","fill":"#ECE6DD","color":"#2A2420","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"재료 기부처","fill":"#F6F3EE","color":"#2A2420","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"3","fill":"#F6F3EE","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"2","fill":"#F6F3EE","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"1","fill":"#F6F3EE","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"기부처 5곳으로","fill":"#F6F3EE","color":"#2A2420","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"회계 담당","fill":"#ECE6DD","color":"#2A2420","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"1","fill":"#ECE6DD","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"3","fill":"#ECE6DD","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"1","fill":"#ECE6DD","color":"#2A2420","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"정산 앱 도입","fill":"#ECE6DD","color":"#2A2420","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"동 주민센터","fill":"#F6F3EE","color":"#2A2420","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"1","fill":"#F6F3EE","color":"#2A2420","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"1","fill":"#F6F3EE","color":"#2A2420","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"3","fill":"#F6F3EE","color":"#2A2420","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"공간 사용 협약","fill":"#F6F3EE","color":"#2A2420","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#D3CBC0","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="72" y="150" width="263.7142857142857" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M72 150h263.7142857142857" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="90" y="190.66666666666666" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">역할</text>
+<rect x="335.7142857142857" y="150" width="162.2857142857143" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M335.7142857142857 150h162.2857142857143" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="480" y="190.66666666666666" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">인원</text>
+<rect x="498" y="150" width="202.85714285714286" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M498 150h202.85714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="682.8571428571429" y="190.66666666666666" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">주당 시간</text>
+<rect x="700.8571428571429" y="150" width="182.57142857142858" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M700.8571428571429 150h182.57142857142858" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="865.4285714285714" y="190.66666666666666" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">맡은 일</text>
+<rect x="883.4285714285714" y="150" width="324.5714285714286" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M883.4285714285714 150h324.5714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="901.4285714285714" y="190.66666666666666" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">다음 해 변화</text>
+<rect x="72" y="213.33333333333334" width="263.7142857142857" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M72 213.33333333333334h263.7142857142857" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="90" y="254" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">운영 간사</text>
+<rect x="335.7142857142857" y="213.33333333333334" width="162.2857142857143" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M335.7142857142857 213.33333333333334h162.2857142857143" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="480" y="254" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">2</text>
+<rect x="498" y="213.33333333333334" width="202.85714285714286" height="63.333333333333336" fill="#A2441F" />
+<path d="M498 213.33333333333334h202.85714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="682.8571428571429" y="254" fill="#F6F3EE" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">12</text>
+<rect x="700.8571428571429" y="213.33333333333334" width="182.57142857142858" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M700.8571428571429 213.33333333333334h182.57142857142858" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="865.4285714285714" y="254" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">5</text>
+<rect x="883.4285714285714" y="213.33333333333334" width="324.5714285714286" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M883.4285714285714 213.33333333333334h324.5714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="901.4285714285714" y="254" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">간사 한 명 추가</text>
+<rect x="72" y="276.6666666666667" width="263.7142857142857" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M72 276.6666666666667h263.7142857142857" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="90" y="317.33333333333337" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">요리 봉사</text>
+<rect x="335.7142857142857" y="276.6666666666667" width="162.2857142857143" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M335.7142857142857 276.6666666666667h162.2857142857143" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="480" y="317.33333333333337" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">9</text>
+<rect x="498" y="276.6666666666667" width="202.85714285714286" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M498 276.6666666666667h202.85714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="682.8571428571429" y="317.33333333333337" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">4</text>
+<rect x="700.8571428571429" y="276.6666666666667" width="182.57142857142858" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M700.8571428571429 276.6666666666667h182.57142857142858" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="865.4285714285714" y="317.33333333333337" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">3</text>
+<rect x="883.4285714285714" y="276.6666666666667" width="324.5714285714286" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M883.4285714285714 276.6666666666667h324.5714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="901.4285714285714" y="317.33333333333337" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">조리 교육 월 1회</text>
+<rect x="72" y="340" width="263.7142857142857" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M72 340h263.7142857142857" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="90" y="380.6666666666667" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">재료 기부처</text>
+<rect x="335.7142857142857" y="340" width="162.2857142857143" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M335.7142857142857 340h162.2857142857143" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="480" y="380.6666666666667" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">3</text>
+<rect x="498" y="340" width="202.85714285714286" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M498 340h202.85714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="682.8571428571429" y="380.6666666666667" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">2</text>
+<rect x="700.8571428571429" y="340" width="182.57142857142858" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M700.8571428571429 340h182.57142857142858" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="865.4285714285714" y="380.6666666666667" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">1</text>
+<rect x="883.4285714285714" y="340" width="324.5714285714286" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M883.4285714285714 340h324.5714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="901.4285714285714" y="380.6666666666667" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">기부처 5곳으로</text>
+<rect x="72" y="403.33333333333337" width="263.7142857142857" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M72 403.33333333333337h263.7142857142857" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="90" y="444.00000000000006" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">회계 담당</text>
+<rect x="335.7142857142857" y="403.33333333333337" width="162.2857142857143" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M335.7142857142857 403.33333333333337h162.2857142857143" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="480" y="444.00000000000006" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">1</text>
+<rect x="498" y="403.33333333333337" width="202.85714285714286" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M498 403.33333333333337h202.85714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="682.8571428571429" y="444.00000000000006" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">3</text>
+<rect x="700.8571428571429" y="403.33333333333337" width="182.57142857142858" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M700.8571428571429 403.33333333333337h182.57142857142858" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="865.4285714285714" y="444.00000000000006" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">1</text>
+<rect x="883.4285714285714" y="403.33333333333337" width="324.5714285714286" height="63.333333333333336" fill="#ECE6DD" />
+<path d="M883.4285714285714 403.33333333333337h324.5714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="901.4285714285714" y="444.00000000000006" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">정산 앱 도입</text>
+<rect x="72" y="466.6666666666667" width="263.7142857142857" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M72 466.6666666666667h263.7142857142857" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="90" y="507.33333333333337" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">동 주민센터</text>
+<rect x="335.7142857142857" y="466.6666666666667" width="162.2857142857143" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M335.7142857142857 466.6666666666667h162.2857142857143" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="480" y="507.33333333333337" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">1</text>
+<rect x="498" y="466.6666666666667" width="202.85714285714286" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M498 466.6666666666667h202.85714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="682.8571428571429" y="507.33333333333337" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">1</text>
+<rect x="700.8571428571429" y="466.6666666666667" width="182.57142857142858" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M700.8571428571429 466.6666666666667h182.57142857142858" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="865.4285714285714" y="507.33333333333337" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">3</text>
+<rect x="883.4285714285714" y="466.6666666666667" width="324.5714285714286" height="63.333333333333336" fill="#F6F3EE" />
+<path d="M883.4285714285714 466.6666666666667h324.5714285714286" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="901.4285714285714" y="507.33333333333337" fill="#2A2420" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">공간 사용 협약</text>
+</g><text x="72" y="590" fill="#4E4640" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">맡은 일 = 4쪽 표의 책임·참여 표시 수 · 강조 칸은 주당 10시간 이상</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 60 331 65"><text data-pptx-placeholder-carrier="true" x="72" y="110" fill="#2A2420" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

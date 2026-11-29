@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="fine-ties-master" data-pptx-master-name="가는 이음" data-pptx-layout="06_register" data-pptx-layout-name="두 줄 추세">
+<rect width="1280" height="720" fill="#F6F3EE" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="chart-72-150" data-pptx-native="chart" data-pptx-fallback-sha256="86dedcfed3afe9132a66dd59b54de5f85ef0437d2960a39ac6889e6dadca8291"><metadata data-pptx-native="chart">{"x":72,"y":150,"width":1136,"height":480,"type":"line","categories":["7월","8월","9월","10월","11월","12월"],"series":[{"name":"참여 가구","values":[18,24,31,39,46,55]},{"name":"나눔 식사 (10끼)","values":[12,14,17,19,22,24]}],"style":{"font_family":"Pretendard","color":"#2A2420","background_color":"#ECE6DD","colors":["#A2441F","#52612A"]},"axes":{"value":{"minimum":0,"maximum":60,"major_unit":15}},"show_legend":true,"legend_position":"top"}</metadata><rect x="72" y="150" width="1136" height="480" fill="#ECE6DD" />
+<path d="M134 572h1037" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="122" y="578" fill="#4E4640" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M134 478.25h1037" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="122" y="484.25" fill="#4E4640" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">15</text>
+<path d="M134 384.5h1037" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="122" y="390.5" fill="#4E4640" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">30</text>
+<path d="M134 290.75h1037" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="122" y="296.75" fill="#4E4640" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">45</text>
+<path d="M134 197h1037" fill="none" stroke="#D3CBC0" stroke-width="1" />
+<text x="122" y="203" fill="#4E4640" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">60</text>
+<text x="134" y="608" fill="#2A2420" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">7월</text>
+<text x="341.4" y="608" fill="#2A2420" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">8월</text>
+<text x="548.8" y="608" fill="#2A2420" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">9월</text>
+<text x="756.2" y="608" fill="#2A2420" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">10월</text>
+<text x="963.6" y="608" fill="#2A2420" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">11월</text>
+<text x="1171" y="608" fill="#2A2420" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">12월</text>
+<path d="M134 459.5L341.4 422L548.8 378.25L756.2 328.25L963.6 284.5L1171 228.25" fill="none" stroke="#A2441F" stroke-width="4" />
+<circle cx="134" cy="459.5" r="6" fill="#A2441F" />
+<circle cx="341.4" cy="422" r="6" fill="#A2441F" />
+<circle cx="548.8" cy="378.25" r="6" fill="#A2441F" />
+<circle cx="756.2" cy="328.25" r="6" fill="#A2441F" />
+<circle cx="963.6" cy="284.5" r="6" fill="#A2441F" />
+<circle cx="1171" cy="228.25" r="6" fill="#A2441F" />
+<rect x="154" y="171" width="25" height="5" fill="#A2441F" />
+<text x="190" y="181" fill="#2A2420" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">참여 가구</text>
+<path d="M134 497L341.4 484.5L548.8 465.75L756.2 453.25L963.6 434.5L1171 422" fill="none" stroke="#52612A" stroke-width="4" />
+<circle cx="134" cy="497" r="6" fill="#52612A" />
+<circle cx="341.4" cy="484.5" r="6" fill="#52612A" />
+<circle cx="548.8" cy="465.75" r="6" fill="#52612A" />
+<circle cx="756.2" cy="453.25" r="6" fill="#52612A" />
+<circle cx="963.6" cy="434.5" r="6" fill="#52612A" />
+<circle cx="1171" cy="422" r="6" fill="#52612A" />
+<rect x="372" y="171" width="25" height="5" fill="#52612A" />
+<text x="408" y="181" fill="#2A2420" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">나눔 식사 (10끼)</text>
+</g><text x="72" y="676" fill="#4E4640" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">2026년 7–12월 · 식사 수는 10끼 단위</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 62 936 62"><text data-pptx-placeholder-carrier="true" x="72" y="110" fill="#2A2420" font-family="Pretendard" font-size="48" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

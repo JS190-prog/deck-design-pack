@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="fine-ties-master" data-pptx-master-name="가는 이음" data-pptx-layout="01_cover" data-pptx-layout-name="관계망 표지">
+<rect width="1280" height="720" fill="#F6F3EE" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="76" y="120" fill="#A2441F" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">모래내 공유 부엌 · 2027 운영 구조</text>
+<text x="76" y="392" fill="#4E4640" font-family="Pretendard" font-size="28" font-weight="700" text-anchor="start">여섯 역할과 일주일의 순환</text>
+<text x="76" y="640" fill="#6C635B" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">주민 운영위원회 · 2026.12</text>
+<path d="M760 200L930 150M930 150L1110 230M760 200L820 370M930 150L820 370M930 150L1010 400M1110 230L1010 400M820 370L1010 400M1010 400L1170 470M820 370L760 560M1010 400L950 600M760 560L950 600M950 600L1120 640M1170 470L1120 640" fill="none" stroke="#A2441F" stroke-width="1.5"/>
+<circle cx="760" cy="200" r="11.5" fill="#A2441F"/>
+<circle cx="760" cy="200" r="8.5" fill="#F6F3EE"/>
+<circle cx="930" cy="150" r="11.5" fill="#A2441F"/>
+<circle cx="930" cy="150" r="8.5" fill="#F6F3EE"/>
+<circle cx="1110" cy="230" r="11.5" fill="#A2441F"/>
+<circle cx="1110" cy="230" r="8.5" fill="#F6F3EE"/>
+<circle cx="820" cy="370" r="11.5" fill="#A2441F"/>
+<circle cx="820" cy="370" r="8.5" fill="#F6F3EE"/>
+<circle cx="1010" cy="400" r="16" fill="#A2441F"/>
+<circle cx="1170" cy="470" r="11.5" fill="#A2441F"/>
+<circle cx="1170" cy="470" r="8.5" fill="#F6F3EE"/>
+<circle cx="760" cy="560" r="11.5" fill="#A2441F"/>
+<circle cx="760" cy="560" r="8.5" fill="#F6F3EE"/>
+<circle cx="950" cy="600" r="11.5" fill="#A2441F"/>
+<circle cx="950" cy="600" r="8.5" fill="#F6F3EE"/>
+<circle cx="1120" cy="640" r="11.5" fill="#A2441F"/>
+<circle cx="1120" cy="640" r="8.5" fill="#F6F3EE"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 236 693 109"><text data-pptx-placeholder-carrier="true" x="72" y="320" fill="#2A2420" font-family="Pretendard" font-size="84" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

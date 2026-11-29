@@ -109,6 +109,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "fine-ties": {
+    "summary": "마을 공유 부엌의 여섯 역할, 일주일 순환, 책임 분담, 참여의 겹을 가는 선의 관계도로 설명하는 운영 구조 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#A2441F",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "gentle-links": {
     "summary": "이어진 둥근 형태로 학습 흐름과 다음 행동을 보여 줍니다.",
     "canvas_format": "ppt169",
