@@ -76,6 +76,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "day-journey": {
+    "summary": "보건소 모바일 접종 예약을 이용자의 하루, 감정 곡선, 갈래, 서비스 뒷면, 이탈 지점으로 분석하는 사용자 여정 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#7A3B95",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "depth-field": {
     "summary": "three.js로 직접 렌더한 3D 장면을 배경에 까는 다크 테크 키노트 덱 — 기술 비전·아키텍처 발표, AI·데이터 플랫폼 소개, 해커톤 데모, 미래 전략 키노트 (reveal.js-threejs 계열의 3D 배경 슬라이드에서 착안)",
     "canvas_format": "ppt169",

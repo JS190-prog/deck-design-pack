@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="day-journey-master" data-pptx-master-name="하루 여정" data-pptx-layout="03_detail" data-pptx-layout-name="감정 곡선 여정">
+<rect width="1280" height="720" fill="#F7F7FC" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="75" y="166" width="222" height="470" fill="#E5E0F6"/>
+<text x="186" y="206" fill="#232035" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="middle">알림</text>
+<rect x="301" y="166" width="222" height="470" fill="#D9EFE5"/>
+<text x="412" y="206" fill="#232035" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="middle">예약 화면</text>
+<rect x="527" y="166" width="222" height="470" fill="#FADFD2"/>
+<text x="638" y="206" fill="#232035" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="middle">시간 선택</text>
+<rect x="753" y="166" width="222" height="470" fill="#D8E7F7"/>
+<text x="864" y="206" fill="#232035" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="middle">방문</text>
+<rect x="979" y="166" width="222" height="470" fill="#E5E0F6"/>
+<text x="1090" y="206" fill="#232035" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="middle">확인</text>
+<path d="M75 420H1205" fill="none" stroke="#CFCBDD" stroke-width="2"/>
+<text x="80" y="284" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">좋음</text>
+<text x="80" y="556" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">나쁨</text>
+<path d="M186 360L412 420L638 480L864 540L1090 360" fill="none" stroke="#7A3B95" stroke-width="4"/>
+<circle cx="186" cy="360" r="10" fill="#7A3B95"/>
+<text x="186" y="336" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">문자가 왔다</text>
+<circle cx="412" cy="420" r="10" fill="#7A3B95"/>
+<text x="412" y="396" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">메뉴가 많다</text>
+<circle cx="638" cy="480" r="10" fill="#7A3B95"/>
+<text x="638" y="456" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">빈 시간이 안 보인다</text>
+<circle cx="864" cy="540" r="14" fill="#B23E2A"/>
+<text x="864" y="510" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">줄이 길다</text>
+<circle cx="1090" cy="360" r="10" fill="#7A3B95"/>
+<text x="1090" y="336" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="middle">확인서가 바로 온다</text>
+<text x="864" y="604" fill="#B23E2A" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">평균 대기 41분</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 84 897 60"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#232035" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

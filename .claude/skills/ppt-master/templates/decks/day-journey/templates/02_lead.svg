@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="day-journey-master" data-pptx-master-name="하루 여정" data-pptx-layout="02_lead" data-pptx-layout-name="하루 시간 막대">
+<rect width="1280" height="720" fill="#F7F7FC" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="72" y="214" fill="#7A3B95" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">22–24시에 290건 · 전체의 23%</text>
+<rect x="76" y="588" width="86" height="12" fill="#D8E7F7"/>
+<text x="119" y="578" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">12</text>
+<text x="76" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">0시</text>
+<rect x="170.6" y="596" width="86" height="4" fill="#D8E7F7"/>
+<text x="213.6" y="586" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">4</text>
+<text x="170.6" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">2시</text>
+<rect x="265.2" y="598" width="86" height="2" fill="#D8E7F7"/>
+<text x="308.2" y="588" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">2</text>
+<text x="265.2" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">4시</text>
+<rect x="359.79999999999995" y="582" width="86" height="18" fill="#E5E0F6"/>
+<text x="402.79999999999995" y="572" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">18</text>
+<text x="359.79999999999995" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">6시</text>
+<rect x="454.4" y="504" width="86" height="96" fill="#E5E0F6"/>
+<text x="497.4" y="494" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">96</text>
+<text x="454.4" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">8시</text>
+<rect x="549" y="512" width="86" height="88" fill="#E5E0F6"/>
+<text x="592" y="502" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">88</text>
+<text x="549" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">10시</text>
+<rect x="643.5999999999999" y="460" width="86" height="140" fill="#D9EFE5"/>
+<text x="686.5999999999999" y="450" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">140</text>
+<text x="643.5999999999999" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">12시</text>
+<rect x="738.1999999999999" y="498" width="86" height="102" fill="#D9EFE5"/>
+<text x="781.1999999999999" y="488" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">102</text>
+<text x="738.1999999999999" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">14시</text>
+<rect x="832.8" y="526" width="86" height="74" fill="#D9EFE5"/>
+<text x="875.8" y="516" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">74</text>
+<text x="832.8" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">16시</text>
+<rect x="927.4" y="432" width="86" height="168" fill="#FADFD2"/>
+<text x="970.4" y="422" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">168</text>
+<text x="927.4" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">18시</text>
+<rect x="1022" y="354" width="86" height="246" fill="#FADFD2"/>
+<text x="1065" y="344" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">246</text>
+<text x="1022" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">20시</text>
+<rect x="1116.6" y="310" width="86" height="290" fill="#FADFD2"/>
+<text x="1159.6" y="300" fill="#232035" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">290</text>
+<text x="1116.6" y="634" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">22시</text>
+<path d="M72 600H1208" fill="none" stroke="#232035" stroke-width="2"/>
+<rect x="72" y="662" width="22" height="22" fill="#D8E7F7"/>
+<text x="104" y="681" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">새벽</text>
+<rect x="222" y="662" width="22" height="22" fill="#E5E0F6"/>
+<text x="254" y="681" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">오전</text>
+<rect x="372" y="662" width="22" height="22" fill="#D9EFE5"/>
+<text x="404" y="681" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">오후</text>
+<rect x="522" y="662" width="22" height="22" fill="#FADFD2"/>
+<text x="554" y="681" fill="#47435C" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">저녁</text>
+<text x="1208" y="681" fill="#66627A" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">2026년 10월 · 1,240건</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 80 836 65"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#232035" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

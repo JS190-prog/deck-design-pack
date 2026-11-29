@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="day-journey-master" data-pptx-master-name="하루 여정" data-pptx-layout="08_closing" data-pptx-layout-name="세 가지 개선 끝장">
+<rect width="1280" height="720" fill="#F7F7FC" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#E5E0F6"/>
+<text x="76" y="120" fill="#7A3B95" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">개선 계획</text>
+<rect x="72" y="320" width="368" height="240" fill="#D9EFE5"/>
+<text x="96" y="396" fill="#7A3B95" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">1</text>
+<text x="96" y="470" fill="#232035" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">빈 시간 바로 반영</text>
+<text x="96" y="512" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">백신 수량 연동</text>
+<rect x="456" y="320" width="368" height="240" fill="#D8E7F7"/>
+<text x="480" y="396" fill="#7A3B95" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">2</text>
+<text x="480" y="470" fill="#232035" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">문진표 12개 항목</text>
+<text x="480" y="512" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">작성 4분 → 2분</text>
+<rect x="840" y="320" width="368" height="240" fill="#FADFD2"/>
+<text x="864" y="396" fill="#7A3B95" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">3</text>
+<text x="864" y="470" fill="#232035" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">확인 버튼 하나</text>
+<text x="864" y="512" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">확인서 자동 발송</text>
+<text x="72" y="650" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">새솔구 보건소 디지털팀 · 2027년 1월 적용</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 158 782 94"><text data-pptx-placeholder-carrier="true" x="72" y="230" fill="#232035" font-family="Pretendard" font-size="72" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

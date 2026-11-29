@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="day-journey-master" data-pptx-master-name="하루 여정" data-pptx-layout="04_figure" data-pptx-layout-name="갈래 나무">
+<rect width="1280" height="720" fill="#F7F7FC" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="72" y="325" width="240" height="90" fill="#E5E0F6"/>
+<text x="92" y="363" fill="#232035" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">예약 화면 진입</text>
+<text x="92" y="397" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">1,240명</text>
+<path d="M312 370H420V225H560M420 370H560M420 370V515H560" fill="none" stroke="#7A3B95" stroke-width="3"/>
+<rect x="560" y="180" width="260" height="90" fill="#D9EFE5"/>
+<text x="580" y="218" fill="#232035" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">바로 예약 완료</text>
+<text x="580" y="252" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">62% · 768명</text>
+<rect x="560" y="325" width="260" height="90" fill="#D8E7F7"/>
+<text x="580" y="363" fill="#232035" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">날짜 다시 고름</text>
+<text x="580" y="397" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">26% · 322명</text>
+<rect x="560" y="470" width="260" height="90" fill="#FADFD2"/>
+<text x="580" y="508" fill="#232035" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">중간에 나감</text>
+<text x="580" y="542" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">12% · 150명</text>
+<path d="M820 370H860V300H920M860 370V440H920" fill="none" stroke="#7A3B95" stroke-width="3"/>
+<rect x="920" y="255" width="288" height="90" fill="#D9EFE5"/>
+<text x="940" y="293" fill="#232035" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">두 번째에 완료</text>
+<text x="940" y="327" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">19% · 236명</text>
+<rect x="920" y="395" width="288" height="90" fill="#FADFD2"/>
+<text x="940" y="433" fill="#232035" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">두 번째에 나감</text>
+<text x="940" y="467" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">7% · 86명</text>
+<text x="72" y="660" fill="#47435C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">최종 예약 완료 81% · 2026년 10월 1,240명 기준</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="72 80 874 65"><text data-pptx-placeholder-carrier="true" x="72" y="130" fill="#232035" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>
