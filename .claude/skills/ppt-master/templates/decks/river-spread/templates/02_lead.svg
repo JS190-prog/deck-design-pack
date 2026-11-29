@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="river-spread-master" data-pptx-master-name="물가의 지면" data-pptx-layout="02_lead" data-pptx-layout-name="계단의 양면 펼침">
+<rect width="1280" height="720" fill="#F1F5FD" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="842 123 380 60"><text data-pptx-placeholder-carrier="true" x="842" y="169" fill="#152849" font-family="Pretendard" font-size="46" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<rect x="0" y="0" width="806" height="720" fill="#103165"/>
+<path d="M0 274h187.04000000000002v36h160.32v36h160.32v36h160.32v54h-668Z" fill="#FFDBAA" stroke="#FFDBAA" stroke-width="1"/>
+<path d="M0 485H804M48 525h690M171 573h633" fill="none" stroke="#4D6589" stroke-width="2"/>
+<circle cx="436" cy="113" r="53" fill="#FFDBAA"/>
+<path d="M806 0v720" fill="none" stroke="#4D6589" stroke-width="2"/>
+<text x="848" y="105" fill="#103165" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">장면 01  /  오전 7시</text>
+<text x="848" y="241" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">물 아래 두 단은 잠겨 있습니다.</text>
+<text x="848" y="280" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">마른 네 단은 동쪽부터 이어져</text>
+<text x="848" y="318" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">걷는 사람과 쉬는 사람이</text>
+<text x="848" y="356" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">각자 속도로 오갈 수 있습니다.</text>
+<text x="849" y="650" fill="#314A6C" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">수면이 낮았던 평일 아침</text>
+</svg>

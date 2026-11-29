@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="river-spread-master" data-pptx-master-name="물가의 지면" data-pptx-layout="07_analysis" data-pptx-layout-name="독자를 위한 현장 목록">
+<rect width="1280" height="720" fill="#F1F5FD" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="66 50 553 73"><text data-pptx-placeholder-carrier="true" x="66" y="106" fill="#152849" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<g id="table-65-166" data-pptx-native="table" data-pptx-fallback-sha256="019a35639a908be38b68580a18116812f74f027bc4e8bba3588d8a415e52b942"><metadata data-pptx-native="table">{"x":65,"y":166,"width":832,"height":445,"strict_grid":true,"column_widths":[1,1.1,1.75],"columns":[{"text":"지점","fill":"#DFEDFB","color":"#152849","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"시간대","fill":"#DFEDFB","color":"#152849","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"읽어 둘 내용","fill":"#DFEDFB","color":"#152849","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"버드나무","fill":"#F1F5FD","color":"#152849","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"오전 8시","fill":"#F1F5FD","color":"#152849","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"그늘에 벤치가 한 곳","fill":"#F1F5FD","color":"#152849","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"수변 계단","fill":"#DFEDFB","color":"#152849","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"오후 4시","fill":"#DFEDFB","color":"#152849","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"물에 잠긴 단은 닫힘","fill":"#DFEDFB","color":"#152849","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"하류 방향","fill":"#F1F5FD","color":"#152849","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"오후 7시","fill":"#F1F5FD","color":"#152849","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"난간 조명이 켜짐","fill":"#F1F5FD","color":"#152849","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#A6BCD8","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="65" y="166" width="216.1038961038961" height="111.25" fill="#DFEDFB" />
+<path d="M65 166h216.1038961038961" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="83" y="230.625" fill="#152849" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">지점</text>
+<rect x="281.1038961038961" y="166" width="237.71428571428572" height="111.25" fill="#DFEDFB" />
+<path d="M281.1038961038961 166h237.71428571428572" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="299.1038961038961" y="230.625" fill="#152849" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">시간대</text>
+<rect x="518.8181818181818" y="166" width="378.1818181818182" height="111.25" fill="#DFEDFB" />
+<path d="M518.8181818181818 166h378.1818181818182" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="536.8181818181818" y="230.625" fill="#152849" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">읽어 둘 내용</text>
+<rect x="65" y="277.25" width="216.1038961038961" height="111.25" fill="#F1F5FD" />
+<path d="M65 277.25h216.1038961038961" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="83" y="341.875" fill="#152849" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">버드나무</text>
+<rect x="281.1038961038961" y="277.25" width="237.71428571428572" height="111.25" fill="#F1F5FD" />
+<path d="M281.1038961038961 277.25h237.71428571428572" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="299.1038961038961" y="341.875" fill="#152849" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">오전 8시</text>
+<rect x="518.8181818181818" y="277.25" width="378.1818181818182" height="111.25" fill="#F1F5FD" />
+<path d="M518.8181818181818 277.25h378.1818181818182" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="536.8181818181818" y="341.875" fill="#152849" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">그늘에 벤치가 한 곳</text>
+<rect x="65" y="388.5" width="216.1038961038961" height="111.25" fill="#DFEDFB" />
+<path d="M65 388.5h216.1038961038961" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="83" y="453.125" fill="#152849" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">수변 계단</text>
+<rect x="281.1038961038961" y="388.5" width="237.71428571428572" height="111.25" fill="#DFEDFB" />
+<path d="M281.1038961038961 388.5h237.71428571428572" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="299.1038961038961" y="453.125" fill="#152849" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">오후 4시</text>
+<rect x="518.8181818181818" y="388.5" width="378.1818181818182" height="111.25" fill="#DFEDFB" />
+<path d="M518.8181818181818 388.5h378.1818181818182" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="536.8181818181818" y="453.125" fill="#152849" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">물에 잠긴 단은 닫힘</text>
+<rect x="65" y="499.75" width="216.1038961038961" height="111.25" fill="#F1F5FD" />
+<path d="M65 499.75h216.1038961038961" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="83" y="564.375" fill="#152849" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">하류 방향</text>
+<rect x="281.1038961038961" y="499.75" width="237.71428571428572" height="111.25" fill="#F1F5FD" />
+<path d="M281.1038961038961 499.75h237.71428571428572" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="299.1038961038961" y="564.375" fill="#152849" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">오후 7시</text>
+<rect x="518.8181818181818" y="499.75" width="378.1818181818182" height="111.25" fill="#F1F5FD" />
+<path d="M518.8181818181818 499.75h378.1818181818182" fill="none" stroke="#A6BCD8" stroke-width="1" />
+<text x="536.8181818181818" y="564.375" fill="#152849" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">난간 조명이 켜짐</text>
+</g><path d="M927 156v484" fill="none" stroke="#4D6589" stroke-width="2" />
+<rect x="950" y="169" width="271" height="442" fill="#DFEDFB" />
+<path d="M950 516L1221 412V611H950Z" fill="#103165" stroke="#103165" stroke-width="1" />
+<path d="M950 332h63.28000000000001v36h54.239999999999995v36h54.239999999999995v36h54.239999999999995v54h-226Z" fill="#FFDBAA" stroke="#FFDBAA" stroke-width="1" />
+</svg>

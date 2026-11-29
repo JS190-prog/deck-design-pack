@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="river-spread-master" data-pptx-master-name="물가의 지면" data-pptx-layout="04_figure" data-pptx-layout-name="해 질 무렵 인용 지면">
+<rect width="1280" height="720" fill="#F1F5FD" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#103165"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="68 198 742 112"><text data-pptx-placeholder-carrier="true" x="68" y="284" fill="#F1F5FD" font-family="Pretendard" font-size="86" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="68" y="399" fill="#F1F5FD" font-family="Pretendard" font-size="83" font-weight="900" text-anchor="start">여기가 마루 같아요</text>
+<path d="M64 144H1210M64 464H1210" fill="none" stroke="#F1F5FD" stroke-width="2"/>
+<path d="M955 488v173" fill="none" stroke="#4D6589" stroke-width="2"/>
+<text x="67" y="586" fill="#F1F5FD" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">계단 끝에서 만난 산책자</text>
+<text x="989" y="585" fill="#F1F5FD" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">개방 4일째</text>
+<text x="989" y="630" fill="#F1F5FD" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">저녁 7시</text>
+</svg>

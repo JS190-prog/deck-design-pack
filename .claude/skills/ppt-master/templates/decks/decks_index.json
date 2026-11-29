@@ -330,6 +330,17 @@
       "delivery_purpose": "text"
     }
   },
+  "river-spread": {
+    "summary": "닫혀 있던 수변 계단이 산책 구간으로 바뀐 과정을 큰 그림, 현장 인용과 짧은 캡션으로 엮는 매거진 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#103165",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "root-canopy": {
     "summary": "골목 정원의 그늘·향기·빗물 구획을 잎맥과 이어지는 곡선으로 설명하는 조성 제안 덱입니다.",
     "canvas_format": "ppt169",
