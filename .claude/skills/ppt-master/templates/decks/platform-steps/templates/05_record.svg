@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="platform-steps-master" data-pptx-master-name="입체 작업장" data-pptx-layout="05_record" data-pptx-layout-name="시간대 부하와 출고 한계">
+<rect width="1280" height="720" fill="#EFF7F3" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="54" y="57" fill="#14647C" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">공동 선별장   /   05</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 67 484 74"><text data-pptx-placeholder-carrier="true" x="54" y="122" fill="#193641" font-family="Pretendard" font-size="49" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<g id="chart-60-176" data-pptx-native="chart" data-pptx-fallback-sha256="1599dd4593d4aad25058cb6fae7bc92aa6e01ae0486d4d009d1de07f50f311f0"><metadata data-pptx-native="chart">{"x":60,"y":176,"width":767,"height":468,"type":"line","categories":["11시","12시","14시","16시"],"series":[{"name":"유입","values":[26,32,38,28]},{"name":"출고 한계","values":[34,34,34,34]}],"style":{"font_family":"Pretendard","color":"#193641","background_color":"#DAE9ED","colors":["#14647C","#193641"]},"axes":{"value":{"minimum":0,"maximum":48,"major_unit":12}},"show_legend":true,"legend_position":"top"}</metadata><rect x="60" y="176" width="767" height="468" fill="#DAE9ED" />
+<path d="M122 586h668" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="110" y="592" fill="#294955" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M122 495.25h668" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="110" y="501.25" fill="#294955" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">12</text>
+<path d="M122 404.5h668" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="110" y="410.5" fill="#294955" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">24</text>
+<path d="M122 313.75h668" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="110" y="319.75" fill="#294955" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">36</text>
+<path d="M122 223h668" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="110" y="229" fill="#294955" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">48</text>
+<text x="122" y="622" fill="#193641" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">11시</text>
+<text x="344.66666666666663" y="622" fill="#193641" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">12시</text>
+<text x="567.3333333333333" y="622" fill="#193641" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">14시</text>
+<text x="790" y="622" fill="#193641" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">16시</text>
+<path d="M122 389.375L344.66666666666663 344L567.3333333333333 298.625L790 374.25" fill="none" stroke="#14647C" stroke-width="4" />
+<circle cx="122" cy="389.375" r="6" fill="#14647C" />
+<circle cx="344.66666666666663" cy="344" r="6" fill="#14647C" />
+<circle cx="567.3333333333333" cy="298.625" r="6" fill="#14647C" />
+<circle cx="790" cy="374.25" r="6" fill="#14647C" />
+<rect x="142" y="197" width="25" height="5" fill="#14647C" />
+<text x="178" y="207" fill="#193641" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">유입</text>
+<path d="M122 328.875L344.66666666666663 328.875L567.3333333333333 328.875L790 328.875" fill="none" stroke="#193641" stroke-width="4" />
+<circle cx="122" cy="328.875" r="6" fill="#193641" />
+<circle cx="344.66666666666663" cy="328.875" r="6" fill="#193641" />
+<circle cx="567.3333333333333" cy="328.875" r="6" fill="#193641" />
+<circle cx="790" cy="328.875" r="6" fill="#193641" />
+<rect x="360" y="197" width="25" height="5" fill="#193641" />
+<text x="396" y="207" fill="#193641" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">출고 한계</text>
+</g><path d="M872 618l344 -172" fill="none" stroke="#ACC9CD" stroke-width="6" />
+<text x="875" y="392" fill="#14647C" font-family="Pretendard" font-size="118" font-weight="900" text-anchor="start">+4</text>
+<text x="881" y="446" fill="#193641" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">상자 임시 보관</text>
+<text x="881" y="495" fill="#294955" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">14시 수요 38개</text>
+<text x="881" y="530" fill="#294955" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">출고 한계 34개</text>
+</svg>

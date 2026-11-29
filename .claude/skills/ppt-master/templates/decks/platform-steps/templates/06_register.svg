@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="platform-steps-master" data-pptx-master-name="입체 작업장" data-pptx-layout="06_register" data-pptx-layout-name="병목 확대와 대기 구역">
+<rect width="1280" height="720" fill="#EFF7F3" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="54" y="57" fill="#14647C" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">공동 선별장   /   06</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 67 563 82"><text data-pptx-placeholder-carrier="true" x="54" y="131" fill="#193641" font-family="Pretendard" font-size="57" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<path d="M68 314l184 -92 660 330 -184 92Z" fill="#DAE9ED" stroke="#193641" stroke-width="2"/>
+<path d="M68 314l660 330v51l-660 -330Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M728 644l184 -92v51l-184 92Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<path d="M172 297l40 -20 70 35 -40 20Z" fill="#F5A17C" stroke="#193641" stroke-width="2"/>
+<path d="M172 297l70 35v29l-70 -35Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M242 332l40 -20v29l-40 20Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<path d="M285 354l40 -20 70 35 -40 20Z" fill="#F5A17C" stroke="#193641" stroke-width="2"/>
+<path d="M285 354l70 35v29l-70 -35Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M355 389l40 -20v29l-40 20Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<path d="M398 411l40 -20 70 35 -40 20Z" fill="#F5A17C" stroke="#193641" stroke-width="2"/>
+<path d="M398 411l70 35v29l-70 -35Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M468 446l40 -20v29l-40 20Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<path d="M511 468l40 -20 70 35 -40 20Z" fill="#F5A17C" stroke="#193641" stroke-width="2"/>
+<path d="M511 468l70 35v29l-70 -35Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M581 503l40 -20v29l-40 20Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<text x="890" y="354" fill="#14647C" font-family="Pretendard" font-size="168" font-weight="900" text-anchor="start">4</text>
+<text x="897" y="416" fill="#193641" font-family="Pretendard" font-size="36" font-weight="800" text-anchor="start">예비 슬롯</text>
+<text x="897" y="467" fill="#294955" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">출고대 옆에 배치</text>
+<text x="897" y="502" fill="#294955" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">앞 상자부터 이동</text>
+</svg>

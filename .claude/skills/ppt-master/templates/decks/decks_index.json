@@ -231,6 +231,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "platform-steps": {
+    "summary": "공동 선별장의 상자 흐름을 입체 작업대, 합류 도식, 시간대별 부하, 인계표로 설명합니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#14647C",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "polarity": {
     "summary": "흑백 극성 반전 개발자 덱 — 기술 발표, 데모데이, 개발자 컨퍼런스, 플랫폼/인프라 소개 (Vercel 계열 모노크롬 + 메시 그라디언트에서 착안)",
     "canvas_format": "ppt169",

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="platform-steps-master" data-pptx-master-name="입체 작업장" data-pptx-layout="01_cover" data-pptx-layout-name="반송로 위 조감 표지">
+<rect width="1280" height="720" fill="#EFF7F3" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="58" y="73" fill="#14647C" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">공동 선별장 운영안</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 80 952 135"><text data-pptx-placeholder-carrier="true" x="54" y="193" fill="#193641" font-family="Pretendard" font-size="103" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M79 365l111 -55.5 270 135 -111 55.5Z" fill="#DAE9ED" stroke="#193641" stroke-width="2"/>
+<path d="M79 365l270 135v30l-270 -135Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M349 500l111 -55.5v30l-111 55.5Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<path d="M389 425l111 -55.5 270 135 -111 55.5Z" fill="#F5A17C" stroke="#193641" stroke-width="2"/>
+<path d="M389 425l270 135v51l-270 -135Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M659 560l111 -55.5v51l-111 55.5Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<path d="M702 483l111 -55.5 270 135 -111 55.5Z" fill="#DAE9ED" stroke="#193641" stroke-width="2"/>
+<path d="M702 483l270 135v66l-270 -135Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M972 618l111 -55.5v66l-111 55.5Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<path d="M105 350L1020 525" fill="none" stroke="#14647C" stroke-width="6"/>
+<text x="113" y="293" fill="#193641" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">01  접수</text>
+<text x="445" y="351" fill="#193641" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">02  선별</text>
+<text x="793" y="403" fill="#193641" font-family="Pretendard" font-size="31" font-weight="800" text-anchor="start">03  출고</text>
+</svg>

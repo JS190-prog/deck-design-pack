@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="platform-steps-master" data-pptx-master-name="입체 작업장" data-pptx-layout="04_figure" data-pptx-layout-name="부품 전개와 호출선">
+<rect width="1280" height="720" fill="#EFF7F3" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="54" y="57" fill="#14647C" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">공동 선별장   /   04</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 67 404 74"><text data-pptx-placeholder-carrier="true" x="54" y="122" fill="#193641" font-family="Pretendard" font-size="49" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<path d="M104 205l102 -51 293 146.5 -102 51Z" fill="#F5A17C" stroke="#193641" stroke-width="2"/>
+<path d="M104 205l293 146.5v24l-293 -146.5Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M397 351.5l102 -51v24l-102 51Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<path d="M449 247l110 -36h102" fill="none" stroke="#ACC9CD" stroke-width="6"/>
+<text x="693" y="218" fill="#14647C" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">손잡이 판</text>
+<text x="693" y="254" fill="#294955" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">손이 닿는 쪽에서 상자 방향을 돌립니다.</text>
+<path d="M104 347l102 -51 293 146.5 -102 51Z" fill="#DAE9ED" stroke="#193641" stroke-width="2"/>
+<path d="M104 347l293 146.5v24l-293 -146.5Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M397 493.5l102 -51v24l-102 51Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<path d="M449 389l110 -36h102" fill="none" stroke="#ACC9CD" stroke-width="6"/>
+<text x="693" y="360" fill="#14647C" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">지지판</text>
+<text x="693" y="396" fill="#294955" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">상자가 처지지 않도록 중앙을 받칩니다.</text>
+<path d="M104 488l102 -51 293 146.5 -102 51Z" fill="#F5A17C" stroke="#193641" stroke-width="2"/>
+<path d="M104 488l293 146.5v24l-293 -146.5Z" fill="#14647C" stroke="#193641" stroke-width="2"/>
+<path d="M397 634.5l102 -51v24l-102 51Z" fill="#193641" stroke="#193641" stroke-width="2"/>
+<path d="M449 530l110 -36h102" fill="none" stroke="#ACC9CD" stroke-width="6"/>
+<text x="693" y="501" fill="#14647C" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">하부 받침</text>
+<text x="693" y="537" fill="#294955" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">작업대 아래에 비운 상자를 넣습니다.</text>
+</svg>

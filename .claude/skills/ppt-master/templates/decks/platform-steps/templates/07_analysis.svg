@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="platform-steps-master" data-pptx-master-name="입체 작업장" data-pptx-layout="07_analysis" data-pptx-layout-name="처리량 인계표">
+<rect width="1280" height="720" fill="#EFF7F3" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="54" y="57" fill="#14647C" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">공동 선별장   /   07</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 67 563 74"><text data-pptx-placeholder-carrier="true" x="54" y="122" fill="#193641" font-family="Pretendard" font-size="49" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<g id="table-354-206" data-pptx-native="table" data-pptx-fallback-sha256="21bec96feba4a7d4d6e825d1a4339bfba4e77ee953927cc2ec7c6c2053c9b12b"><metadata data-pptx-native="table">{"x":354,"y":206,"width":859,"height":377,"strict_grid":true,"column_widths":[1.28,1.14,1.18],"columns":[{"text":"작업대","fill":"#DAE9ED","color":"#193641","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"능력 (개/시)","fill":"#DAE9ED","color":"#193641","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"계획 (개/시)","fill":"#DAE9ED","color":"#193641","align":"r","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"접수","fill":"#EFF7F3","color":"#193641","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"46","fill":"#14647C","color":"#EFF7F3","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"34","fill":"#EFF7F3","color":"#193641","align":"r","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"선별","fill":"#DAE9ED","color":"#193641","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"38","fill":"#DAE9ED","color":"#193641","align":"r","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"34","fill":"#DAE9ED","color":"#193641","align":"r","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"출고","fill":"#EFF7F3","color":"#193641","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"34","fill":"#EFF7F3","color":"#193641","align":"r","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"34","fill":"#EFF7F3","color":"#193641","align":"r","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#ACC9CD","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="354" y="206" width="305.4222222222223" height="94.25" fill="#DAE9ED" />
+<path d="M354 206h305.4222222222223" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="372" y="262.125" fill="#193641" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">작업대</text>
+<rect x="659.4222222222222" y="206" width="272.01666666666665" height="94.25" fill="#DAE9ED" />
+<path d="M659.4222222222222 206h272.01666666666665" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="913.4388888888889" y="262.125" fill="#193641" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">능력 (개/시)</text>
+<rect x="931.4388888888889" y="206" width="281.56111111111113" height="94.25" fill="#DAE9ED" />
+<path d="M931.4388888888889 206h281.56111111111113" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="1195" y="262.125" fill="#193641" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">계획 (개/시)</text>
+<rect x="354" y="300.25" width="305.4222222222223" height="94.25" fill="#EFF7F3" />
+<path d="M354 300.25h305.4222222222223" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="372" y="356.375" fill="#193641" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">접수</text>
+<rect x="659.4222222222222" y="300.25" width="272.01666666666665" height="94.25" fill="#14647C" />
+<path d="M659.4222222222222 300.25h272.01666666666665" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="913.4388888888889" y="356.375" fill="#EFF7F3" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">46</text>
+<rect x="931.4388888888889" y="300.25" width="281.56111111111113" height="94.25" fill="#EFF7F3" />
+<path d="M931.4388888888889 300.25h281.56111111111113" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="1195" y="356.375" fill="#193641" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">34</text>
+<rect x="354" y="394.5" width="305.4222222222223" height="94.25" fill="#DAE9ED" />
+<path d="M354 394.5h305.4222222222223" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="372" y="450.625" fill="#193641" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">선별</text>
+<rect x="659.4222222222222" y="394.5" width="272.01666666666665" height="94.25" fill="#DAE9ED" />
+<path d="M659.4222222222222 394.5h272.01666666666665" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="913.4388888888889" y="450.625" fill="#193641" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">38</text>
+<rect x="931.4388888888889" y="394.5" width="281.56111111111113" height="94.25" fill="#DAE9ED" />
+<path d="M931.4388888888889 394.5h281.56111111111113" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="1195" y="450.625" fill="#193641" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="end">34</text>
+<rect x="354" y="488.75" width="305.4222222222223" height="94.25" fill="#EFF7F3" />
+<path d="M354 488.75h305.4222222222223" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="372" y="544.875" fill="#193641" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">출고</text>
+<rect x="659.4222222222222" y="488.75" width="272.01666666666665" height="94.25" fill="#EFF7F3" />
+<path d="M659.4222222222222 488.75h272.01666666666665" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="913.4388888888889" y="544.875" fill="#193641" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">34</text>
+<rect x="931.4388888888889" y="488.75" width="281.56111111111113" height="94.25" fill="#EFF7F3" />
+<path d="M931.4388888888889 488.75h281.56111111111113" fill="none" stroke="#ACC9CD" stroke-width="1" />
+<text x="1195" y="544.875" fill="#193641" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="end">34</text>
+</g><path d="M56 328l96 -48 172 86 -96 48Z" fill="#F5A17C" stroke="#193641" stroke-width="2" />
+<path d="M56 328l172 86v50l-172 -86Z" fill="#14647C" stroke="#193641" stroke-width="2" />
+<path d="M228 414l96 -48v50l-96 48Z" fill="#193641" stroke="#193641" stroke-width="2" />
+<text x="54" y="236" fill="#294955" font-family="Pretendard" font-size="26" font-weight="600" text-anchor="start">능력에서</text>
+<text x="54" y="272" fill="#14647C" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">계획으로</text>
+<text x="56" y="650" fill="#294955" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">계획은 출고대 처리량에 맞춰 교대 일지에 기록합니다.</text>
+</svg>
