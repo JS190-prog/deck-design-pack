@@ -46,7 +46,7 @@
   "count-circuit": {
     "summary": "큰 수치와 기준선으로 운영 상태를 읽는 데이터 덱",
     "canvas_format": "ppt169",
-    "page_count": 10,
+    "page_count": 8,
     "primary_color": "#69E4BA",
     "defaults": {
       "mode": "pyramid",

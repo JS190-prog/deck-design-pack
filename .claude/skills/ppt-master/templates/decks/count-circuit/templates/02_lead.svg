@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="count-circuit-master" data-pptx-master-name="수치 회로" data-pptx-layout="02_lead" data-pptx-layout-name="목표 진척">
+<rect width="1280" height="720" fill="#142429" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="58" y="72" fill="#69E4BA" font-family="Pretendard" font-size="28" font-weight="800" text-anchor="start">수치 회로   /   목표 진척</text>
+
+<text x="54" y="365" fill="#69E4BA" font-family="Pretendard" font-size="210" font-weight="900" text-anchor="start">82.7%</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="760 216 463 77"><text data-pptx-placeholder-carrier="true" x="760" y="275" fill="#F4F7EB" font-family="Pretendard" font-size="54" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<text x="762" y="325" fill="#D7E6DE" font-family="Pretendard" font-size="27" font-weight="550" text-anchor="start">주간 목표 150개까지</text>
+
+<rect x="56" y="434" width="1168" height="111" fill="#21363D"/>
+<rect x="56" y="434" width="966" height="111" fill="#69E4BA"/>
+
+<path d="M1022 428V366H1050" fill="none" stroke="#69E4BA" stroke-width="3"/>
+<text x="79" y="506" fill="#142429" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">124개 회수</text>
+
+<text x="56" y="600" fill="#D7E6DE" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="start">0</text>
+<text x="1223" y="600" fill="#D7E6DE" font-family="Pretendard" font-size="25" font-weight="550" text-anchor="end">150</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="count-circuit-master" data-pptx-master-name="수치 회로" data-pptx-layout="03_detail" data-pptx-layout-name="거점별 추세">
+<rect width="1280" height="720" fill="#142429" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="58" y="70" fill="#69E4BA" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">수치 회로   /   거점별 추세</text>
+
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="58 87 1165 63"><text data-pptx-placeholder-carrier="true" x="58" y="138" fill="#F4F7EB" font-family="Pretendard" font-size="45" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+
+<g id="chart-58-177" data-pptx-native="chart" data-pptx-fallback-sha256="2aeb87ab4bc70d7c9fbe556864fa94f91be777a663b90503d4a8bad0b6c325e4"><metadata data-pptx-native="chart">{"x":58,"y":177,"width":1165,"height":463,"type":"line","categories":["1주","2주","3주","4주","5주"],"series":[{"name":"중앙","values":[31,34,38,48,54],"color":"#69E4BA"},{"name":"동쪽","values":[27,30,29,31,38],"color":"#F4F7EB"},{"name":"서쪽","values":[18,21,28,28,32],"color":"#3F9F8C"}],"style":{"font_family":"Pretendard","color":"#F4F7EB","background_color":"#21363D"},"value_axis":{"min":0,"max":60}}</metadata><rect x="58" y="177" width="1165" height="463" fill="#21363D" />
+<path d="M120 582h1066" fill="none" stroke="#38545A" stroke-width="1" />
+<text x="108" y="588" fill="#D7E6DE" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M120 492.5h1066" fill="none" stroke="#38545A" stroke-width="1" />
+<text x="108" y="498.5" fill="#D7E6DE" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">15</text>
+<path d="M120 403h1066" fill="none" stroke="#38545A" stroke-width="1" />
+<text x="108" y="409" fill="#D7E6DE" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">30</text>
+<path d="M120 313.5h1066" fill="none" stroke="#38545A" stroke-width="1" />
+<text x="108" y="319.5" fill="#D7E6DE" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">45</text>
+<path d="M120 224h1066" fill="none" stroke="#38545A" stroke-width="1" />
+<text x="108" y="230" fill="#D7E6DE" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">60</text>
+<text x="120" y="618" fill="#F4F7EB" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">1주</text>
+<text x="386.5" y="618" fill="#F4F7EB" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">2주</text>
+<text x="653" y="618" fill="#F4F7EB" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">3주</text>
+<text x="919.5" y="618" fill="#F4F7EB" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">4주</text>
+<text x="1186" y="618" fill="#F4F7EB" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">5주</text>
+<path d="M120 397.0333333333333L386.5 379.1333333333333L653 355.26666666666665L919.5 295.59999999999997L1186 259.8" fill="none" stroke="#69E4BA" stroke-width="4" />
+<circle cx="120" cy="397.0333333333333" r="6" fill="#69E4BA" />
+<circle cx="386.5" cy="379.1333333333333" r="6" fill="#69E4BA" />
+<circle cx="653" cy="355.26666666666665" r="6" fill="#69E4BA" />
+<circle cx="919.5" cy="295.59999999999997" r="6" fill="#69E4BA" />
+<circle cx="1186" cy="259.8" r="6" fill="#69E4BA" />
+<rect x="140" y="198" width="25" height="5" fill="#69E4BA" />
+<text x="176" y="208" fill="#F4F7EB" font-family="Pretendard" font-size="20" font-weight="650" text-anchor="start">중앙</text>
+<path d="M120 420.9L386.5 403L653 408.96666666666664L919.5 397.0333333333333L1186 355.26666666666665" fill="none" stroke="#F4F7EB" stroke-width="4" />
+<circle cx="120" cy="420.9" r="6" fill="#F4F7EB" />
+<circle cx="386.5" cy="403" r="6" fill="#F4F7EB" />
+<circle cx="653" cy="408.96666666666664" r="6" fill="#F4F7EB" />
+<circle cx="919.5" cy="397.0333333333333" r="6" fill="#F4F7EB" />
+<circle cx="1186" cy="355.26666666666665" r="6" fill="#F4F7EB" />
+<rect x="358" y="198" width="25" height="5" fill="#F4F7EB" />
+<text x="394" y="208" fill="#F4F7EB" font-family="Pretendard" font-size="20" font-weight="650" text-anchor="start">동쪽</text>
+<path d="M120 474.6L386.5 456.70000000000005L653 414.93333333333334L919.5 414.93333333333334L1186 391.06666666666666" fill="none" stroke="#3F9F8C" stroke-width="4" />
+<circle cx="120" cy="474.6" r="6" fill="#3F9F8C" />
+<circle cx="386.5" cy="456.70000000000005" r="6" fill="#3F9F8C" />
+<circle cx="653" cy="414.93333333333334" r="6" fill="#3F9F8C" />
+<circle cx="919.5" cy="414.93333333333334" r="6" fill="#3F9F8C" />
+<circle cx="1186" cy="391.06666666666666" r="6" fill="#3F9F8C" />
+<rect x="576" y="198" width="25" height="5" fill="#3F9F8C" />
+<text x="612" y="208" fill="#F4F7EB" font-family="Pretendard" font-size="20" font-weight="650" text-anchor="start">서쪽</text>
+</g>
+<text x="58" y="682" fill="#D7E6DE" font-family="Pretendard" font-size="22" font-weight="550" text-anchor="start">세 거점 모두 증가했다. 가장 큰 주간 증가는 3→4주 차 중앙 거점의 +10개다.</text>
+</svg>

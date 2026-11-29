@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="count-circuit-master" data-pptx-master-name="수치 회로" data-pptx-layout="05_record" data-pptx-layout-name="회수 경로">
+<rect width="1280" height="720" fill="#142429" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="57" y="72" fill="#69E4BA" font-family="Pretendard" font-size="27" font-weight="820" text-anchor="start">수치 회로   /   작업 흐름</text>
+
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="57 90 1166 91"><text data-pptx-placeholder-carrier="true" x="57" y="164" fill="#F4F7EB" font-family="Pretendard" font-size="58" font-weight="850" text-anchor="start">{{TITLE}}</text></g>
+
+<path d="M59 376H372M485 376H602Q659 376 730 255H819" fill="none" stroke="#69E4BA" stroke-width="24"/>
+
+<path d="M485 376H819M485 376H602Q659 376 730 509H819" fill="none" stroke="#3F9F8C" stroke-width="10"/>
+
+<rect x="255" y="330" width="260" height="92" fill="#21363D"/>
+<text x="276" y="389" fill="#F4F7EB" font-family="Pretendard" font-size="33" font-weight="820" text-anchor="start">124개 검수</text>
+
+<circle cx="832" cy="255" r="14" fill="#69E4BA"/>
+<circle cx="832" cy="376" r="12" fill="#3F9F8C"/>
+<circle cx="832" cy="509" r="12" fill="#3F9F8C"/>
+
+<text x="875" y="264" fill="#69E4BA" font-family="Pretendard" font-size="35" font-weight="800" text-anchor="start">92   출고 선반</text>
+<text x="875" y="387" fill="#F4F7EB" font-family="Pretendard" font-size="35" font-weight="800" text-anchor="start">21   세척 구역</text>
+<text x="875" y="518" fill="#F4F7EB" font-family="Pretendard" font-size="35" font-weight="800" text-anchor="start">11   점검 보관함</text>
+
+<text x="58" y="644" fill="#D7E6DE" font-family="Pretendard" font-size="24" font-weight="550" text-anchor="start">점검 대상으로 분류한 상자는 새 용기와 섞이지 않게 따로 보관합니다.</text>
+</svg>
