@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="signal-replay-master" data-pptx-master-name="신호 재생" data-pptx-layout="04_figure" data-pptx-layout-name="기록 처리 설정 전환">
+<rect width="1280" height="720" fill="#151419" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="64 63 553 70"><text data-pptx-placeholder-carrier="true" x="64" y="117" fill="#F4F0F8" font-family="Pretendard" font-size="54" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<rect x="0" y="190" width="640" height="420" fill="#24212A"/>
+<path d="M640 178v468" fill="none" stroke="#FFA351" stroke-width="3"/>
+<path d="M631 178h18l-9 12Z" fill="#FFA351" stroke="#FFA351" stroke-width="1"/>
+<text x="78" y="258" fill="#A6D5B2" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">변경 전</text>
+<text x="78" y="348" fill="#F4F0F8" font-family="Pretendard" font-size="41" font-weight="700" text-anchor="start">record = inline</text>
+<text x="78" y="433" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">응답 뒤로 밀림</text>
+<text x="78" y="552" fill="#FFA351" font-family="Pretendard" font-size="72" font-weight="900" text-anchor="start">180 ms</text>
+<text x="700" y="258" fill="#A6D5B2" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">변경 후</text>
+<text x="700" y="348" fill="#F4F0F8" font-family="Pretendard" font-size="41" font-weight="700" text-anchor="start">record = queued</text>
+<text x="700" y="433" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">잠금 확인 뒤 응답</text>
+<text x="700" y="552" fill="#FFA351" font-family="Pretendard" font-size="72" font-weight="900" text-anchor="start">132 ms</text>
+<text x="64" y="672" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">기록 작업은 별도 작업자가 처리합니다.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="signal-replay-master" data-pptx-master-name="신호 재생" data-pptx-layout="02_lead" data-pptx-layout-name="게이트에서 저장까지">
+<rect width="1280" height="720" fill="#151419" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="65 56 630 73"><text data-pptx-placeholder-carrier="true" x="65" y="112" fill="#F4F0F8" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M278 259H620L1040 510H280V306" fill="none" stroke="#A6D5B2" stroke-width="4"/>
+<path d="M620 192v214" fill="none" stroke="#FFA351" stroke-width="3"/>
+<path d="M611 192h18l-9 12Z" fill="#FFA351" stroke="#FFA351" stroke-width="1"/>
+<rect x="94" y="202" width="223" height="108" fill="#24212A"/>
+<text x="112" y="240" fill="#A6D5B2" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">01</text>
+<text x="112" y="285" fill="#F4F0F8" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">단말</text>
+<rect x="525" y="202" width="223" height="108" fill="#24212A"/>
+<text x="543" y="240" fill="#A6D5B2" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">02</text>
+<text x="543" y="285" fill="#F4F0F8" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">잠금 제어</text>
+<rect x="950" y="457" width="223" height="108" fill="#24212A"/>
+<text x="968" y="495" fill="#A6D5B2" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">03</text>
+<text x="968" y="540" fill="#F4F0F8" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">기록 큐</text>
+<text x="329" y="237" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">잠금 요청</text>
+<text x="760" y="301" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">잠금 확인</text>
+<text x="420" y="555" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">처리 이력 기록</text>
+<text x="68" y="661" fill="#DFD8E5" font-family="Pretendard" font-size="27" font-weight="600" text-anchor="start">단말에는 잠금이 확인되는 즉시 응답을 보내고 기록은 별도 경로로 넘깁니다.</text>
+</svg>

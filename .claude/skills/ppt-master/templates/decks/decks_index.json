@@ -385,6 +385,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "signal-replay": {
+    "summary": "자전거 보관소의 잠금 확인 지연을 시간축, 설정 변경, 재현 결과로 설명하는 기술 발표 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#FFA351",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "street-edition": {
     "summary": "제호와 가는 단 구분선으로 현장 소식을 읽히게 하는 덱",
     "canvas_format": "ppt169",

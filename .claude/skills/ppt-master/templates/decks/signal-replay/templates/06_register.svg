@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="signal-replay-master" data-pptx-master-name="신호 재생" data-pptx-layout="06_register" data-pptx-layout-name="재현 부하 곡선">
+<rect width="1280" height="720" fill="#151419" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="66 54 607 70"><text data-pptx-placeholder-carrier="true" x="66" y="108" fill="#F4F0F8" font-family="Pretendard" font-size="54" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<g id="chart-68-165" data-pptx-native="chart" data-pptx-fallback-sha256="34a3a97901bf66d31fa7a168142bef57966e61358efdb4f7229d52c2559ffedd"><metadata data-pptx-native="chart">{"x":68,"y":165,"width":1144,"height":410,"type":"line","categories":["10건","20건","30건","40건"],"series":[{"name":"변경 전","values":[136,168,205,278]},{"name":"변경 후","values":[98,116,144,193]}],"style":{"font_family":"Pretendard","color":"#F4F0F8","background_color":"#24212A","colors":["#A6D5B2","#FFA351"]},"axes":{"value":{"minimum":0,"maximum":320,"major_unit":80}},"show_legend":true,"legend_position":"top"}</metadata><rect x="68" y="165" width="1144" height="410" fill="#24212A" />
+<path d="M130 517h1045" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="118" y="523" fill="#DFD8E5" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M130 440.75h1045" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="118" y="446.75" fill="#DFD8E5" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">80</text>
+<path d="M130 364.5h1045" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="118" y="370.5" fill="#DFD8E5" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">160</text>
+<path d="M130 288.25h1045" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="118" y="294.25" fill="#DFD8E5" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">240</text>
+<path d="M130 212h1045" fill="none" stroke="#4E4658" stroke-width="1" />
+<text x="118" y="218" fill="#DFD8E5" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">320</text>
+<text x="130" y="553" fill="#F4F0F8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">10건</text>
+<text x="478.3333333333333" y="553" fill="#F4F0F8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">20건</text>
+<text x="826.6666666666666" y="553" fill="#F4F0F8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">30건</text>
+<text x="1175" y="553" fill="#F4F0F8" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">40건</text>
+<path d="M130 387.375L478.3333333333333 356.875L826.6666666666666 321.609375L1175 252.03125" fill="none" stroke="#A6D5B2" stroke-width="4" />
+<circle cx="130" cy="387.375" r="6" fill="#A6D5B2" />
+<circle cx="478.3333333333333" cy="356.875" r="6" fill="#A6D5B2" />
+<circle cx="826.6666666666666" cy="321.609375" r="6" fill="#A6D5B2" />
+<circle cx="1175" cy="252.03125" r="6" fill="#A6D5B2" />
+<rect x="150" y="186" width="25" height="5" fill="#A6D5B2" />
+<text x="186" y="196" fill="#F4F0F8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">변경 전</text>
+<path d="M130 423.59375L478.3333333333333 406.4375L826.6666666666666 379.75L1175 333.046875" fill="none" stroke="#FFA351" stroke-width="4" />
+<circle cx="130" cy="423.59375" r="6" fill="#FFA351" />
+<circle cx="478.3333333333333" cy="406.4375" r="6" fill="#FFA351" />
+<circle cx="826.6666666666666" cy="379.75" r="6" fill="#FFA351" />
+<circle cx="1175" cy="333.046875" r="6" fill="#FFA351" />
+<rect x="368" y="186" width="25" height="5" fill="#FFA351" />
+<text x="404" y="196" fill="#F4F0F8" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">변경 후</text>
+</g><path d="M800 598v61" fill="none" stroke="#FFA351" stroke-width="3" />
+<path d="M791 598h18l-9 12Z" fill="#FFA351" stroke="#FFA351" stroke-width="1" />
+<text x="65" y="650" fill="#DFD8E5" font-family="Pretendard" font-size="25" font-weight="700" text-anchor="start">동시 요청 30건에서 p95는 205 ms → 144 ms</text>
+</svg>

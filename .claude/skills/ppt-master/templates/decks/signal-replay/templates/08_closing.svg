@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="signal-replay-master" data-pptx-master-name="신호 재생" data-pptx-layout="08_closing" data-pptx-layout-name="배포 중지선">
+<rect width="1280" height="720" fill="#151419" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="73 144 581 160"><text data-pptx-placeholder-carrier="true" x="73" y="267" fill="#FFA351" font-family="Pretendard" font-size="123" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="76" y="119" fill="#A6D5B2" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">부분 배포  /  중지 기준</text>
+<path d="M887 297v308" fill="none" stroke="#FFA351" stroke-width="3"/>
+<path d="M878 297h18l-9 12Z" fill="#FFA351" stroke="#FFA351" stroke-width="1"/>
+<path d="M80 410H1216" fill="none" stroke="#4E4658" stroke-width="44"/>
+<rect x="80" y="399" width="233" height="22" fill="#A6D5B2"/>
+<text x="87" y="480" fill="#A6D5B2" font-family="Pretendard" font-size="30" font-weight="900" text-anchor="start">0분</text>
+<text x="87" y="529" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">단말 5% 적용</text>
+<rect x="320" y="399" width="560" height="22" fill="#ABA2B4"/>
+<text x="327" y="480" fill="#ABA2B4" font-family="Pretendard" font-size="30" font-weight="900" text-anchor="start">10분</text>
+<text x="327" y="529" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">응답과 이력 동시 관측</text>
+<rect x="887" y="399" width="323" height="22" fill="#FFA351"/>
+<text x="894" y="480" fill="#FFA351" font-family="Pretendard" font-size="30" font-weight="900" text-anchor="start">30분</text>
+<text x="894" y="529" fill="#DFD8E5" font-family="Pretendard" font-size="23" font-weight="600" text-anchor="start">통과 시 적용 확대</text>
+<text x="76" y="651" fill="#DFD8E5" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">5분 구간 p95가 기준을 넘으면 이전 설정으로 복구합니다.</text>
+</svg>

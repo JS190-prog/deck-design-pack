@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="signal-replay-master" data-pptx-master-name="신호 재생" data-pptx-layout="01_cover" data-pptx-layout-name="재생 눈금 표지">
+<rect width="1280" height="720" fill="#151419" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="62 150 792 125"><text data-pptx-placeholder-carrier="true" x="62" y="246" fill="#F4F0F8" font-family="Pretendard" font-size="96" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="66" y="115" fill="#FFA351" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">공공 자전거 보관소  /  장애 복기</text>
+<text x="66" y="305" fill="#DFD8E5" font-family="Pretendard" font-size="28" font-weight="600" text-anchor="start">되돌아온 응답 한 건을 따라가며 대기 구간을 찾았습니다.</text>
+<path d="M0 466H1280" fill="none" stroke="#4E4658" stroke-width="64"/>
+<rect x="0" y="434" width="582" height="64" fill="#24212A"/>
+<rect x="460" y="445" width="122" height="42" fill="#FFA351"/>
+<path d="M582 366v202" fill="none" stroke="#FFA351" stroke-width="3"/>
+<path d="M573 366h18l-9 12Z" fill="#FFA351" stroke="#FFA351" stroke-width="1"/>
+<text x="598" y="409" fill="#FFA351" font-family="Pretendard" font-size="53" font-weight="900" text-anchor="start">180 ms</text>
+<path d="M60 600h1160" fill="none" stroke="#4E4658" stroke-width="2"/>
+<path d="M60 600v12" fill="none" stroke="#ABA2B4" stroke-width="2"/>
+<text x="60" y="641" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">0</text>
+<path d="M350 600v12" fill="none" stroke="#ABA2B4" stroke-width="2"/>
+<text x="350" y="641" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">100</text>
+<path d="M640 600v12" fill="none" stroke="#ABA2B4" stroke-width="2"/>
+<text x="640" y="641" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">200</text>
+<path d="M930 600v12" fill="none" stroke="#ABA2B4" stroke-width="2"/>
+<text x="930" y="641" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">300</text>
+<path d="M1220 600v12" fill="none" stroke="#ABA2B4" stroke-width="2"/>
+<text x="1220" y="641" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="middle">400</text>
+<text x="1196" y="678" fill="#ABA2B4" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="start">ms</text>
+</svg>
