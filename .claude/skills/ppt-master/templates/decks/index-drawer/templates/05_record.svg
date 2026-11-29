@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="index-drawer-master" data-pptx-master-name="색인 서랍" data-pptx-layout="05_record" data-pptx-layout-name="접수부 펼침과 필수 칸">
+<rect width="1280" height="720" fill="#F7F2E3" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="54" y="61" fill="#3D6748" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">색인 서랍   /   열람 대장</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 76 437 76"><text data-pptx-placeholder-carrier="true" x="54" y="140" fill="#303B33" font-family="Pretendard" font-size="53" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<path d="M54 219h1038l20 -28h114v428h-1172Z" fill="#E5E1D3" stroke="#B9BDA8" stroke-width="2" />
+<text x="1170" y="213" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">대장</text>
+<g id="table-76-237" data-pptx-native="table" data-pptx-fallback-sha256="6b0c3310b569f1b7552a559c0d1730fecf8f1876b5efcd861be61b6900a739c2"><metadata data-pptx-native="table">{"x":76,"y":237,"width":1127,"height":329,"strict_grid":true,"column_widths":[1.01,1.65,1.1,1.12],"columns":[{"text":"등록번호","fill":"#E5E1D3","color":"#303B33","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"사진 설명","fill":"#E5E1D3","color":"#303B33","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"촬영 시기","fill":"#E5E1D3","color":"#303B33","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"열람","fill":"#E5E1D3","color":"#303B33","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}],"rows":[[{"text":"거 01–014","fill":"#F7F2E3","color":"#303B33","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"시장 입구의 길","fill":"#F7F2E3","color":"#303B33","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"미상","fill":"#F7F2E3","color":"#303B33","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"보류","fill":"#F7F2E3","color":"#303B33","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"상 01–008","fill":"#E5E1D3","color":"#303B33","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"수선 가게 앞 진열","fill":"#E5E1D3","color":"#303B33","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"1998년","fill":"#E5E1D3","color":"#303B33","align":"l","bold":false,"font_size":25,"lang":"ko-KR"},{"text":"가능","fill":"#E5E1D3","color":"#303B33","align":"l","bold":false,"font_size":25,"lang":"ko-KR"}],[{"text":"생 01–032","fill":"#F7F2E3","color":"#303B33","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"정류장 옆 모임","fill":"#F7F2E3","color":"#303B33","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"2004년","fill":"#F7F2E3","color":"#303B33","align":"l","bold":true,"font_size":25,"lang":"ko-KR"},{"text":"보류","fill":"#F7F2E3","color":"#303B33","align":"l","bold":true,"font_size":25,"lang":"ko-KR"}]],"style":{"band_row":false,"font_family":"Pretendard","font_size":25,"border_color":"#B9BDA8","border_width":1,"padding":16,"lang":"ko-KR"}}</metadata><rect x="76" y="237" width="233.25204918032782" height="82.25" fill="#E5E1D3" />
+<path d="M76 237h233.25204918032782" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="94" y="287.125" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">등록번호</text>
+<rect x="309.25204918032784" y="237" width="381.0553278688524" height="82.25" fill="#E5E1D3" />
+<path d="M309.25204918032784 237h381.0553278688524" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="327.25204918032784" y="287.125" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">사진 설명</text>
+<rect x="690.3073770491802" y="237" width="254.0368852459016" height="82.25" fill="#E5E1D3" />
+<path d="M690.3073770491802 237h254.0368852459016" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="708.3073770491802" y="287.125" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">촬영 시기</text>
+<rect x="944.3442622950819" y="237" width="258.655737704918" height="82.25" fill="#E5E1D3" />
+<path d="M944.3442622950819 237h258.655737704918" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="962.3442622950819" y="287.125" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">열람</text>
+<rect x="76" y="319.25" width="233.25204918032782" height="82.25" fill="#F7F2E3" />
+<path d="M76 319.25h233.25204918032782" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="94" y="369.375" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">거 01–014</text>
+<rect x="309.25204918032784" y="319.25" width="381.0553278688524" height="82.25" fill="#F7F2E3" />
+<path d="M309.25204918032784 319.25h381.0553278688524" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="327.25204918032784" y="369.375" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">시장 입구의 길</text>
+<rect x="690.3073770491802" y="319.25" width="254.0368852459016" height="82.25" fill="#F7F2E3" />
+<path d="M690.3073770491802 319.25h254.0368852459016" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="708.3073770491802" y="369.375" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">미상</text>
+<rect x="944.3442622950819" y="319.25" width="258.655737704918" height="82.25" fill="#F7F2E3" />
+<path d="M944.3442622950819 319.25h258.655737704918" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="962.3442622950819" y="369.375" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">보류</text>
+<rect x="76" y="401.5" width="233.25204918032782" height="82.25" fill="#E5E1D3" />
+<path d="M76 401.5h233.25204918032782" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="94" y="451.625" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">상 01–008</text>
+<rect x="309.25204918032784" y="401.5" width="381.0553278688524" height="82.25" fill="#E5E1D3" />
+<path d="M309.25204918032784 401.5h381.0553278688524" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="327.25204918032784" y="451.625" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">수선 가게 앞 진열</text>
+<rect x="690.3073770491802" y="401.5" width="254.0368852459016" height="82.25" fill="#E5E1D3" />
+<path d="M690.3073770491802 401.5h254.0368852459016" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="708.3073770491802" y="451.625" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">1998년</text>
+<rect x="944.3442622950819" y="401.5" width="258.655737704918" height="82.25" fill="#E5E1D3" />
+<path d="M944.3442622950819 401.5h258.655737704918" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="962.3442622950819" y="451.625" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">가능</text>
+<rect x="76" y="483.75" width="233.25204918032782" height="82.25" fill="#F7F2E3" />
+<path d="M76 483.75h233.25204918032782" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="94" y="533.875" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">생 01–032</text>
+<rect x="309.25204918032784" y="483.75" width="381.0553278688524" height="82.25" fill="#F7F2E3" />
+<path d="M309.25204918032784 483.75h381.0553278688524" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="327.25204918032784" y="533.875" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">정류장 옆 모임</text>
+<rect x="690.3073770491802" y="483.75" width="254.0368852459016" height="82.25" fill="#F7F2E3" />
+<path d="M690.3073770491802 483.75h254.0368852459016" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="708.3073770491802" y="533.875" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">2004년</text>
+<rect x="944.3442622950819" y="483.75" width="258.655737704918" height="82.25" fill="#F7F2E3" />
+<path d="M944.3442622950819 483.75h258.655737704918" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="962.3442622950819" y="533.875" fill="#303B33" font-family="Pretendard" font-size="25" font-weight="800" text-anchor="start">보류</text>
+</g><text x="71" y="665" fill="#415046" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">열람 보류 사유는 개별 봉투에 적어 다음 확인 작업과 연결합니다.</text>
+</svg>

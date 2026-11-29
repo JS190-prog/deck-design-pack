@@ -121,6 +121,17 @@
       "visual_style_behavior": "사선으로 맞물린 큰 색면 위에 굵고 큰 글자를 배치하고 본문 배경에는 밝은 단색을 사용한다."
     }
   },
+  "index-drawer": {
+    "summary": "기증 사진을 분류 탭과 접수 봉투에 배치하고 등록·열람 기준을 인계하는 기록물 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#3D6748",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "jangpm": {
     "summary": "Korean editorial lecture / report decks — 강의, 워크숍, 전략 브리핑, 분석 리포트",
     "canvas_format": "ppt169",

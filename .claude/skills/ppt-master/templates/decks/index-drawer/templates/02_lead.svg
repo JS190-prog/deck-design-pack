@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="index-drawer-master" data-pptx-master-name="색인 서랍" data-pptx-layout="02_lead" data-pptx-layout-name="분류 탭과 등록번호">
+<rect width="1280" height="720" fill="#F7F2E3" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="58" y="59" fill="#3D6748" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">색인 서랍   /   코드 읽기</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="58 71 509 84"><text data-pptx-placeholder-carrier="true" x="58" y="139" fill="#303B33" font-family="Pretendard" font-size="55" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<path d="M57 249h1032l20 -28h114v317h-1166Z" fill="#E5E1D3" stroke="#B9BDA8" stroke-width="2"/>
+<text x="1167" y="243" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">규칙</text>
+<text x="141" y="417" fill="#303B33" font-family="Pretendard" font-size="126" font-weight="900" text-anchor="start">거</text>
+<text x="467" y="417" fill="#3D6748" font-family="Pretendard" font-size="126" font-weight="900" text-anchor="start">01</text>
+<text x="820" y="417" fill="#303B33" font-family="Pretendard" font-size="126" font-weight="900" text-anchor="start">014</text>
+<rect x="361" y="299" width="2" height="2" fill="#B9BDA8"/>
+<rect x="361" y="300" width="2" height="180" fill="#B9BDA8"/>
+<rect x="751" y="300" width="2" height="180" fill="#B9BDA8"/>
+<text x="140" y="485" fill="#415046" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">거리 기록</text>
+<text x="475" y="485" fill="#415046" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">첫 기증분</text>
+<text x="819" y="485" fill="#415046" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">사진 일련번호</text>
+<text x="58" y="620" fill="#415046" font-family="Pretendard" font-size="25" font-weight="600" text-anchor="start">한 번 붙인 번호는 공개용 파일과 원본 봉투에 함께 기록합니다.</text>
+</svg>

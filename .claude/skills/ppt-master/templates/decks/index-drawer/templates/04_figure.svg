@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="index-drawer-master" data-pptx-master-name="색인 서랍" data-pptx-layout="04_figure" data-pptx-layout-name="나란한 세 접수 띠">
+<rect width="1280" height="720" fill="#F7F2E3" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="56" y="62" fill="#3D6748" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="start">색인 서랍   /   등록 현황</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="56 74 600 82"><text data-pptx-placeholder-carrier="true" x="55" y="138" fill="#303B33" font-family="Pretendard" font-size="54" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<g id="chart-64-180" data-pptx-native="chart" data-pptx-fallback-sha256="f1011d6a7c4e0f142a780640893c13b24a353d34c72cd952300089217ff8c638"><metadata data-pptx-native="chart">{"x":64,"y":180,"width":689,"height":460,"type":"column","categories":["거리","가게","생활"],"series":[{"name":"사진 수","values":[36,28,43]}],"style":{"font_family":"Pretendard","color":"#303B33","background_color":"#E5E1D3","colors":["#3D6748"]},"axes":{"value":{"minimum":0,"maximum":48,"major_unit":12}},"show_legend":true,"legend_position":"top","data_labels":{"show_value":true,"font_family":"Pretendard","color":"#303B33"}}</metadata><rect x="64" y="180" width="689" height="460" fill="#E5E1D3" />
+<path d="M126 582h590" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="114" y="588" fill="#415046" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M126 493.25h590" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="114" y="499.25" fill="#415046" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">12</text>
+<path d="M126 404.5h590" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="114" y="410.5" fill="#415046" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">24</text>
+<path d="M126 315.75h590" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="114" y="321.75" fill="#415046" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">36</text>
+<path d="M126 227h590" fill="none" stroke="#B9BDA8" stroke-width="1" />
+<text x="114" y="233" fill="#415046" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">48</text>
+<text x="224.33333333333331" y="618" fill="#303B33" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">거리</text>
+<text x="421" y="618" fill="#303B33" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">가게</text>
+<text x="617.6666666666666" y="618" fill="#303B33" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">생활</text>
+<rect x="185.33333333333331" y="315.75" width="78" height="266.25" fill="#3D6748" />
+<text x="224.33333333333331" y="305.75" fill="#303B33" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">36</text>
+<rect x="382" y="374.91666666666663" width="78" height="207.08333333333337" fill="#3D6748" />
+<text x="421" y="364.91666666666663" fill="#303B33" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">28</text>
+<rect x="578.6666666666666" y="263.97916666666663" width="78" height="318.02083333333337" fill="#3D6748" />
+<text x="617.6666666666666" y="253.97916666666663" fill="#303B33" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">43</text>
+<rect x="146" y="201" width="25" height="5" fill="#3D6748" />
+<text x="182" y="211" fill="#303B33" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">사진 수</text>
+</g><path d="M808 229h274l20 -28h114v121h-408Z" fill="#E5E1D3" stroke="#B9BDA8" stroke-width="2" />
+<text x="1160" y="223" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">거</text>
+<text x="831" y="286" fill="#303B33" font-family="Pretendard" font-size="27" font-weight="800" text-anchor="start">거리</text>
+<text x="1178" y="291" fill="#303B33" font-family="Pretendard" font-size="43" font-weight="800" text-anchor="end">36장</text>
+<path d="M808 364h274l20 -28h114v121h-408Z" fill="#E5E1D3" stroke="#B9BDA8" stroke-width="2" />
+<text x="1160" y="358" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">상</text>
+<text x="831" y="421" fill="#303B33" font-family="Pretendard" font-size="27" font-weight="800" text-anchor="start">가게</text>
+<text x="1178" y="426" fill="#303B33" font-family="Pretendard" font-size="43" font-weight="800" text-anchor="end">28장</text>
+<path d="M808 499h274l20 -28h114v121h-408Z" fill="#A6BC86" stroke="#B9BDA8" stroke-width="2" />
+<text x="1160" y="493" fill="#303B33" font-family="Pretendard" font-size="21" font-weight="800" text-anchor="middle">생</text>
+<text x="831" y="556" fill="#303B33" font-family="Pretendard" font-size="27" font-weight="800" text-anchor="start">생활</text>
+<text x="1178" y="561" fill="#303B33" font-family="Pretendard" font-size="43" font-weight="800" text-anchor="end">43장</text>
+</svg>
