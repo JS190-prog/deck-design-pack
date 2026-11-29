@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="jump-pattern-master" data-pptx-master-name="튀는 무늬" data-pptx-layout="04_figure" data-pptx-layout-name="색면 교대 신호">
+<rect width="1280" height="720" fill="#FFF3FB" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#8C205F"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="80 251 413 148"><text data-pptx-placeholder-carrier="true" x="80" y="365" fill="#FFF3FB" font-family="Pretendard" font-size="114" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M775 0L943 161L751 354L1019 550L918 720" fill="none" stroke="#FFC145" stroke-width="90"/>
+<circle cx="946" cy="161" r="36" fill="#FFF3FB"/>
+<circle cx="756" cy="353" r="36" fill="#FFF3FB"/>
+<circle cx="1019" cy="550" r="36" fill="#FFF3FB"/>
+<text x="85" y="478" fill="#FFF3FB" font-family="Pretendard" font-size="33" font-weight="800" text-anchor="start">둘째 모둠은 다음 첫 박에 들어옵니다.</text>
+<text x="85" y="558" fill="#FFF3FB" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">지휘자가 손바닥을 펼치면 준비합니다.</text>
+</svg>

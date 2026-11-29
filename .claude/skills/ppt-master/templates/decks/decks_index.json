@@ -143,6 +143,17 @@
       "delivery_purpose": "balanced"
     }
   },
+  "jump-pattern": {
+    "summary": "청소년 방과 후 리듬 교실에서 네 박자와 합주 규칙을 큰 색면과 반복 기호로 가르치는 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#8C205F",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "koscom-chevron": {
     "summary": "코스콤 공식 PPT 샘플(Black·Blue·Orange, 2026.06)을 pack 문법으로 재작성한 하우스 덱 — 오렌지 셰브론(›) 모티프, KoPub돋움체 Bold/Medium, 화이트 본문 + 네이비 챕터 + 블랙 시그니처",
     "canvas_format": "ppt169",

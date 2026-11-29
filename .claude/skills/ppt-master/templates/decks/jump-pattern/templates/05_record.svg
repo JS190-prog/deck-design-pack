@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="jump-pattern-master" data-pptx-master-name="튀는 무늬" data-pptx-layout="05_record" data-pptx-layout-name="두 모둠 교차 악보">
+<rect width="1280" height="720" fill="#FFF3FB" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="64 53 518 73"><text data-pptx-placeholder-carrier="true" x="64" y="109" fill="#331D44" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M243 275H598L686 348H1190M243 541H600L686 468H1190" fill="none" stroke="#D4A8CE" stroke-width="22"/>
+<text x="63" y="264" fill="#331D44" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">첫째 모둠</text>
+<text x="63" y="547" fill="#331D44" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">둘째 모둠</text>
+<circle cx="283" cy="275" r="25.76" fill="#8C205F"/>
+<rect x="352.48" y="269.96" width="47.040000000000006" height="10.080000000000002" fill="#331D44"/>
+<path d="M441.56 297.4l27.44 -47.6 27.44 47.6Z" fill="#FFC145" stroke="#331D44" stroke-width="2.24"/>
+<circle cx="562" cy="275" r="25.76" fill="#8C205F"/>
+<rect x="259.48" y="535.96" width="47.040000000000006" height="10.080000000000002" fill="#331D44"/>
+<rect x="352.48" y="535.96" width="47.040000000000006" height="10.080000000000002" fill="#331D44"/>
+<rect x="445.48" y="535.96" width="47.040000000000006" height="10.080000000000002" fill="#331D44"/>
+<rect x="538.48" y="535.96" width="47.040000000000006" height="10.080000000000002" fill="#331D44"/>
+<circle cx="753" cy="348" r="27.599999999999998" fill="#8C205F"/>
+<circle cx="753" cy="468" r="27.599999999999998" fill="#8C205F"/>
+<path d="M839.6 372l29.4 -51 29.4 51Z" fill="#FFC145" stroke="#331D44" stroke-width="2.4"/>
+<path d="M839.6 492l29.4 -51 29.4 51Z" fill="#FFC145" stroke="#331D44" stroke-width="2.4"/>
+<circle cx="985" cy="348" r="27.599999999999998" fill="#8C205F"/>
+<circle cx="985" cy="468" r="27.599999999999998" fill="#8C205F"/>
+<rect x="1075.8" y="342.6" width="50.4" height="10.799999999999999" fill="#331D44"/>
+<rect x="1075.8" y="462.6" width="50.4" height="10.799999999999999" fill="#331D44"/>
+<path d="M685 197V575" fill="none" stroke="#8C205F" stroke-width="4"/>
+<text x="703" y="222" fill="#8C205F" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">함께 시작</text>
+<text x="65" y="652" fill="#533A64" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">첫 마디는 첫째 모둠만 연주하고, 두 번째 마디부터 같은 박을 칩니다.</text>
+</svg>

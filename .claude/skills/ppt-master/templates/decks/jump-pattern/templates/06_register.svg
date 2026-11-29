@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="jump-pattern-master" data-pptx-master-name="튀는 무늬" data-pptx-layout="06_register" data-pptx-layout-name="시도별 맞은 박 수">
+<rect width="1280" height="720" fill="#FFF3FB" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="63 54 493 68"><text data-pptx-placeholder-carrier="true" x="63" y="106" fill="#331D44" font-family="Pretendard" font-size="52" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<g id="chart-57-167" data-pptx-native="chart" data-pptx-fallback-sha256="96dfc83338d72fce906f409a96eca19a2f550ea2dc59faef3c1cdfe4f153b3be"><metadata data-pptx-native="chart">{"x":57,"y":167,"width":745,"height":460,"type":"column","categories":["첫 연습","둘째 연습","셋째 연습"],"series":[{"name":"맞은 박","values":[9,12,15]}],"style":{"font_family":"Pretendard","color":"#331D44","background_color":"#F5DFEF","colors":["#8C205F"]},"axes":{"value":{"minimum":0,"maximum":16,"major_unit":4}},"show_legend":true,"legend_position":"top","data_labels":{"show_value":true,"font_family":"Pretendard","color":"#331D44"}}</metadata><rect x="57" y="167" width="745" height="460" fill="#F5DFEF" />
+<path d="M119 569h646" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="107" y="575" fill="#533A64" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M119 480.25h646" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="107" y="486.25" fill="#533A64" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">4</text>
+<path d="M119 391.5h646" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="107" y="397.5" fill="#533A64" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">8</text>
+<path d="M119 302.75h646" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="107" y="308.75" fill="#533A64" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">12</text>
+<path d="M119 214h646" fill="none" stroke="#D4A8CE" stroke-width="1" />
+<text x="107" y="220" fill="#533A64" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">16</text>
+<text x="226.66666666666669" y="605" fill="#331D44" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">첫 연습</text>
+<text x="442" y="605" fill="#331D44" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">둘째 연습</text>
+<text x="657.3333333333334" y="605" fill="#331D44" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">셋째 연습</text>
+<rect x="187.66666666666669" y="369.3125" width="78" height="199.6875" fill="#8C205F" />
+<text x="226.66666666666669" y="359.3125" fill="#331D44" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">9</text>
+<rect x="403" y="302.75" width="78" height="266.25" fill="#8C205F" />
+<text x="442" y="292.75" fill="#331D44" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">12</text>
+<rect x="618.3333333333334" y="236.1875" width="78" height="332.8125" fill="#8C205F" />
+<text x="657.3333333333334" y="226.1875" fill="#331D44" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">15</text>
+<rect x="139" y="188" width="25" height="5" fill="#8C205F" />
+<text x="175" y="198" fill="#331D44" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">맞은 박</text>
+</g><path d="M1142 178L1203 308L1144 441L1213 621" fill="none" stroke="#FFC145" stroke-width="45" />
+<text x="850" y="335" fill="#331D44" font-family="Pretendard" font-size="82" font-weight="900" text-anchor="start">15/16</text>
+<text x="851" y="519" fill="#533A64" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">마지막 마디에서 한 박 빠짐</text>
+</svg>
