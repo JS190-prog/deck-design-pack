@@ -352,6 +352,17 @@
       "delivery_purpose": "text"
     }
   },
+  "redline-note": {
+    "summary": "공동주택 세탁실 예약 규칙을 2.1판에서 2.2판으로 고치며 바뀐 줄, 의견, 근거를 행 번호와 변경 막대로 검토하는 개정안 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#1F56C9",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "relay-trace": {
     "summary": "주소와 연결선으로 시스템 흐름을 읽는 다크 테마",
     "canvas_format": "ppt169",

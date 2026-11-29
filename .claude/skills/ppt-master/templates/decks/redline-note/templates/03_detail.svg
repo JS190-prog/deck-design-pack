@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="redline-note-master" data-pptx-master-name="고침 노트" data-pptx-layout="03_detail" data-pptx-layout-name="줄 단위 대조">
+<rect width="1280" height="720" fill="#F8F8F6" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="52" y="232" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">41</text>
+<text x="152" y="232" fill="#353535" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">제7조 (예약 취소)</text>
+<rect x="96" y="258" width="1112" height="54" fill="#F8E0DD"/>
+<rect x="62" y="258" width="6" height="54" fill="#B3261E"/>
+<text x="116" y="294" fill="#B3261E" font-family="Pretendard" font-size="28" font-weight="900" text-anchor="start">−</text>
+<text x="52" y="294" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">42</text>
+<text x="152" y="294" fill="#141414" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="start">예약 시간 전까지 언제든 취소할 수 있다.</text>
+<rect x="96" y="320" width="1112" height="54" fill="#DFF1E4"/>
+<rect x="62" y="320" width="6" height="54" fill="#17683B"/>
+<text x="116" y="356" fill="#17683B" font-family="Pretendard" font-size="28" font-weight="900" text-anchor="start">+</text>
+<text x="52" y="356" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">43</text>
+<text x="152" y="356" fill="#141414" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="start">예약 시작 30분 전까지 취소할 수 있다.</text>
+<rect x="96" y="382" width="1112" height="54" fill="#DFF1E4"/>
+<rect x="62" y="382" width="6" height="54" fill="#17683B"/>
+<text x="116" y="418" fill="#17683B" font-family="Pretendard" font-size="28" font-weight="900" text-anchor="start">+</text>
+<text x="52" y="418" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">44</text>
+<text x="152" y="418" fill="#141414" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="start">연락 없이 두 번 비우면 7일간 예약을 막는다.</text>
+<text x="52" y="480" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">45</text>
+<text x="152" y="480" fill="#353535" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">취소는 다음 방법으로 한다.</text>
+<rect x="96" y="506" width="1112" height="54" fill="#F8E0DD"/>
+<rect x="62" y="506" width="6" height="54" fill="#B3261E"/>
+<text x="116" y="542" fill="#B3261E" font-family="Pretendard" font-size="28" font-weight="900" text-anchor="start">−</text>
+<text x="52" y="542" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">46</text>
+<text x="152" y="542" fill="#141414" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="start">관리실에 전화로 알린다.</text>
+<rect x="96" y="568" width="1112" height="54" fill="#DFF1E4"/>
+<rect x="62" y="568" width="6" height="54" fill="#17683B"/>
+<text x="116" y="604" fill="#17683B" font-family="Pretendard" font-size="28" font-weight="900" text-anchor="start">+</text>
+<text x="52" y="604" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">47</text>
+<text x="152" y="604" fill="#141414" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="start">예약 화면에서 직접 취소한다.</text>
+<text x="96" y="676" fill="#353535" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="start">41–47행 · 빨간 줄은 지우고 초록 줄을 넣습니다</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="96 80 743 65"><text data-pptx-placeholder-carrier="true" x="96" y="130" fill="#141414" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>

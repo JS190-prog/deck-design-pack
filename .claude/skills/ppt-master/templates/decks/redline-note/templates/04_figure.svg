@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="redline-note-master" data-pptx-master-name="고침 노트" data-pptx-layout="04_figure" data-pptx-layout-name="여백 의견 조항">
+<rect width="1280" height="720" fill="#F8F8F6" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="52" y="262" fill="#5E5E5E" font-family="Pretendard" font-size="20" font-weight="600" text-anchor="end">44</text>
+<rect x="62" y="222" width="6" height="120" fill="#17683B"/>
+<text x="96" y="262" fill="#141414" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">연락 없이 두 번 비우면</text>
+<text x="96" y="324" fill="#141414" font-family="Pretendard" font-size="40" font-weight="900" text-anchor="start">7일간 예약을 막는다.</text>
+<rect x="96" y="276" width="440" height="4" fill="#1F56C9"/>
+<rect x="96" y="338" width="112" height="4" fill="#1F56C9"/>
+<path d="M536 278H700L760 234" fill="none" stroke="#1F56C9" stroke-width="2"/>
+<rect x="760" y="200" width="448" height="118" fill="#ECECE8"/>
+<circle cx="796" cy="234" r="18" fill="#1F56C9"/>
+<text x="796" y="242" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">김</text>
+<text x="828" y="242" fill="#5E5E5E" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">관리 위원 · 12.2</text>
+<text x="780" y="290" fill="#141414" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">두 번 기준은 한 달 안으로 한정하자.</text>
+<path d="M208 340H700L760 374" fill="none" stroke="#1F56C9" stroke-width="2"/>
+<rect x="760" y="340" width="448" height="118" fill="#ECECE8"/>
+<circle cx="796" cy="374" r="18" fill="#1F56C9"/>
+<text x="796" y="382" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">박</text>
+<text x="828" y="382" fill="#5E5E5E" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">주민 대표 · 12.3</text>
+<text x="780" y="430" fill="#141414" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">7일 대신 다음 주만 막자.</text>
+<path d="M536 278H700L760 514" fill="none" stroke="#1F56C9" stroke-width="2"/>
+<rect x="760" y="480" width="448" height="118" fill="#ECECE8"/>
+<circle cx="796" cy="514" r="18" fill="#1F56C9"/>
+<text x="796" y="522" fill="#F8F8F6" font-family="Pretendard" font-size="20" font-weight="800" text-anchor="middle">이</text>
+<text x="828" y="522" fill="#5E5E5E" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">관리실 · 12.4</text>
+<text x="780" y="570" fill="#141414" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">알림 문자를 먼저 보내야 합니다.</text>
+<text x="96" y="430" fill="#5E5E5E" font-family="Pretendard" font-size="22" font-weight="700" text-anchor="start">44행 · 새로 넣은 조항</text>
+<text x="96" y="560" fill="#1F56C9" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">반영안</text>
+<text x="96" y="604" fill="#141414" font-family="Pretendard" font-size="24" font-weight="700" text-anchor="start">한 달 안에 두 번이면 다음 주 예약을 막습니다.</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="96 80 817 65"><text data-pptx-placeholder-carrier="true" x="96" y="130" fill="#141414" font-family="Pretendard" font-size="50" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+</svg>
