@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="threshold-strip-master" data-pptx-master-name="경계띠" data-pptx-layout="03_detail" data-pptx-layout-name="세 실의 누적 눈금">
+<rect width="1280" height="720" fill="#F3F2EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="55" y="54" fill="#9F2636" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">보관 환경 점검   /   03</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="53 65 565 76"><text data-pptx-placeholder-carrier="true" x="53" y="122" fill="#262226" font-family="Pretendard" font-size="52" font-weight="800" text-anchor="start">{{TITLE}}</text></g>
+<rect x="760" y="197" width="6" height="414" fill="#9F2636"/>
+<text x="760" y="179" fill="#9F2636" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="middle">30분 기준</text>
+<text x="60" y="310" fill="#262226" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">보관실 가</text>
+<rect x="220" y="278" width="900" height="39" fill="#E6E3E0"/>
+<rect x="220" y="278" width="396" height="39" fill="#262226"/>
+<text x="1134" y="309" fill="#262226" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">22분</text>
+<text x="60" y="446" fill="#262226" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">보관실 나</text>
+<rect x="220" y="414" width="900" height="39" fill="#E6E3E0"/>
+<rect x="220" y="414" width="540" height="39" fill="#262226"/>
+<rect x="760" y="414" width="216" height="39" fill="#9F2636"/>
+<text x="1134" y="445" fill="#9F2636" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">42분</text>
+<text x="60" y="582" fill="#262226" font-family="Pretendard" font-size="32" font-weight="800" text-anchor="start">보관실 다</text>
+<rect x="220" y="550" width="900" height="39" fill="#E6E3E0"/>
+<rect x="220" y="550" width="504" height="39" fill="#262226"/>
+<text x="1134" y="581" fill="#262226" font-family="Pretendard" font-size="34" font-weight="800" text-anchor="start">28분</text>
+<text x="58" y="667" fill="#423D3E" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">보관실 나의 누적 42분 중 12분이 기준을 넘었습니다.</text>
+</svg>

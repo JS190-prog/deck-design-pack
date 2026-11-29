@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="threshold-strip-master" data-pptx-master-name="경계띠" data-pptx-layout="01_cover" data-pptx-layout-name="기준선 양분 표지">
+<rect width="1280" height="720" fill="#F3F2EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="57" y="68" fill="#9F2636" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">보관 환경 점검   /   11월 17일</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="52 90 971 128"><text data-pptx-placeholder-carrier="true" x="49" y="200" fill="#262226" font-family="Pretendard" font-size="105" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<rect x="766" y="260" width="461" height="381" fill="#9F2636"/>
+<rect x="759" y="236" width="6" height="434" fill="#9F2636"/>
+<text x="61" y="485" fill="#262226" font-family="Pretendard" font-size="171" font-weight="900" text-anchor="start">30</text>
+<text x="285" y="481" fill="#262226" font-family="Pretendard" font-size="37" font-weight="800" text-anchor="start">분</text>
+<text x="64" y="557" fill="#423D3E" font-family="Pretendard" font-size="27" font-weight="700" text-anchor="start">일일 누적 개방 기준</text>
+<text x="830" y="470" fill="#F3F2EF" font-family="Pretendard" font-size="143" font-weight="900" text-anchor="start">+12</text>
+<text x="1100" y="468" fill="#F3F2EF" font-family="Pretendard" font-size="33" font-weight="800" text-anchor="start">분</text>
+<text x="836" y="554" fill="#F3F2EF" font-family="Pretendard" font-size="27" font-weight="700" text-anchor="start">보관실 나의 기준 초과</text>
+</svg>

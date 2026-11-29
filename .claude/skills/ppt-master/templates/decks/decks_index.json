@@ -352,6 +352,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "threshold-strip": {
+    "summary": "보관실 문을 열어 둔 시간을 적색 기준선에 대조해 초과 구간과 시정 조치를 보고합니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#9F2636",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "warm-doc": {
     "summary": "웜 뉴트럴 문서형 덱 — 사내 문서·핸드북, 온보딩, 팀 위키 발표, 프로세스 안내 (Notion 계열 웜그레이 + 파스텔 틴트 카드에서 착안)",
     "canvas_format": "ppt169",

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="threshold-strip-master" data-pptx-master-name="경계띠" data-pptx-layout="08_closing" data-pptx-layout-name="예외 승인 마감">
+<rect width="1280" height="720" fill="#F3F2EF" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#9F2636"/>
+<text x="57" y="77" fill="#F3F2EF" font-family="Pretendard" font-size="23" font-weight="800" text-anchor="start">교대 책임자 결정 사항</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 187 891 107"><text data-pptx-placeholder-carrier="true" x="54" y="276" fill="#F3F2EF" font-family="Pretendard" font-size="82" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="58" y="361" fill="#F3F2EF" font-family="Pretendard" font-size="31" font-weight="700" text-anchor="start">30분을 넘길 전망이면 교대 책임자에게 알립니다.</text>
+<rect x="0" y="520" width="1280" height="200" fill="#262226"/>
+<text x="56" y="598" fill="#F3F2EF" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">승인 조건</text>
+<text x="276" y="598" fill="#F3F2EF" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="start">지연 사유와 종료 예상 시각을 기록</text>
+<text x="276" y="650" fill="#F3F2EF" font-family="Pretendard" font-size="26" font-weight="700" text-anchor="start">조치 후 다음 개방부터 다시 계측</text>
+</svg>
