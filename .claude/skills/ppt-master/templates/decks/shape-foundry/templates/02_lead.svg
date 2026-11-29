@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="shape-foundry-master" data-pptx-master-name="도형 공방" data-pptx-layout="02_lead" data-pptx-layout-name="부품 공용 규격 도형판">
+<rect width="1280" height="720" fill="#EDF2F9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect x="0" y="0" width="271" height="720" fill="#212C44"/>
+<text x="44" y="105" fill="#EDF2F9" font-family="Pretendard" font-size="24" font-weight="800" text-anchor="start">구성품</text>
+<text x="43" y="352" fill="#EDF2F9" font-family="Pretendard" font-size="139" font-weight="900" text-anchor="start">03</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="317 70 531 84"><text data-pptx-placeholder-carrier="true" x="316" y="130" fill="#212C44" font-family="Pretendard" font-size="56" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<rect x="321" y="407" width="217" height="37" fill="#E98C55"/>
+<text x="321" y="540" fill="#212C44" font-family="Pretendard" font-size="32" font-weight="900" text-anchor="start">받침</text>
+<text x="321" y="584" fill="#31435D" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">무게를 버팁니다.</text>
+<rect x="700" y="245" width="59" height="199" fill="#212C44"/>
+<text x="624" y="540" fill="#212C44" font-family="Pretendard" font-size="32" font-weight="900" text-anchor="start">기둥</text>
+<text x="624" y="584" fill="#31435D" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">높이를 정합니다.</text>
+<path d="M1033.5 273L1142 444H925Z" fill="#1453A8" stroke="none" stroke-width="1"/>
+<text x="925" y="540" fill="#212C44" font-family="Pretendard" font-size="32" font-weight="900" text-anchor="start">빛갓</text>
+<text x="925" y="584" fill="#31435D" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">방향을 모읍니다.</text>
+</svg>

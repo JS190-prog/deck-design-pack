@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="shape-foundry-master" data-pptx-master-name="도형 공방" data-pptx-layout="04_figure" data-pptx-layout-name="빛의 거리 세 가지 실루엣">
+<rect width="1280" height="720" fill="#EDF2F9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<text x="58" y="58" fill="#1453A8" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="start">모듈 조명   /   사용 환경</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="55 67 527 85"><text data-pptx-placeholder-carrier="true" x="55" y="135" fill="#212C44" font-family="Pretendard" font-size="57" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<path d="M129 350H339l42 163h-294Z" fill="#D9E8F8" stroke="none" stroke-width="1"/>
+<path d="M522 345H738l43.2 168h-302.4Z" fill="#D9E8F8" stroke="none" stroke-width="1"/>
+<path d="M905 286H1123l43.6 227h-305.2Z" fill="#D9E8F8" stroke="none" stroke-width="1"/>
+<rect x="208.36" y="313.12" width="18.400000000000002" height="138" fill="#212C44"/>
+<path d="M218.02 234L290.24 326.92H145.8Z" fill="#1453A8" stroke="none" stroke-width="1"/>
+<rect x="132" y="441.92" width="171.12" height="32.2" fill="#E98C55"/>
+<text x="132" y="581" fill="#212C44" font-family="Pretendard" font-size="28" font-weight="900" text-anchor="start">현관 선반</text>
+<text x="132" y="626" fill="#31435D" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">주변을 부드럽게</text>
+<rect x="602.36" y="276.12" width="18.400000000000002" height="138" fill="#212C44"/>
+<path d="M612.02 197L684.24 289.92H539.8Z" fill="#1453A8" stroke="none" stroke-width="1"/>
+<rect x="526" y="404.92" width="171.12" height="32.2" fill="#E98C55"/>
+<text x="526" y="581" fill="#212C44" font-family="Pretendard" font-size="28" font-weight="900" text-anchor="start">침대 옆</text>
+<text x="526" y="626" fill="#31435D" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">책 표지까지</text>
+<rect x="989.36" y="239.12" width="18.400000000000002" height="138" fill="#212C44"/>
+<path d="M999.02 160L1071.24 252.92000000000002H926.8Z" fill="#1453A8" stroke="none" stroke-width="1"/>
+<rect x="913" y="367.92" width="171.12" height="32.2" fill="#E98C55"/>
+<text x="913" y="581" fill="#212C44" font-family="Pretendard" font-size="28" font-weight="900" text-anchor="start">독서 책상</text>
+<text x="913" y="626" fill="#31435D" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">책 펼친 면까지</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="shape-foundry-master" data-pptx-master-name="도형 공방" data-pptx-layout="08_closing" data-pptx-layout-name="추천 구성 전시 면">
+<rect width="1280" height="720" fill="#EDF2F9" id="canvas" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="slide-background" x="0" y="0" width="1280" height="720" fill="#1453A8"/>
+<text x="59" y="78" fill="#EDF2F9" font-family="Pretendard" font-size="23" font-weight="800" text-anchor="start">구성 다   /   독서 책상</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="59 143 681 104"><text data-pptx-placeholder-carrier="true" x="56" y="230" fill="#EDF2F9" font-family="Pretendard" font-size="80" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<text x="60" y="321" fill="#EDF2F9" font-family="Pretendard" font-size="30" font-weight="700" text-anchor="start">빛갓은 책을 향해 0°로 둡니다.</text>
+<rect x="977" y="306" width="42" height="274" fill="#EDF2F9"/>
+<path d="M999.5 93L1185 326H814Z" fill="#E98C55" stroke="none" stroke-width="1"/>
+<rect x="832" y="573" width="327" height="57" fill="#212C44"/>
+<text x="61" y="594" fill="#EDF2F9" font-family="Pretendard" font-size="26" font-weight="800" text-anchor="start">같은 거리에서 42 lx 확인</text>
+</svg>

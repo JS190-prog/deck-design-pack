@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-master="shape-foundry-master" data-pptx-master-name="도형 공방" data-pptx-layout="05_record" data-pptx-layout-name="조도 시험 그래프">
+<rect width="1280" height="720" fill="#EDF2F9" id="canvas" data-pptx-layer="master" data-pptx-editable="false" />
+<text x="58" y="59" fill="#1453A8" font-family="Pretendard" font-size="23" font-weight="800" text-anchor="start">모듈 조명   /   광량 시험</text>
+<g id="title-slot" data-pptx-placeholder="title" data-pptx-placeholder-bounds="54 68 631 92"><text data-pptx-placeholder-carrier="true" x="54" y="144" fill="#212C44" font-family="Pretendard" font-size="61" font-weight="900" text-anchor="start">{{TITLE}}</text></g>
+<g id="chart-62-192" data-pptx-native="chart" data-pptx-fallback-sha256="7974b941eaeea8595b83af3a5a2d709ee0651a8f0bd73fede99b56f553dd7cb3"><metadata data-pptx-native="chart">{"x":62,"y":192,"width":769,"height":454,"type":"column","categories":["구성 가","구성 나","구성 다"],"series":[{"name":"측정 조도","values":[28,36,42]}],"style":{"font_family":"Pretendard","color":"#212C44","background_color":"#D9E8F8","colors":["#1453A8"]},"axes":{"value":{"minimum":0,"maximum":48,"major_unit":12}},"show_legend":true,"legend_position":"top","data_labels":{"show_value":true,"font_family":"Pretendard","color":"#212C44"}}</metadata><rect x="62" y="192" width="769" height="454" fill="#D9E8F8" />
+<path d="M124 588h670" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="112" y="594" fill="#31435D" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">0</text>
+<path d="M124 500.75h670" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="112" y="506.75" fill="#31435D" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">12</text>
+<path d="M124 413.5h670" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="112" y="419.5" fill="#31435D" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">24</text>
+<path d="M124 326.25h670" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="112" y="332.25" fill="#31435D" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">36</text>
+<path d="M124 239h670" fill="none" stroke="#A8B8D2" stroke-width="1" />
+<text x="112" y="245" fill="#31435D" font-family="Pretendard" font-size="20" font-weight="500" text-anchor="end">48</text>
+<text x="235.66666666666669" y="624" fill="#212C44" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">구성 가</text>
+<text x="459" y="624" fill="#212C44" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">구성 나</text>
+<text x="682.3333333333334" y="624" fill="#212C44" font-family="Pretendard" font-size="22" font-weight="600" text-anchor="middle">구성 다</text>
+<rect x="196.66666666666669" y="384.41666666666663" width="78" height="203.58333333333337" fill="#1453A8" />
+<text x="235.66666666666669" y="374.41666666666663" fill="#212C44" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">28</text>
+<rect x="420" y="326.25" width="78" height="261.75" fill="#1453A8" />
+<text x="459" y="316.25" fill="#212C44" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">36</text>
+<rect x="643.3333333333334" y="282.625" width="78" height="305.375" fill="#1453A8" />
+<text x="682.3333333333334" y="272.625" fill="#212C44" font-family="Pretendard" font-size="22" font-weight="800" text-anchor="middle">42</text>
+<rect x="144" y="213" width="25" height="5" fill="#1453A8" />
+<text x="180" y="223" fill="#212C44" font-family="Pretendard" font-size="20" font-weight="700" text-anchor="start">측정 조도</text>
+</g><path d="M1017 183L1177 460H857Z" fill="#E98C55" stroke="none" stroke-width="1" />
+<text x="1021" y="397" fill="#212C44" font-family="Pretendard" font-size="85" font-weight="900" text-anchor="middle">42</text>
+<text x="893" y="523" fill="#212C44" font-family="Pretendard" font-size="30" font-weight="800" text-anchor="start">구성 다 · 근거리 보조광</text>
+<text x="896" y="570" fill="#31435D" font-family="Pretendard" font-size="24" font-weight="600" text-anchor="start">빛갓에서 35cm 지점</text>
+</svg>

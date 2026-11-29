@@ -352,6 +352,17 @@
       "delivery_purpose": "presentation"
     }
   },
+  "shape-foundry": {
+    "summary": "모듈 조명의 결합 방향을 삼각형·원·직사각형으로 분해해 보여 주는 제품 발표 덱입니다.",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#1453A8",
+    "defaults": {
+      "mode": "pyramid",
+      "visual_style": "editorial",
+      "delivery_purpose": "presentation"
+    }
+  },
   "signal-green": {
     "summary": "블랙 히어로 + 시그널 그린 기술 키노트 덱 — AI·GPU·인프라 브리핑, 개발자 세션, 기술 컨퍼런스, 벤치마크 발표 (NVIDIA 계열 앵귤러 지오메트리 + 단일 그린 악센트에서 착안)",
     "canvas_format": "ppt169",
